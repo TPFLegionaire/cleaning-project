@@ -1,0 +1,115 @@
+Source: https://www.addonnetworks.com/products/transceivers/cisco/qsfpplus/40gbase/qsfp-40g-sr4-ao
+
+QSFP-40G-SR4-AO | Cisco® | Transceivers - AddOn Networks
+ Products
+ Solutions
+ Built for AI
+ Why AddOn
+ Support
+ About Us
+ Where to Buy
+Quote
+Quote List
+ Your cart is empty, why not try 
+searching for products
+?
+Search
+Products
+Content
+All
+System
+Part No.
+Select OEM
+Search 
+Network Upgrades
+Transceivers
+Cisco
+®
+QSFP+
+40GBase
+QSFP-40G-SR4-AO
+Cisco® QSFP-40G-SR4 Compatible TAA 40GBase-SR4 QSFP+ Transceiver (MMF, 850nm, 150m, MPO, DOM)
+SKU: QSFP-40G-SR4-AO
+ Add to quote 
+Share
+North America: 
+110 in stock
+United Kingdom: 
+0 in stock
+Belgium: 
+0 in stock
+Available from the following dealers:
+Specifications
+This Cisco® QSFP-40G-SR4 compatible QSFP+ transceiver provides 40GBase-SR4 throughput up to 150m over multi-mode fiber (MMF) using a wavelength of 850nm via an MPO connector. Our transceiver is built to meet or exceed OEM specifications and is guaranteed to be 100% compatible with Cisco®. It has been programmed, uniquely serialized, and tested for data-traffic and application to ensure that it will initialize and perform identically. All of our transceivers comply with Multi-Source Agreement (MSA) standards to provide seamless network integration. Additional product features include Digital Optical Monitoring (DOM) support which allows access to real-time operating parameters. This transceiver is Trade Agreements Act (TAA) compliant. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+Technical Specification
+Compatible OEM
+Cisco®
+Compatible With OEM Part Number(s)
+QSFP-40G-SR4, QSFP-40G-SR4=
+Connector
+MPO
+DOM
+DOM
+Form Type
+QSFP+
+Media
+MMF
+Reach
+150m
+Speed
+40GBase
+Speed Description
+40-Gigabit
+Transceiver Type
+SR4
+Wavelength
+850nm
+Environment
+0 to 70°C
+Laser Class
+1
+Physical Specification
+Product Shipping Dimension(HxWxD)
+1.2 in. x 2.75 in. x 4.75 in.
+Product Shipping Weight(LB)
+0.4
+Miscellaneous
+ECCN
+5A991
+HTS-Harmonized Code (UK)
+85176200
+HTS-Harmonized Code (US)
+8517.62.0090
+TAA Compliant
+Yes
+UNSPSC Code
+43201553
+UPC Code
+821455043707
+What's In The Box
+1x transceiver
+Part Numbers
+AddOn Part#
+QSFP-40G-SR4-AO
+Hypertec
+QSFP-40G-SR4-AO
+Ingram Micro®
+QC5094
+Ingram Micro® Canada
+8140CY
+Insight Electronics®
+QSFP-40G-SR4-AO
+TD Synnex CA
+5557723
+TD Synnex UK
+5250172
+TD Synnex US
+3794256
+Warranty
+Limited Lifetime - For details
+Related Products
+Documents
+QSFP-40G-SR4-AO_Datasheets_EN.pdf
+© 2026 AddOn Networks. All rights reserved
+Privacy
+Contact us

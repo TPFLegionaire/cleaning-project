@@ -1,0 +1,114 @@
+Source page (slug reconstructed): https://www.prolabs.com/cisco-sfp-25g-sr-s-c-25gbase-sr-sfp28-transceiver-mmf-850nm-100m-dom-lc
+
+SFP-25G-SR-S-C | Cisco® | Transceivers | Prolabs
+Exist
+Home
+Transceivers
+Cisco® SFP-25G-SR-S Compatible TAA 25GBase-SR SFP28 Transceiver (MMF, 850nm, 100m, LC, DOM)
+Cisco® SFP-25G-SR-S Compatible TAA 25GBase-SR SFP28 Transceiver (MMF, 850nm, 100m, LC, DOM)
+SKU:
+SFP-25G-SR-S-C
+Ships from United States
+Compatible:
+Alcatel-Lucent Nokia® - 3HE12113AA
+Alcatel-Lucent Nokia® - 3HE14834AA-C-C
+Alcatel-Lucent Nokia® - AL-SFP-25G-SR-C
+Arista Networks® - SFP-25G-MR-SR
+Arista Networks® - SFP-25G-SR
+Avago® - AFBR-734SMZ-C
+Avago® - AFBR-735SMZ
+Brocade® - E25G-SFP28-SR
+Brocade® - XBR-25G-SR-01
+Brocade® (Formerly) - 25G-SFP28-SR
+Chelsio® - SM25G-SR
+Ciena® - SFP-25GBASE-SR-CN2-C
+Cisco® - SFP-25G-SL
+Cisco® - SFP-25G-SR-S
+Cisco® - SFP-25G-SR-S
+Citrix® - 3023618-E2
+Dell® - 0M14MK
+Dell® - 407-BBWK
+Dell® - 407-BBXU
+Dell® - 407-BCBF
+Dell® - 407-BCGJ
+Dell® - SFP-25G-SR
+Dell® - SFP28-25G-SR
+Edge-corE® - ET7302-SR-C
+Extreme Networks® - 10501
+Extreme Networks® - 25G-SR-SFP100M-C
+F5 Networks® - F5-UPG-SFP28-SR
+Finisar® - FTLF8536P4BCL
+Finisar® - FTLF8536P4BCV
+Finisar® - FTLF8536P5BCL
+Finisar® - FTLF8536P5BCV-C
+Finisar® - FTLF8538P4BCL
+Fortinet® - FG-TRAN-SFP28-SR
+Gigamon Systems® - SFP-552
+H3C® - SFP-25G-SR-MM850
+HP® - 845398-B21
+HP® - 849442-001
+HP® - JL293A
+HP® - JL484A
+HP® - S2P33A
+Huawei® - 02311KNR, SFP-25G-SR
+Huawei® - 34061631-C
+IBM® - 00YD275
+Intel® - E25GSFP28SR
+Juniper Networks® - JNP-SFP-25G-SR
+Juniper Networks® - SFP-25G-SR-C
+KEMP® - LM-SFP28-25G-SR
+Lenovo® - 4M27A67041-C
+Lenovo® - 7G17A03537
+MSA Compliant - SFP-25GBASE-SR-C
+NetAPP® - X65404
+NetScout® - 321-2377
+NVIDIA® - MMA2P00-AS
+Palo Alto Networks® - SFP-25G-SR
+QLogic® - SFP25-SR-SP
+Ubiquiti® - UACC-OM-SFP28-SR
+This Cisco® SFP-25G-SR-S compatible SFP28 transceiver provides 25GBase-SR throughput up to 100m over multi-mode fiber (MMF) using a wavelength of 850nm via an LC connector. It can operate at temperatures between 0 and 70C. Our transceiver is built to meet or exceed OEM specifications and is guaranteed to be 100% compatible with Cisco®. It has been programmed, uniquely serialized, and tested for data-traffic and application to ensure that it will initialize and perform identically. All of our transceivers comply with Multi-Source Agreement (MSA) standards to provide seamless network integration. Additional product features include Digital Optical Monitoring (DOM) support which allows access to real-time operating parameters. This transceiver is Trade Agreements Act (TAA) compliant. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+ Data Sheets 
+North America
+: 13908 In stock
+United Kingdom
+: Call for availability
+11004
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Compatible OEM:
+Cisco®
+Compatible With OEM Part Number(s):
+SFP-25G-SR-S
+Form Type:
+SFP28
+Transceiver Type:
+SR
+Speed Description:
+25-Gigabit
+Wavelength:
+850nm
+Media:
+MMF
+Country Of Origin:
+USA/UK
+ECCN:
+5A991
+Reach:
+100m
+Connector:
+LC
+DOM:
+DOM
+Related Products
+Aruba Networks® XFP-SR-AU Compatible TAA 10GBase-SR XFP Transceiver (MMF, 850nm, 300m, LC, DOM)
+SKU: XFP-SR-AU-C
+Finisar® FTLX8571D3BNL Compatible TAA 10GBase-SR SFP+ Transceiver (MMF, 850nm, 300m, LC, DOM, -40 to 85C)
+SKU: FTLX8571D3BNL-C
+Amer Networks® SPPM-10GSR Compatible TAA 10GBase-SR SFP+ Transceiver (MMF, 850nm, 300m, LC, DOM)
+SKU: SPPM-10GSR-C
+Juniper Networks® BP3AM1MS Compatible TAA OC-48-SR1 SFP Transceiver (SMF, 1310nm, 2km, LC)
+SKU: BP3AM1MS-C

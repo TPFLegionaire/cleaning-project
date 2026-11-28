@@ -1,0 +1,140 @@
+Source page (slug reconstructed): https://www.prolabs.com/cisco-xfp-10g-mm-sr-c-10gbase-sr-xfp-transceiver-mmf-850nm-300m-dom-lc
+
+XFP-10G-MM-SR-C | Cisco® | Transceivers | Prolabs
+Exist
+Home
+Transceivers
+Cisco® XFP-10G-MM-SR Compatible TAA 10GBase-SR XFP Transceiver (MMF, 850nm, 300m, LC, DOM)
+Cisco® XFP-10G-MM-SR Compatible TAA 10GBase-SR XFP Transceiver (MMF, 850nm, 300m, LC, DOM)
+SKU:
+XFP-10G-MM-SR-C
+Ships from United States
+Compatible:
+ADVA® - 0061701825-02
+ADVA® - 1061701845-01
+Alcatel-Lucent Nokia® - 1AB214540002-C
+Alcatel-Lucent Nokia® - 1AB375380001
+Alcatel-Lucent Nokia® - XFP-10G-SR
+Allied Telesis® - AT-XPSR
+Amer Networks® - XFPM-10GSR
+Aruba Networks® - XFP-SR
+Aruba Networks® - XFP-SR-AU
+Avago® - AFBR-720XPDZ
+Avaya/Nortel® - AA1403005-E5
+Brocade® (Formerly) - 10G-XFP-SR
+Calix® - 100-01629-C
+Ciena® - 130-4901-900
+Ciena® - NTTP81AA
+Ciena® - NTTP86AA
+Ciena® - XCVR-000Z85
+Ciena® - XCVR-A00Z85
+Cisco® - ONS-XC-10G-SR-MM
+Cisco® - ONS-XC-8G-FC-MM
+Cisco® - XFP-10G-MM-SR
+Citrix® - 853-00003-00
+Citrix® - EW3A0000713
+Citrix® - EW3P0000560
+Citrix® - EW3Z0000588
+Cyan® - 280-0056-00
+Dell® - 320-5164
+D-Link® - DEM-421XT
+Edge-corE® - ET5302-SR
+Enterasys® - 10GBASE-SR-XFP
+Enterasys® - 10GB-SR-XFP
+Extreme Networks® - 10121
+F5 Networks® - F5-UPG-XFP-R
+Finisar® - FTLX8511D3
+Finisar® - FTLX8512D3BCL
+Fortinet® - FG-TRAN-XFP-SR
+Fujitsu® - FC95731131
+Fujitsu® - FC9686MXMM
+Gigamon Systems® - XFP-10GBASE-SR-G-C
+Hirschmann® - M-XFP-SR/LC-C
+HP® - 0231A494, JD117A, JD117B
+HP® - 3CXFP94, JD505A
+HP® - 443756-B21
+HP® - JC011A
+HP® - JD117B
+HP® - JD505A
+Huawei® - 02315176, XFP-SX-MM850
+Huawei® - 34060362
+Huawei® - XFP-SX-MM850
+IBM® - 45W2810
+Infinera® - TOM-10G-SR0-C
+Infinera® - TRX100029
+Infinera® - TRX100077
+JDSU® - PLRXXL-SC-S43-C1-C
+JDSU® - WRT-XFPMMR8
+JDSU® - WRT-XFPMMR8B
+Juniper Networks® - BP3AM4SS
+Juniper Networks® - EX-XFP-10GE-SR
+Juniper Networks® - NS-SYS-GBIC-MXSR
+Juniper Networks® - SRX-XFP-10GE-SR
+Juniper Networks® - WLC-XFP-SR
+Juniper Networks® - XFP-10GE-SR
+Juniper Networks® - XFP-10G-S
+Juniper Networks® - XFP-1XGE-SR
+LG-Ericsson® - RDH901007/1
+LG-Ericsson® - RDH90164/1
+MRV® - XFP-10GD-SX
+MSA Compliant - XFP-10GBASE-SR-C
+Netgear® - AXM751
+NetOptics® - XFPKT-SR
+Optelian® - 1003-4752
+Palo Alto Networks® - PAN-XFP-SR
+Rad® - XFP-4D
+Raptor Networks® - OPT-XFP-300
+SafeNet® - 904-40004-001
+SMC Networks® - SMC10GXFP-SR
+Sun® - X4455A
+Tellabs® - 81.X111GSR1131S
+VSS Monitoring® - VX_00015
+Zhone® - MXK-10GE-XFP-SR
+ZTE® - XFP-10GE-M
+ZTE® - XFP-10GE-S03K
+This Cisco® XFP-10G-MM-SR compatible XFP transceiver provides 10GBase-SR throughput up to 300m over multi-mode fiber (MMF) using a wavelength of 850nm via an LC connector. It can operate at temperatures between 0 and 70C. Our transceiver is built to meet or exceed OEM specifications and is guaranteed to be 100% compatible with Cisco®. It has been programmed, uniquely serialized, and tested for data-traffic and application to ensure that it will initialize and perform identically. All of our transceivers comply with Multi-Source Agreement (MSA) standards to provide seamless network integration. Additional product features include Digital Optical Monitoring (DOM) support which allows access to real-time operating parameters. This transceiver is Trade Agreements Act (TAA) compliant. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+ Data Sheets 
+North America
+: 39 In stock
+United Kingdom
+: Call for availability
+39
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Compatible OEM:
+Cisco®
+Compatible With OEM Part Number(s):
+XFP-10G-MM-SR
+Form Type:
+XFP
+Transceiver Type:
+SR
+Speed Description:
+10-Gigabit
+Wavelength:
+850nm
+Media:
+MMF
+Country Of Origin:
+USA/UK
+ECCN:
+5A991
+Reach:
+300m
+Connector:
+LC
+DOM:
+DOM
+Related Products
+Enterasys® 10GBASE-SR-XFP Compatible TAA 10GBase-SR XFP Transceiver (MMF, 850nm, 300m, LC, DOM)
+SKU: 10GBASE-SR-XFP-C
+Calix® 100-01514 Compatible TAA 10GBase-SR SFP+ Transceiver (MMF, 850nm, 300m, LC, DOM, -40 to 85C)
+SKU: 100-01514-C
+JDSU® WRT-XFPMMR8B Compatible TAA 10GBase-SR XFP Transceiver (MMF, 850nm, 300m, LC, DOM)
+SKU: WRT-XFPMMR8B-C
+Extreme Networks® 10501 Compatible TAA 25GBase-SR SFP28 Transceiver (MMF, 850nm, 100m, LC, DOM)
+SKU: 10501-C

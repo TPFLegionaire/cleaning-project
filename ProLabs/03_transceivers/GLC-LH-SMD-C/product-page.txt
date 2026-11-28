@@ -1,0 +1,326 @@
+Source page (slug reconstructed): https://www.prolabs.com/cisco-glc-lh-smd-c-1000base-lx-sfp-transceiver-smf-1310nm-10km-dom-lc
+
+GLC-LH-SMD-C | Cisco® | Transceivers | Prolabs
+Exist
+Home
+Transceivers
+Cisco® GLC-LH-SMD Compatible TAA 1000Base-LX SFP Transceiver (SMF, 1310nm, 10km, LC, DOM)
+Cisco® GLC-LH-SMD Compatible TAA 1000Base-LX SFP Transceiver (SMF, 1310nm, 10km, LC, DOM)
+SKU:
+GLC-LH-SMD-C
+Ships from United States
+Compatible:
+Accedian® - 7SN-000
+ADTRAN® - 1184560P6
+ADTRAN® - 1184561P1
+ADTRAN® - 1184561PG1
+ADTRAN® - 1200481E1
+ADTRAN® - 1200481L1
+ADTRAN® - 1200483G1
+ADTRAN® - 1442320G1
+ADTRAN® - 1442610G1C
+ADTRAN® - 1442655G1C
+ADVA® - 0061001011
+ADVA® - 0061003008
+ADVA® - 0061705805-02
+ADVA® - 0061705824
+ADVA® - 61003008
+Aerohive® - AH-ACC-SFP-1G-LX
+Alcatel-Lucent Nokia® - 109661595
+Alcatel-Lucent Nokia® - 3HE00028AA
+Alcatel-Lucent Nokia® - 3HE04116AA
+Alcatel-Lucent Nokia® - 471880A.101
+Alcatel-Lucent Nokia® - SFP-1000BASE-LX-N2-C
+Alcatel-Lucent Nokia® - SFP-1000BASE-LX-N-C
+Alcatel-Lucent Nokia® - SFP-DUAL-MM
+Alcatel-Lucent Nokia® - SFP-GIG-EXTND
+Alcatel-Lucent Nokia® - SFP-GIG-LX
+Allen-Bradley® - 1783-SFP1GLX
+Allied Telesis® - AT-SPEX
+Allied Telesis® - AT-SPLX10
+Allnet® - ALL4751
+Amer Networks® - MGBM-GSX+
+Anue® - SM1310
+Arista Networks® - SFP-1GE-LX-AR-C
+Arista Networks® - SFP-1G-LX
+Aruba Networks® - JW087A
+Aruba Networks® - SFP-LX-AU
+Avago® - AFCT-5701ALZ
+Avago® - AFCT-5701APZ
+Avago® - AFCT-5701LZ
+Avago® - AFCT-5701PZ
+Avago® - AFCT-5705APZ
+Avago® - AFCT-5705LZ
+Avago® - AFCT-5705PZ
+Avago® - AFCT-5710ALZ
+Avago® - AFCT-5710PZ
+Avago® - AFCT-5715APZ
+Avaya/Nortel® - 108873258
+Avaya/Nortel® - AA1419015, AA1419015-E5
+Avaya/Nortel® - AA1419049, AA1419049-E5, AA1419049-E6
+Avaya/Nortel® - NTTP06CF
+Avaya/Nortel® - NTTP06CF-E6
+Blackbox® - LFP413
+Brocade® - BROSFP-2MLX-15
+Brocade® (Formerly) - 95Y0555
+Brocade® (Formerly) - E1MG-LX
+Brocade® (Formerly) - E1MG-LX-A
+Brocade® (Formerly) - E1MG-LX-OM
+Brocade® (Formerly) - E1MG-LX-OM-8
+Brocade® (Formerly) - E1MG-SX2
+Brocade® (Formerly) - M-SX2
+Brocade® (Formerly) - OC48-SFP-IR1
+Brocade® (Formerly) - OC48-SFP-SR1
+Calix® - 100-01662-C
+Calix® - SFP-1000BASE-LX-CX-C
+Ciena® - B-700-1016-002
+Ciena® - NTTP01CF
+Ciena® - NTTP03CFE6
+Ciena® - NTTP06CFE6-C
+Ciena® - XCVR-010M31
+Ciena® - XCVR-010Y31
+Ciena® - XCVR-020M31
+Ciena® - XCVR-A10Y31-C
+Cisco Meraki® - MA-SFP-1GB-LX10
+Cisco Meraki® - SFP-1GB-LX10
+Cisco® - 15327-SFP-LC-LX
+Cisco® - 15454-SFP-GE+-LX
+Cisco® - DS-SFP-FC-2G-LW
+Cisco® - DS-SFP-FCGE-LW
+Cisco® - GLC-GE-DR-LX
+Cisco® - GLC-LH-SM
+Cisco® - GLC-LH-SM
+Cisco® - GLC-LH-SM, GLC-LH-SM=
+Cisco® - GLC-LH-SMD
+Cisco® - GLC-LH-SMD, GLC-LH-SMD=
+Cisco® - GLC-LH-SMD, GLC-LH-SMD=
+Cisco® - GLC-SX-MM-2K
+Cisco® - MGBLX1
+Cisco® - ONS-SC-GE-LX
+Cisco® - ONS-SE-2G-S1
+Cisco® - ONS-SE-Z1
+Cisco® - SFP-100/1000-DR-FX-C-C
+Cisco® - SFP-1000BASE-MX-1-C-C
+Cisco® - SFP-1000BASE-SX-1-C-C
+Cisco® - SFP-GE-L
+Cisco® - VIP-SFP-1GE-LXVIP-SFP-1GE-LX
+Citrix® - EW3A0000712
+Citrix® - EW3P0000559
+Citrix® - EW3Z0000587
+CommScope® - PRD-00ASFPFLR-1GE
+Coriant® - V50017-U361-K500
+Dell Force10® - GP-SFP2-1Y
+Dell Force10® - GP-SFP2-OC48-1IR1
+Dell® - 320-2879
+Dell® - 331-5309
+Dell® - 407-10934
+Dell® - 407-BBOO
+Dell® - 462-3621
+Dell® - 463-6741
+Dell® - SFP-1G-LX
+Delta® - LCP-1250B4QDRT
+D-Link® - DEM-310GT
+D-Link® - DEM-312GT2
+ECI Telecom® - OTBGE_LX
+ECI Telecom® - OTGBE_LX
+ECI Telecom® - OTR16_I3
+ECI Telecom® - X72650
+Edge-corE® - ET4201-LX
+Edge-corE® - ET4202-LX
+Enterasys® - GPIM-09
+Enterasys® - I-MGBIC-GLX
+Enterasys® - MGBIC-LC03
+Enterasys® - MGBIC-LC09
+Extreme Networks® - 10052
+Extreme Networks® - 10060H
+Extreme Networks® - 10072
+F5 Networks® - F5-UPG-SFPLX-R
+Finisar® - FTLF1318P2BCL
+Finisar® - FTLF1318P2BTL
+Finisar® - FTLF1321P1BTL
+Fortinet® - FG-TRAN-LX
+Fortinet® - FG-TRAN-SX-2K
+Fortinet® - FN-TRAN-LX
+Fujitsu® - FC95700080
+Fujitsu® - FC95700120
+Fujitsu® - FC95700170
+Fujitsu® - FC95705040
+Fujitsu® - FC95705200
+Fujitsu® - FC9685GC05-I02-C
+Fujitsu® - FC9685GC06-C
+Fujitsu® - FC9686MSSR
+Gigamon Systems® - SFP-503
+H3C® - SFP-GE-LX-SM1310-A
+H3C® - SFP-GE-LX-SM1310-D
+Hirschmann® - SFP-1000BASE-LX-HM-C
+Hirschmann® - SFP-GIG-LX/LC
+HP® - 0231A563, JD119A
+HP® - 127509-B21
+HP® - 3CSFP92, JD494A
+HP® - A6516A
+HP® - J4859C
+HP® - J4859C
+HP® - JC012A
+HP® - JD119B
+HP® - JD494A
+HP® - JF832A
+HP® - JL746A
+HP® - S0G20A
+HP® - SFP-1000BASE-SX-2-HPC-C
+Huawei® - 02311BJG, SFP-FC2G-LW
+Huawei® - 02315200-C
+Huawei® - 0231A089
+Huawei® - 0231A563
+Huawei® - 1000Base-FX
+Huawei® - 34060219
+Huawei® - 34060290
+Huawei® - 34060473
+Huawei® - 34060484
+Huawei® - 34060485
+Huawei® - 34060487
+Huawei® - PT7420-61-2W
+Huawei® - S4016067-C
+Huawei® - SFP-1.25G-LX10
+IBM® - 45W2816
+IBM® - 88Y6839
+IBM® - 90Y9424
+IBM® - BN-CKM-S-LX, 90Y9424
+Infinera® - TOM-1G-LX-A
+Infinera® - TRX100007
+Intel® - TXN22120
+ISON Tech® - TSFP-G-LX10-T
+JDSU® - SFP-1000BASE-LX-JS-C
+JDSU® - WRT-SFPS10SC1310
+JDSU® - WRT-SFPS24SC1310
+JDSU® - WRT-SFPS24SCIR1
+Juniper Networks® - BP3AM1MS
+Juniper Networks® - CTP-SFP-1GE-LX
+Juniper Networks® - EX-SFP-1GE-LX
+Juniper Networks® - EX-SFP-1GE-LX
+Juniper Networks® - EX-SFP-1GE-SX-2K
+Juniper Networks® - JX-SFP-1GE-LX
+Juniper Networks® - NS-SYS-GBIC-MLX
+Juniper Networks® - QFX-SFP-1GE-LX
+Juniper Networks® - SFP-1GE-LX
+Juniper Networks® - SFP-1G-LX-C, 740-011614
+Juniper Networks® - SFP-1OC48-SR
+Juniper Networks® - SRX-SFP-1GE-LX
+Juniper Networks® - WLC-SFP-LX
+LG-Ericsson® - RDH10244/2
+LG-Ericsson® - RDH10247/2
+LG-Ericsson® - RDH10247/25
+LG-Ericsson® - RDH10247/3
+LG-Ericsson® and ZTE® - SFP-1000BASE-LX-EZ-C
+Linksys® - LACGLX
+Marconi® - 213-1003-000
+Marconi® - SU57AE
+McAfee® - 130-0029-00
+McAfee® - MT9102A
+McData® - T8-3201
+Moxa® - SFP-1GLSXLC
+Moxa® - SFP-1GLXLC
+MRV® - SFP-GD-LX
+MRV® - SFP-GD-MX
+MRV® - SFP-MR27D-IR1
+MSA Compliant - LM-SFP-LX-C
+MSA Compliant - LX-SFP-1G-C
+MSA Compliant - SFP-1000BASE-LX-C
+MSA Compliant - SFP-1000BASE-MX-C
+MSA Compliant - SFP-1M/1GBASE-LX-C
+MSA Compliant - SFP-OC-48-SR-C
+Net Insight® - NPA0012-L101
+Netgear® - AGM-1G-MX
+Netgear® - AGM732F
+NetOptics® - SFPKT-LX
+NetScout® - 321-0433
+Nexans® - 1000 SM(LC)E L10
+N-Tron® - NTSFP-LX-10
+NVIDIA® - MC3208011-LX-C
+PacketLight® - SFP LX
+Palo Alto Networks® - PAN-SFP-LX
+Planet® - MGB-LX
+Planet® - MGB-SX2
+QLogic® - SFP2-LW-01
+Rad® - SFP-6
+Rad® - SFP-6D
+Rad® - SFP-6DH
+Rad® - SFP-6H
+RAISECOM® - USFP-GB/S1-D-R
+Raisecom® - USFP-GB/SS13-D-R-C
+Raptor Networks® - OPT-SFP-10K
+Red Lion® - FMFIBER-SFP-2K
+Redback® - RED-SFP-GE-LX
+Redback® - SFP-GE-LX
+Sixnet® - GMFIBER-SFP-10K
+Sixnet® - GMFIBER-SFP-2K
+Sixnet® - GSFIBER-SFP-10K
+SMC Networks® - SMC1GSFP-LX
+SMC Networks® - SMCBGLLCX1
+Sonicwall® - 01-SSC-9790
+Tellabs® - 81.86Z001GSLX10-R5
+Tellabs® - 82.SOC48SR1131S
+Tellabs® - TR-0012
+TP-LINK® - TL-SM311LS
+Transition Networks® - TN-SFP-LX1
+TRENDnet® - TEG-MGBLX
+TRENDnet® - TEG-MGBMX
+TRENDnet® - TEG-MGBS10
+Ubiquiti® - UF-SM-1G
+Voltaire® - OPT-90007
+Voltaire® - SFP-GE-LX-DLC
+VSS Monitoring® - VX_00018
+Waystream® PacketFront - SFP-100/1000BASE-LX
+Westermo® - 1100-0141
+Westermo® - 1100-0541
+Zhone® - SFP-GE-LX-1310-DLC
+Zhone® - SFP-SMF10H
+ZTE® - 033030100016
+ZTE® - SFP-GE-S10K
+ZyXEL® - SFP-LX-10-D
+ZyXEL® - SFP-MX1310
+This Cisco® GLC-LH-SMD compatible SFP transceiver provides 1000Base-LX throughput up to 10km over single-mode fiber (SMF) using a wavelength of 1310nm via an LC connector. It can operate at temperatures between 0 and 70C. Our transceiver is built to meet or exceed OEM specifications and is guaranteed to be 100% compatible with Cisco®. It has been programmed, uniquely serialized, and tested for data-traffic and application to ensure that it will initialize and perform identically. All of our transceivers comply with Multi-Source Agreement (MSA) standards to provide seamless network integration. Additional product features include Digital Optical Monitoring (DOM) support which allows access to real-time operating parameters. This transceiver is Trade Agreements Act (TAA) compliant. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+ Data Sheets 
+North America
+: 83707 In stock
+United Kingdom
+: 2860 In stock
+86567
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Compatible OEM:
+Cisco®
+Compatible With OEM Part Number(s):
+GLC-LH-SMD, GLC-LH-SMD=
+Form Type:
+SFP
+Transceiver Type:
+LX
+Speed Description:
+1-Gigabit
+Wavelength:
+1310nm
+Media:
+SMF
+Country Of Origin:
+USA/UK
+ECCN:
+5A991
+Reach:
+10km
+Connector:
+LC
+DOM:
+DOM
+Related Products
+Cisco® WS-G5486 Compatible TAA 1000Base-LX GBIC Transceiver (SMF, 1310nm, 10km, SC)
+SKU: WS-G5486-C
+MSA Compliant 100Base-LX SFP Transceiver (SMF, 1310nm, 10km, LC, DOM)
+SKU: SFP-100BASE-LX-C
+16m SC to LC Yellow OS2 Duplex Microboot, Snagless OFNR (Riser-Rated) SMF Fiber Patch Cable
+SKU: C-SC-LC-MB16M9SMF
+10m ALC to SC Yellow OS2 Duplex Microboot, Snagless OFNR (Riser-Rated) SMF Fiber Patch Cable
+SKU: C-ALC-SC-MB10M9SMF

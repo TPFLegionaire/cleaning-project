@@ -1,0 +1,104 @@
+Source page (slug reconstructed): https://www.prolabs.com/cisco-qsfp-100g-cu1m-c-100gbase-cu-qsfp28-qsfp28-dac-passive-twinax-1m
+
+QSFP-100G-CU1M-C | Cisco® | DACs & AOCs | Prolabs
+Exist
+Home
+DACs & AOCs
+Cisco® QSFP-100G-CU1M Compatible TAA Compliant 100GBase-CU QSFP28 to QSFP28 Direct Attach Cable (Passive Twinax, 1m)
+Cisco® QSFP-100G-CU1M Compatible TAA Compliant 100GBase-CU QSFP28 to QSFP28 Direct Attach Cable (Passive Twinax, 1m)
+SKU:
+QSFP-100G-CU1M-C
+Ships from United States
+Compatible:
+ADTRAN® - 1445010F1C-C
+ADVA® - 1051002635-01-C
+Alcatel-Lucent Nokia® - QSFP-100G-C1M-C
+Alcatel-Lucent Nokia® and Juniper Networks® - C-Q28NQ28JU-P1M
+Alcatel-Lucent Nokia® and NVIDIA® - C-Q28ALQ28MX-P1M
+Arista Networks® - CAB-Q-Q-100G-1M-C
+Arista Networks® and Calix® - C-Q28ARQ28CX-P1M
+Arista Networks® and NVIDIA® - CAB-Q-Q-100G-1M, MCP1600-C001
+Aruba Networks® - R0Z25A-C
+Aruba Networks® and Cisco® - C-Q28CIQ28AU-P1M
+Avaya/Nortel® - AA1405029-E6
+Brocade® (Formerly) - 100G-QSFP-QSFP-P-0101-C
+Calix® - QSFP-100G-PDAC1M-CX-C
+Calix® and Cisco® - C-Q28CIQ28CX-P1M
+Calix® and Juniper Networks® - C-Q28CXQ28JU-P1M
+Ciena® - 160-9452-900
+Ciena® - QSFP-100G-PDAC1M-CN2-C
+Ciena® and Juniper Networks® - C-Q28CNQ28JU-P1M
+Cisco Meraki® - MA-CBL-100G-1M
+Cisco® - QSFP-100G-CU1M
+Cisco® - QSFP28-100G-SR4-CU1M-C-C
+Cisco® & Arista Networks® - C-Q28CIQ28AR-P1M
+Cisco® & Dell® - C-Q28CIQ28DE-P1M
+Cisco® & Intel® - C-Q28CIQ28IN-P1M
+Cisco® and Juniper Networks® - C-Q28CIQ28JU-P1M
+Cisco® and NVIDIA® - C-Q28CIQ28MX-P1M
+Cisco®, Intel®, and Juniper Networks® - C-Q28CJQ28IN-P1M
+Dell® - 470-ABPY
+Dell® - DAC-QSFP28-100G-1M
+Dell® & Fortinet® - C-Q28DEQ28FT-P1M
+Dell® and Intel® - C-Q28DEQ28IN-P1M
+Edge-corE® - ET7402-DAC-1M-C
+Extreme Networks® - 100G-DACP-QSFP1M
+Extreme Networks® - 10411-C
+Extreme Networks® and NVIDIA® - MCP1600-C001
+Fortinet® - FN-CABLE-QSFP28-1
+Fortinet® - QSFP-100G-PDAC1M-FT-C
+HP® - JL271A
+Huawei® - 02311KNW
+Huawei® - QSFP28-100G-CU1M-C
+Intel® - 100CQQH3010
+Intel® and NVIDIA® - C-Q28INQ28MX-P1M
+Juniper Networks® - JNP-100G-DAC-1M
+Juniper Networks® - QFX-QSFP28-DAC-1M
+Juniper Networks® and NetApp® - JNP-100G-DAC-1M, X66211A-1
+Juniper Networks® and NVIDIA® - C-Q28JUQ28MX-P1M
+MSA Compliant - QSFP-100G-PDAC1M-C
+NetAPP® - X66211A-1
+NetAPP® - X66211B-1
+NVIDIA® and Palo Alto Networks® - C-Q28PAQ28MX-P1M
+Palo Alto Networks® - QSFP-100G-PDAC1M-PA-C
+Ruckus Wireless® - E100G-QSFP-QSFP-P-0101-C
+This is a Cisco® QSFP-100G-CU1M compatible 100GBase-CU QSFP28 to QSFP28 direct attach cable that operates over passive copper with a maximum reach of 1.0m (3.3ft). It has been programmed, uniquely serialized, and data-traffic and application tested to ensure it is 100% compliant and functional. This direct attach cable is TAA (Trade Agreements Act) compliant, and is built to comply with MSA (Multi-Source Agreement) standards. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+ Data Sheets 
+North America
+: Call for availability
+United Kingdom
+: 1 In stock
+-5
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Active/Passive:
+Passive
+Compatible OEM:
+Cisco®
+Compatible With OEM Part Number(s):
+QSFP-100G-CU1M
+Form Type:
+QSFP28 to QSFP28
+Length (m):
+1
+Speed:
+100GBase
+Speed Description:
+100-Gigabit
+Transceiver Type:
+CU
+Media:
+Copper
+ECCN:
+5A991
+Country Of Origin:
+USA/UK
+Related Products
+Avaya/Nortel® AA1419050-E6 Compatible TAA Compliant 1000Base-XD SFP Transceiver (SMF, 1310nm, 40km, LC, DOM)
+SKU: AA1419050-E6-C
+Alcatel-Lucent Nokia® XFP-10G-35DWD80 Compatible TAA 10GBase-DWDM XFP Transceiver 100GHz (SMF, 1549.32nm, 80km, LC, DOM)
+SKU: XFP-10G-35DWD80-C

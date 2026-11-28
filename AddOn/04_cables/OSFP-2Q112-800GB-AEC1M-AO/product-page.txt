@@ -1,0 +1,91 @@
+Source: https://www.addonnetworks.com/products/dacs-aocs/industry-standard/osfp-to-2xqsfp112/800gbase/osfp-2q112-800gb-aec1m-ao
+
+OSFP-2Q112-800GB-AEC1M-AO | Industry Standard | DACs… - AddOn Networks
+ Products
+ Solutions
+ Built for AI
+ Why AddOn
+ Support
+ About Us
+ Where to Buy
+Quote
+Quote List
+ Your cart is empty, why not try 
+searching for products
+?
+Search
+Products
+Content
+All
+System
+Part No.
+Select OEM
+Search 
+Network Upgrades
+Network Cabling
+DACs & AOCs
+Industry Standard
+OSFP to 2xQSFP112
+800GBase
+OSFP-2Q112-800GB-AEC1M-AO
+MSA Compliant 800GBase-AEC OSFP to 2xQSFP112 Active Electrical Cable (AEC, 1m, CMIS 5.0)
+SKU: OSFP-2Q112-800GB-AEC1M-AO
+ Add to quote 
+Share
+North America: 
+0 in stock
+United Kingdom: 
+0 in stock
+Belgium: 
+0 in stock
+Specifications
+This is an MSA compliant 800GBase-AEC QSFP to 2xQSFP112 active electrical cable that operates over active copper with a maximum reach of 1.0m (3.3ft). It has been programmed, uniquely serialized, and data-traffic and application tested to ensure it is 100% compliant and functional. This active electrical cable is built to comply with MSA (Multi-Source Agreement) standards. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+Technical Specification
+Active or Passive
+Active
+Compatible OEM
+MSA Compliant
+Environment
+0 to 70°C
+Form Type
+OSFP to 2xQSFP112
+Length (ft)
+3.3
+Length (m)
+1
+Media
+Copper
+Speed
+800GBase
+Speed Description
+800-Gigabit
+Transceiver Type
+AEC
+Physical Specification
+Product Shipping Dimension(HxWxD)
+1.5 in. x 9 in. x 12 in.
+Product Shipping Weight(LB)
+0.4
+Miscellaneous
+ECCN
+5A991
+HTS-Harmonized Code (UK)
+85176200
+HTS-Harmonized Code (US)
+8517.62.0090
+TAA Compliant
+No
+UNSPSC Code
+26121609
+UPC Code
+199278135320
+What's In The Box
+1x active electrical cable
+Warranty
+Limited Lifetime
+Related Products
+Documents
+OSFP-2Q112-800GB-AEC1M-AO_Datasheets_EN.pdf
+© 2026 AddOn Networks. All rights reserved
+Privacy
+Contact us

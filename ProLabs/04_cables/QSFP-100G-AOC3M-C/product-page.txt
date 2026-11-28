@@ -1,0 +1,90 @@
+Source page (slug reconstructed): https://www.prolabs.com/cisco-qsfp-100g-aoc3m-c-100gbase-qsfp28-qsfp28-aoc-850nm-mmf-3m
+
+QSFP-100G-AOC3M-C | Cisco® | DACs & AOCs | Prolabs
+Exist
+Home
+DACs & AOCs
+Cisco® QSFP-100G-AOC3M Compatible TAA Compliant 100GBase-AOC QSFP28 to QSFP28 Direct Attach Cable (850nm, MMF, 3m)
+Cisco® QSFP-100G-AOC3M Compatible TAA Compliant 100GBase-AOC QSFP28 to QSFP28 Direct Attach Cable (850nm, MMF, 3m)
+SKU:
+QSFP-100G-AOC3M-C
+Ships from United States
+Compatible:
+ADTRAN® - 1445019F3C
+Alcatel-Lucent Nokia® - QSFP-100GB-AOC3M-AL-C
+Arista Networks® - AOC-Q-Q-100G-3M-C
+Arista Networks® & Alcatel-Lucent Nokia® - AOC-Q-Q-100G-3M
+Arista Networks® & Intel® - AOC-Q-Q-100G-3M, 100FRRF0030
+Arista Networks® & Palo Alto Networks® - AOC-Q-Q-100G-3M
+Arista Networks® and NVIDIA® - AOC-Q-Q-100G-3M, MFA1A00-C003
+Brocade® (Formerly) - 100G-QSFP-QSFP-AOC-0301-C
+Ciena® - QSFP-100GB-AOC3M-CN2-C
+Cisco® - QSFP-100G-AOC3M
+Cisco® & Ciena® - QSFP-100G-AOC3M
+Cisco® & Dell® - C-Q28CIQ28DE-O3M
+Cisco® and NVIDIA® - C-Q28CIQ28MX-O3M
+Dell® - 470-ACLU
+Dell® - AOC-Q28-100G-3M-C
+Dell® - AOC-QSFP28-100G-3M
+Dell® & Fortinet® - 470-ACLU-AO
+Dell® & Mellanox® - C-Q28DEQ28EX-O3M
+Dell® and NVIDIA® - C-Q28DEQ28MX-O3M
+Edge-corE® - ET7402-AOC-3M
+Extreme Networks® - QSFP-100GB-AOC3M-EX-C
+Finisar® - FCBN425QB1C03
+Finisar® - FCBN425QE2C03
+Fortinet® - QSFP-100GB-AOC3M-FT-C
+HP® - JL276A-3M
+HP® - QSFP-100GB-AOC3M-HP-C
+HP® & Dell® - JL276A-3M, 470-ACLU
+Huawei® - 02311KNQ-3M
+Intel® - 100FRRF0030
+Intel® and NVIDIA® - C-Q28INQ28MX-O3M
+Juniper Networks® - JNP-100G-AOC-3M
+Juniper Networks® & Fortinet® - JNP-100G-AOC-3M-AO
+MSA Compliant - QSFP-100GB-AOC3M-C
+NVIDIA® - MFA1A00-C003
+NVIDIA® - MFA1A00-E003
+Palo Alto Networks® - PAN-QSFP28-AOC-3M
+This is a Cisco® QSFP-100G-AOC3M compatible 100GBase-AOC QSFP28 to QSFP28 active optical cable that operates over multi-mode fiber with a maximum reach of 3.0m (9.8ft). At a wavelength of 850nm, it has been programmed, uniquely serialized, and data-traffic and application tested to ensure it is 100% compliant and functional. This active optical cable is TAA (Trade Agreements Act) compliant, and is built to comply with MSA (Multi-Source Agreement) standards. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+ Data Sheets 
+North America
+: 417 In stock
+United Kingdom
+: 88 In stock
+505
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Active/Passive:
+Active
+Compatible OEM:
+Cisco®
+Compatible With OEM Part Number(s):
+QSFP-100G-AOC3M
+Form Type:
+QSFP28 to QSFP28
+Length (m):
+3
+Speed:
+100GBase
+Speed Description:
+100-Gigabit
+Transceiver Type:
+AOC
+Media:
+Fiber
+ECCN:
+5A991
+Country Of Origin:
+USA/UK
+Related Products
+Enterasys® MGBIC-BX10-D Compatible TAA 1000Base-BX SFP Transceiver (SMF, 1490nmTx/1310nmRx, 10km, LC, DOM)
+SKU: MGBIC-BX10-D-C
+Alcatel-Lucent Nokia® XFP-10G-25DWD80 Compatible TAA 10GBase-DWDM XFP Transceiver 100GHz (SMF, 1557.36nm, 80km, LC, DOM)
+SKU: XFP-10G-25DWD80-C
+10ft Black CAT 5E PVC Ethernet Cable Snagless Bubble Boot RJ-45 M/M
+SKU: C-10FCAT5E-BK

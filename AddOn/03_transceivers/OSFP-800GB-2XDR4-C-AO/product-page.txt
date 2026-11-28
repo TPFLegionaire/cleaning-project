@@ -1,0 +1,93 @@
+Source: https://www.addonnetworks.com/products/transceivers/cisco/osfp112-ihs/800gbase/osfp-800gb-2xdr4-c-ao
+
+OSFP-800GB-2XDR4-C-AO | Cisco® | Transceivers - AddOn Networks
+ Products
+ Solutions
+ Built for AI
+ Why AddOn
+ Support
+ About Us
+ Where to Buy
+Quote
+Quote List
+ Your cart is empty, why not try 
+searching for products
+?
+Search
+Products
+Content
+All
+System
+Part No.
+Select OEM
+Search 
+Network Upgrades
+Transceivers
+Cisco
+®
+OSFP112-IHS
+800GBase
+OSFP-800GB-2XDR4-C-AO
+Cisco® Compatible TAA 800GBase-2xDR4 PAM4 OSFP112-IHS Transceiver (SMF, 1310nm, 500m, 2xMPO-12, DOM, CMIS 5)
+SKU: OSFP-800GB-2XDR4-C-AO
+ Add to quote 
+Share
+North America: 
+1 in stock
+United Kingdom: 
+0 in stock
+Belgium: 
+0 in stock
+Specifications
+This Cisco® compatible OSFP112-IHS transceiver provides 800GBase-2xDR4 throughput up to 500m over single-mode fiber (SMF) PAM4 using a wavelength of 1310nm via a 2xMPO-12 connector. It can operate at temperatures between 0 and 70C. All of our transceivers are built to comply with Multi-Source Agreement (MSA) standards and are uniquely serialized and tested for data-traffic and application to ensure seamless network integration. Additional product features include Digital Optical Monitoring (DOM) support which allows access to real-time operating parameters. This transceiver is Trade Agreements Act (TAA) compliant. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+Technical Specification
+Compatible OEM
+Cisco®
+Connector
+2xMPO-12
+Form Type
+OSFP112-IHS
+Reach
+500m
+Transceiver Type
+2xDR4
+Wavelength
+1310nm
+Speed Description
+800-Gigabit
+Speed
+800GBase
+DOM
+DOM
+Media
+SMF
+Laser Class
+1
+Physical Specification
+Product Shipping Dimension(HxWxD)
+1.2 in. x 2.75 in. x 4.75 in.
+Product Shipping Weight(LB)
+0.4
+Miscellaneous
+ECCN
+5A991
+HTS-Harmonized Code (UK)
+85176200
+HTS-Harmonized Code (US)
+8517.62.0090
+TAA Compliant
+Yes
+UNSPSC Code
+43201553
+UPC Code
+199278039802
+What's In The Box
+1x transceiver
+Warranty
+Limited Lifetime
+Related Products
+Documents
+OSFP-800GB-2XDR4-C-AO_Datasheets_EN.pdf
+© 2026 AddOn Networks. All rights reserved
+Privacy
+Contact us

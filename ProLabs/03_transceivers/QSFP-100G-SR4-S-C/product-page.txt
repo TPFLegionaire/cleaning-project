@@ -1,0 +1,124 @@
+Source page (slug reconstructed): https://www.prolabs.com/cisco-qsfp-100g-sr4-s-c-100gbase-sr4-qsfp28-transceiver-mmf-850nm-100m-dom-mpo
+
+QSFP-100G-SR4-S-C | Cisco® | Transceivers | Prolabs
+Exist
+Home
+Transceivers
+Cisco® QSFP-100G-SR4-S Compatible TAA 100GBase-SR4 QSFP28 Transceiver (MMF, 850nm, 100m, MPO, DOM)
+Cisco® QSFP-100G-SR4-S Compatible TAA 100GBase-SR4 QSFP28 Transceiver (MMF, 850nm, 100m, MPO, DOM)
+SKU:
+QSFP-100G-SR4-S-C
+Ships from United States
+Compatible:
+A10 Networks® - THSK-QSFP28-SR4-C
+ADTRAN® - 1445510F1C
+ADVA® - 1061480210-01
+ADVA® - 1061800724-01
+Alcatel-Lucent Nokia® - 3AL82099AA
+Alcatel-Lucent Nokia® - 3FE73401AA
+Alcatel-Lucent Nokia® - AL-QSFP-100G-SR4
+Arista Networks® - QSFP-100G-SR4
+Arista Networks® - QSFP-100G-SR4-C
+Brocade® (Formerly) - 100G-QSFP28-SR4
+Calix® - 100-04650-C
+Chelsio® - SM100G-SR
+Ciena® - 160-9400-900
+Ciena® - XCVR-Q00Z85
+Cisco Meraki® - MA-QSFP-100G-SR4
+Cisco® - QSFP-100G-SL4-C
+Cisco® - QSFP-100G-SR4-S
+Dell® - 407-BBWV
+Dell® - Q28-100G-ESR4
+Dell® - Q28-100G-SR4
+Dell® - QSFP-100G-SR4
+Dell® - QSFP28-100G-SR4
+ECI Telecom® - OTR100Q28-SR4-C
+Edge-corE® - ET7402-SR4-C
+Extreme Networks® - 10401
+F5 Networks® - F5-UPG-QSFP28-SR4
+Finisar® - FTLC9551REPM
+Finisar® - FTLC9558REPM
+Fortinet® - FG-TRAN-QSFP28-SR4
+Fortinet® - FN-TRAN-QSFP28-SR
+Gigamon Systems® - Q28-502
+H3C® - QSFP-100G-SR4-MM850-C
+HP® - 845966-B21
+HP® - 849443-001
+HP® - 849443-B21
+HP® - JL274A
+HP® - JL309A
+HP® - Q2F19A-C
+Huawei® - 02311GBW
+Huawei® - 02311NTY
+Huawei® - 34061089
+Huawei® - 34061400
+Huawei® - 34061492
+Huawei® - QSFP-100G-SR4-HUW-C
+Infinera® - TOM-100G-Q-SR4
+Intel® - E100GQSFP28SRX-C
+Juniper Networks® - JNP-QSFP-100G-SR4
+Juniper Networks® - JNP-QSFP-100G-SR4
+Juniper Networks® - QSFP-100GBASE-SR4
+Juniper Networks® - QSFP-100G-SR4-C
+KEMP® - LM-QSFP28-100G-SR
+LG-Ericsson® - RDH10270/15
+LG-Ericsson® - RDH10272/15
+MikroTik® - QSFP28-100GB-SR4-MK-C
+MSA Compliant - QSFP28-100GB-SR-C
+Net Insight® - NPA0144-SR40-C
+NetAPP® - X65405
+NetOptics® - QSFP28-100GB-SR4-NO-C
+NetScout® - 321-2133
+NetScout® - 321-2203
+NetScout® - 321-2318
+NVIDIA® - MMA1B00-C100D
+Optelian® - 1029-3600
+Palo Alto Networks® - PAN-QSFP28-100GBASE-SR4
+Rad® - QSFP28-2D
+Ruckus Wireless® - E100G-QSFP28-SR4-A
+This Cisco® QSFP-100G-SR4-S compatible QSFP28 transceiver provides 100GBase-SR4 throughput up to 100m over OM4 multi-mode fiber (MMF) using a wavelength of 850nm via an MPO connector. Our transceiver is built to meet or exceed OEM specifications and is guaranteed to be 100% compatible with Cisco®. It has been programmed, uniquely serialized, and tested for data-traffic and application to ensure that it will initialize and perform identically. All of our transceivers comply with Multi-Source Agreement (MSA) standards to provide seamless network integration. Additional product features include Digital Optical Monitoring (DOM) support which allows access to real-time operating parameters. This transceiver is Trade Agreements Act (TAA) compliant. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+ Data Sheets 
+North America
+: 1335 In stock
+United Kingdom
+: 1609 In stock
+2944
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Compatible OEM:
+Cisco®
+Compatible With OEM Part Number(s):
+QSFP-100G-SR4-S
+Form Type:
+QSFP28
+Transceiver Type:
+SR4
+Speed Description:
+100-Gigabit
+Wavelength:
+850nm
+Media:
+MMF
+Country Of Origin:
+USA/UK
+ECCN:
+5A991
+Reach:
+100m
+Connector:
+MPO
+DOM:
+DOM
+Related Products
+Arista Networks® QSFP-40G-XSR4 Compatible TAA Compliant 40GBase-SR4 QSFP+ Transceiver (MMF, 850nm, 400m, MPO, DOM)
+SKU: QSFP-40G-XSR4-AR-C
+Avago® AFBR-79EIDZ Compatible TAA 40GBase-SR4 QSFP+ Transceiver (MMF, 850nm, 150m, MPO, DOM)
+SKU: AFBR-79EIDZ-C
+Dell® Q28-100G-SR4 Compatible TAA 100GBase-SR4 QSFP28 Transceiver (MMF, 850nm, 100m, MPO, DOM)
+SKU: Q28-100G-SR4-DE-C
+Edge-corE® ET6401-SR4 Compatible TAA 40GBase-SR4 QSFP+ Transceiver (MMF, 850nm, 150m, MPO, DOM)
+SKU: ET6401-SR4-C

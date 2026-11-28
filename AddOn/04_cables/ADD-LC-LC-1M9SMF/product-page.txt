@@ -1,0 +1,157 @@
+Source: https://www.addonnetworks.com/products/patch-cables/industry-standard/add-lc-lc-1m9smf
+
+ADD-LC-LC-1M9SMF | Industry Standard | Patch Cables - AddOn Networks
+ Products
+ Solutions
+ Built for AI
+ Why AddOn
+ Support
+ About Us
+ Where to Buy
+Quote
+Quote List
+ Your cart is empty, why not try 
+searching for products
+?
+Search
+Products
+Content
+All
+System
+Part No.
+Select OEM
+Search 
+Network Upgrades
+Network Cabling
+Patch Cables
+Industry Standard
+ADD-LC-LC-1M9SMF
+1m LC to LC Yellow OS2 Duplex OFNR (Riser-Rated) SMF Fiber Patch Cable
+SKU: ADD-LC-LC-1M9SMF
+ Add to quote 
+Share
+North America: 
+368 in stock
+United Kingdom: 
+0 in stock
+Belgium: 
+0 in stock
+Available from the following dealers:
+Specifications
+This is a 1m LC to LC Yellow OS2 Duplex OFNR (Riser-Rated) SMF Fiber Patch Cable. OS2 fiber optic cable is a high-performance single-mode fiber designed for long-distance data transmission, making it ideal for businesses requiring reliable and fast network connections over longer distances up to 200 kilometers. Engineered for low signal loss and high-density deployments, supporting transmission speeds from 1G up to 400G, 800G, and multi-Terabit (1.6T+) architectures across enterprise networks, data centers, and high-performance computing environments. OFNR riser fiber cable jackets are designed for vertical installations in building risers, providing fire-resistant protection to ensure safe data transmission between floors. These cables meet strict safety standards, making them ideal for businesses that need reliable, in-building network infrastructure without the risk of fire spreading through conduits. The Standard Boot option provides reliable and straightforward connections for fiber cables, making it an economical choice for various networking applications. Ideal for businesses that require dependable performance without the complexity, this option ensures consistent data transmission in everyday network setups. Our cables are TIA compliant, ensuring performance for all networking needs.
+Technical Specification
+Compatible OEM
+Industry Standard
+Compatible With OEM Part Number(s)
+29191
+Environment
+Indoor
+Fiber Type
+SMF
+Connector
+LC (Male) to LC (Male)
+Color
+Yellow
+Shielded
+No
+Strand Count
+2
+Cable Mode
+Duplex
+Jacket Type
+Riser
+Termination Type
+Crossover
+Core/Cladding
+9/125µm
+Fiber Termination
+UPC - Ultra Physical Contact
+Length (m)
+1
+Length (ft)
+3.28
+Polarity
+Type A-B
+Cable Type
+OS2
+Cable Length
+1m
+Armored
+No
+Bend Insensitivity (ITU)
+ITU-T G.657
+Connector 1 Ferrule Polish Type
+UPC (Ultra Physical Contact)
+Connector 2 Ferrule Polish Type
+UPC (Ultra Physical Contact)
+Insertion Loss Grade
+Grade C
+Fire Rating
+Riser (OFNR)
+Jacket Material
+PVC (Polyvinyl Chloride)
+Outer Diameter
+2.0mm
+Connector 1 Boot Style
+Standard Boot
+Connector 2 Boot Style
+Standard Boot
+Connector 1 Color
+Blue
+Connector 2 Color
+Blue
+Bend Insensitivity (TIA)
+TIA-568.3-D
+Physical Specification
+Product Shipping Dimension(HxWxD)
+5 in. x 2.75 in. x 4.75 in.
+Product Shipping Weight(LB)
+0.2
+Kit
+No Kit - 1 Piece
+Miscellaneous
+ECCN
+EAR99
+HTS-Harmonized Code (UK)
+85447000
+HTS-Harmonized Code (US)
+8544.70.0000
+TAA Compliant
+No
+UNSPSC Code
+26121609
+UPC Code
+821455033326
+What's In The Box
+1x patch cable
+Part Numbers
+AddOn Part#
+ADD-LC-LC-1M9SMF
+Charter Spectrum®
+1014716
+Ingram Micro®
+PD6320
+Ingram Micro® Canada
+6570CR
+Ingram Micro® Canada
+296B1P
+Ingram Micro® Canada
+EK2011
+Ingram Micro® UK
+4F31435
+Insight Electronics®
+ADD-LC-LC-1M9SMF
+TD Synnex CA
+5556240
+TD Synnex UK
+5372559
+TD Synnex US
+4070423
+Warranty
+Limited Lifetime
+Related Products
+Documents
+ADD-LC-LC-1M9SMF_Datasheets_EN.pdf
+© 2026 AddOn Networks. All rights reserved
+Privacy
+Contact us

@@ -1,0 +1,73 @@
+Source page (slug reconstructed): https://www.prolabs.com/cisco-sfp-10g-aoc1m-c-10gbase-sfp-plus-sfp-plus-aoc-850nm-mmf-1m
+
+SFP-10G-AOC1M-C | Cisco® | DACs & AOCs | Prolabs
+Exist
+Home
+DACs & AOCs
+Cisco® SFP-10G-AOC1M Compatible TAA Compliant 10GBase-AOC SFP+ Active Optical Cable (850nm, MMF, 1m)
+Cisco® SFP-10G-AOC1M Compatible TAA Compliant 10GBase-AOC SFP+ Active Optical Cable (850nm, MMF, 1m)
+SKU:
+SFP-10G-AOC1M-C
+Ships from United States
+Compatible:
+ADTRAN® - SFP-10GB-AOC1M-AT-C
+ADTRAN® & Juniper Networks® - C-SATSJU-AOC1M
+Arista Networks® - AOC-S-S-10G-1M-C
+Avago® - AFBR-2CAR01Z
+Brocade® (Formerly) - 10GE-SFPP-AOC-0101-C
+Calix® - 100-01793-AOC-C
+Cisco® - SFP-10G-AOC1M
+Cisco® & Calix® - SFP-10G-AOC1M, 100-01793-AOC
+Dell Force10® - CBL-10GSFP-AOC1M
+Dell® - 332-1665-AOC-C
+Dell® - AOC-SFP-10G-1M
+Dell® & Intel® - AOC-SFP-10G-1M, XAOCBL-1M
+Dell® and NVIDIA® - AOC-SFP-10G-1M
+Enterasys® - 10GB-F1-SFPP-C
+Finisar® - FCBG110SD1C01
+Finisar® - FCBG110SD1C01B
+HP® - JD092B-AOC1M
+Huawei® - 02310QWG-C
+Intel® - XAOCBL-1M-C
+Juniper Networks® - EX-SFP-10GE-AOC-1M
+Juniper Networks® - JNP-10G-AOC-1M
+Juniper Networks® & Palo Alto Networks® - C-SJUSPA-AOC1M
+MSA Compliant - SFP-10GB-AOC-1M-C
+MSA Compliant - SFP-10GB-AOC1M-C
+NVIDIA® - SFP-10GB-AOC1M-MX-C
+Palo Alto Networks® - PAN-SFP-PLUS-AOC1M
+This is a Cisco® SFP-10G-AOC1M compatible 10GBase-AOC SFP+ to SFP+ active optical cable that operates over multi-mode fiber with a maximum reach of 1.0m (3.3ft). At a wavelength of 850nm, it has been programmed, uniquely serialized, and data-traffic and application tested to ensure it is 100% compliant and functional. This active optical cable is TAA (Trade Agreements Act) compliant, and is built to comply with MSA (Multi-Source Agreement) standards. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+ Data Sheets 
+North America
+: 102 In stock
+United Kingdom
+: 10 In stock
+112
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Active/Passive:
+Active
+Compatible OEM:
+Cisco®
+Compatible With OEM Part Number(s):
+SFP-10G-AOC1M
+Form Type:
+SFP+ to SFP+
+Length (m):
+1
+Speed:
+10GBase
+Speed Description:
+10-Gigabit
+Transceiver Type:
+AOC
+Media:
+Fiber
+ECCN:
+5A991
+Country Of Origin:
+USA/UK

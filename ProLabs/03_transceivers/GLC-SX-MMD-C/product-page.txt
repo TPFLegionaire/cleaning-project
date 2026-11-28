@@ -1,0 +1,267 @@
+Source page (slug reconstructed): https://www.prolabs.com/cisco-glc-sx-mmd-c-1000base-sx-sfp-transceiver-mmf-850nm-550m-dom-lc
+
+GLC-SX-MMD-C | Cisco® | Transceivers | Prolabs
+Exist
+Home
+Transceivers
+Cisco® GLC-SX-MMD Compatible TAA 1000Base-SX SFP Transceiver (MMF, 850nm, 550m, LC, DOM, 0 to 70C)
+Cisco® GLC-SX-MMD Compatible TAA 1000Base-SX SFP Transceiver (MMF, 850nm, 550m, LC, DOM, 0 to 70C)
+SKU:
+GLC-SX-MMD-C
+Ships from United States
+Compatible:
+Accedian® - 7SM-000
+ADTRAN® - 1184561P3
+ADTRAN® - 1184561PG3
+ADTRAN® - 1200480E1
+ADTRAN® - 1200480L1
+ADTRAN® - 1200482G1
+ADVA® - 0061001010-C
+ADVA® - 0061003006
+ADVA® - 0061004008
+ADVA® - 0061705844-03
+Aerohive® - AH-ACC-SFP-1G-SX
+Alcatel-Lucent Nokia® - 3HE00027AA
+Alcatel-Lucent Nokia® - SFP-1000BASE-SX-N-C
+Alcatel-Lucent Nokia® - SFP-GIG-SX
+Allen-Bradley® - 1783-SFP1GSX
+Allied Telesis® - AT-SPSX
+Allnet® - ALL4750
+Amer Networks® - MGBM-GSX
+Anue® - MM850
+Arista Networks® - SFP-1G-SX
+Aruba Networks® - JW088A
+Aruba Networks® - SFP-SX-AU
+Avago® - AFBR-5701ALZ
+Avago® - AFBR-5701APZ
+Avago® - AFBR-5701LZ
+Avago® - AFBR-5701PZ
+Avago® - AFBR-5705APZ
+Avago® - AFBR-5705LZ
+Avago® - AFBR-5705PZ
+Avago® - AFBR-5710ALZ
+Avago® - AFBR-5710APZ
+Avago® - AFBR-5710LZ
+Avago® - AFBR-5710PZ
+Avago® - AFBR-5715ALZ
+Avago® - AFBR-5715LZ
+Avago® - AFBR-5715PZ
+Avago® - AFBR-57L5APZ
+Avaya/Nortel® - 108873241
+Avaya/Nortel® - AA1419013
+Avaya/Nortel® - AA1419013, AA1419013-E5
+Avaya/Nortel® - AA1419048, AA1419048-E5, AA1419048-E6
+Brocade® - BROSFP-2MSX
+Brocade® (Formerly) - 95Y0552
+Brocade® (Formerly) - E1MG-SX
+Brocade® (Formerly) - E1MG-SX-OM
+Brocade® (Formerly) - M-SX
+Calix® - SFP-1000BASE-SX-CX-C
+Ciena® - 133-8ST1-E00
+Ciena® - B-700-1016-001
+Ciena® - NTTP01AF
+Ciena® - NTTP01CFE6
+Ciena® - NTTP06AFE6
+Ciena® - XCVR-000G85
+Ciena® - XCVR-A00G85
+Ciena® - XCVR-B00G85-C
+Cisco Meraki® - MA-SFP-1GB-SX
+Cisco Meraki® - SFP-1GB-SX
+Cisco® - 15327-SFP-LC-SX
+Cisco® - 15454-SFP-GEFC-SX
+Cisco® - 15454-SFP-LC-SX
+Cisco® - 790-10080
+Cisco® - DS-SFP-FC-2G-SW
+Cisco® - DS-SFP-FCGE-SW
+Cisco® - GLC-SX-MM
+Cisco® - GLC-SX-MM, GLC-SX-MM=
+Cisco® - GLC-SX-MM, GLC-SX-MM=
+Cisco® - GLC-SX-MMD
+Cisco® - GLC-SX-MMD
+Cisco® - GLC-SX-MMD, GLC-SX-MMD=
+Cisco® - MGBSX1
+Cisco® - ONS-SC-GE-SX
+Cisco® - SFP-GE-S
+Cisco® - SFP-WDM-850-0500
+Citrix® - ACC-SFPF
+Citrix® - EG3B0000086
+Citrix® - EG3C0000086
+Citrix® - EG3D0000086
+Citrix® - EW3A0000234
+Citrix® - EW3P0000142
+Citrix® - EW3Z0000086
+CommScope® - PRD-00ASFPFSR-1GE
+Coriant® - V50017-U345-K500
+Cyan® - 280-0045-00
+Dell Force10® - GP-SFP2-1S
+Dell® - 320-2881
+Dell® - 331-5308
+Dell® - 407-10933
+Dell® - 407-BBOR
+Dell® - 462-3620
+Dell® - 463-6766
+Dell® - 920338-02L
+Dell® - OGF76J-C
+Dell® - SFP-1G-SX
+D-Link® - DEM-311GT
+ECI Telecom® - OTBGE_SX
+Edge-corE® - ET4201-SX
+Edge-corE® - ET4202-SX
+Enterasys® - I-MGBIC-GSX
+Enterasys® - MGBIC-LC01
+Enterasys® - MGBIC-LC03
+Extreme Networks® - 10051
+Extreme Networks® - 10071
+F5 Networks® - F5-UPG-SFP-R
+Finisar® - FTLF8519P2BCL
+Finisar® - FTLF8519P2BNL
+Finisar® - FTLF8519P2BTL
+Finisar® - FTLF8519P3BTL
+Fortinet® - FG-TRAN-SX
+Fortinet® - FN-TRAN-SX
+Fujitsu® - FC95705000
+Fujitsu® - FC95705030
+Fujitsu® - FC9686TSMM
+Gigamon Systems® - SFP-502
+H3C® - SFP-GE-SX-MM850-A
+Hirschmann® - M-SFP-SX/LC
+Hirschmann® - MTS-SFP-1G-SX/LC
+HP® - 0231A562
+HP® - 0231A562, JD118A, JD118B
+HP® - 300834-B21
+HP® - 3CSFP91, JD493A
+HP® - 3CSFP91, JD493A
+HP® - A6515A
+HP® - J4858A
+HP® - J4858C
+HP® - J4858C
+HP® - J4858D
+HP® - JC013A
+HP® - JD118B
+HP® - JL745A
+HP® - R9D16A-C
+Huawei® - 02315204
+Huawei® - SFP-1.25G-SX
+Huawei® - SFP-GE-SX-MM850
+IBM® - 45W2815
+IBM® - 81Y1622
+IBM® - 88Y6062
+IBM® - 88Y6836
+IBM® - BN-CKM-S-SX, 81Y1622
+Infinera® - TOM-1G-SX-A
+Intel® - TXN31111
+JDSU® - PLRXPL-VI-S24-22
+JDSU® - WRT-SFPM20SC0850
+Juniper Networks® - CTP-SFP-1GE-SX
+Juniper Networks® - EX-SFP-1GE-SX
+Juniper Networks® - JX-SFP-1GE-SX
+Juniper Networks® - NS-SYS-GBIC-MSX
+Juniper Networks® - QFX-SFP-1GE-SX
+Juniper Networks® - SFP-1GE-SX
+Juniper Networks® - SRX-SFP-1GE-SX
+Juniper Networks® - WLC-SFP-SX
+KEMP® - LM-SFP-SX
+LG-Ericsson® - RDH90120/42009
+LG-Ericsson® - SFP1G-SX
+Linksys® - LACGSX
+Marconi® - 213-1002-000
+McAfee® - 130-1000-00
+McAfee® - MT9101A
+McData® - 100-M5-SN-I
+McData® - T8-3200
+Mikrotik® - S-85DLC05D
+Moxa® - SFP-1GSXLC
+MRV® - SFP-DGD-SX
+MSA Compliant - SFP-1000BASE-SX-C
+MSA Compliant - SFP-1M/1GBASE-SX-C
+MSA Compliant - SFP-2GBASE-SW-C
+Napatech® - SFP-SX
+Net Insight® - NPA0012-S011
+Netgear® - AGM731F
+NetOptics® - SFPKT-SX
+NetScout® - 321-0435
+NetScout® - 321-1582
+N-Tron® - NTSFP-SX
+NVIDIA® - MC3208011-SX
+Omnitron® - 7206-0
+Opnext® - TRF2716AALB400
+Opnext® - TRF2716AALB465
+PacketLight® - SFP SX
+Palo Alto Networks® - PAN-SFP-SX
+Planet® - MGB-TSX
+QLogic® - SFP2-SW-01
+Rad® - SFP-5
+Rad® - SFP-5D
+Rad® - SFP-5H
+Raptor Networks® - OPT-SFP-300
+Redback® - FTRJ8519P1BNL
+Redback® - RED-SFP-GE-SX
+Redback® - SFP-GE-SX
+Sixnet® - GMFIBER-SFP-500
+Sixnet® - GMFIBER-SFP-500K
+SMC Networks® - SMC1GSFP-SX
+SMC Networks® - SMCBGSLCX1
+Sonicwall® - 01-SSC-9789
+Sun® - 370-5211
+Tellabs® - 81.S1GBESX1851M
+Tellabs® - 82.S1GBESX1851M
+TP-LINK® - TL-SM311LM
+Transition Networks® - TN-SFP-SXD
+TRENDnet® - TEG-MGBSX
+Ubiquiti® - UACC-OM-MM-1G-D
+Viptela® - VIP-SFP-1GE-SX
+Voltaire® - OPT-90005
+Voltaire® - SFP-GE-SX-DLC
+VSS Monitoring® - VX_00033
+Westermo® - 1100-0144
+Zhone® - SFP-GE-SX-850-DLC
+Zhone® - SFP-MMF
+ZTE® - 033030100011
+ZTE® - SFP-GE-M500
+ZyXEL® - SFP-SX-D
+This Cisco® GLC-SX-MMD compatible SFP transceiver provides 1000Base-SX throughput up to 550m over multi-mode fiber (MMF) using a wavelength of 850nm via an LC connector. It can operate at temperatures between 0 and 70C. Our transceiver is built to meet or exceed OEM specifications and is guaranteed to be 100% compatible with Cisco®. It has been programmed, uniquely serialized, and tested for data-traffic and application to ensure that it will initialize and perform identically. All of our transceivers comply with Multi-Source Agreement (MSA) standards to provide seamless network integration. Additional product features include Digital Optical Monitoring (DOM) support which allows access to real-time operating parameters. This transceiver is Trade Agreements Act (TAA) compliant. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+ Data Sheets 
+North America
+: 10303 In stock
+United Kingdom
+: 8453 In stock
+18756
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Compatible OEM:
+Cisco®
+Compatible With OEM Part Number(s):
+GLC-SX-MMD, GLC-SX-MMD=
+Form Type:
+SFP
+Transceiver Type:
+SX
+Speed Description:
+1-Gigabit
+Wavelength:
+850nm
+Media:
+MMF
+Country Of Origin:
+USA/UK
+ECCN:
+5A991
+Reach:
+550m
+Connector:
+LC
+DOM:
+DOM
+Related Products
+IBM® BN-CKM-S-SX Compatible TAA 1000Base-SX SFP Transceiver (MMF, 850nm, 550m, LC, DOM)
+SKU: BN-CKM-S-SX-C
+Napatech® SFP-SX Compatible TAA 1000Base-SX SFP Transceiver (MMF, 850nm, 550m, LC, DOM)
+SKU: SFP-SX-C
+10PK Cisco® GLC-SX-MMD Compatible TAA 1000Base-SX SFP Transceiver (MMF, 850nm, 550m, LC, DOM)
+SKU: GLC-SX-MMD-C-10PK
+10/100/1000Base-TX(RJ-45) to 2 Open SFP Port POE+ Media Converter
+SKU: C-GMC-1RJ2SFP-POE+

@@ -1,0 +1,298 @@
+Source page (slug reconstructed): https://www.prolabs.com/cisco-sfp-10g-lr-c-10gbase-lr-sfp-plus-transceiver-smf-1310nm-10km-dom-lc
+
+SFP-10G-LR-C | Cisco® | Transceivers | Prolabs
+Exist
+Home
+Transceivers
+Cisco® SFP-10G-LR Compatible TAA 10GBase-LR SFP+ Transceiver (SMF, 1310nm, 10km, LC, DOM)
+Cisco® SFP-10G-LR Compatible TAA 10GBase-LR SFP+ Transceiver (SMF, 1310nm, 10km, LC, DOM)
+SKU:
+SFP-10G-LR-C
+Ships from United States
+Compatible:
+Accedian® - 7SN-400
+Accedian® - 7SN-500
+ADTRAN® - 1442410G1
+ADTRAN® - 1700486F1
+ADVA® - 1061701850-01-C
+ADVA® - 1061701850-02-LR20
+ADVA® - 1061701850-03
+ADVA® - 1061701851-01
+ADVA® - 1061701851-02
+ADVA® - 1061701853-01
+ADVA® - 1061701863-01
+Aerohive® - AH-ACC-SFP-10G-LR
+Aerohive® - AH-ACC-SFP-10G-LRM
+Alcatel-Lucent Nokia® - 1AB410060002
+Alcatel-Lucent Nokia® - 1AB429380001
+Alcatel-Lucent Nokia® - 1AB474800009
+Alcatel-Lucent Nokia® - 3FE62600DA
+Alcatel-Lucent Nokia® - 3FE62600EA
+Alcatel-Lucent Nokia® - 3HE04823AA
+Alcatel-Lucent Nokia® - 472949A.101
+Alcatel-Lucent Nokia® - SFP-10G-LR
+Alcatel-Lucent Nokia® - SFP-10G-LRM
+Allied Telesis® - AT-SP10LR
+Amer Networks® - SPPM-10GLRM
+Amer Networks® - SPPS-10GLR10
+Anue® - SM1310-PLUS
+Arista Networks® - SFP-10G-LR
+Arista Networks® - SFP-10G-LRL
+Arista Networks® - SFP-10G-LRM
+Aruba Networks® - JW090A
+Aruba Networks® - JW092A
+Aruba Networks® - SFP-10GE-LR
+Aruba Networks® - SFP-10GE-LR-AU
+Aruba Networks® - SFP-10GE-LRM
+Aruba Networks® - SFP-10GE-LRM-AU
+Avago® - AFBR-701ASDZ
+Avago® - AFBR-701SDZ
+Avago® - AFBR-701SSDZ
+Avago® - AFBR-707SDZ
+Avaya/Nortel® - AA1403011-E6
+Avaya/Nortel® - AA1403017-E6
+Brocade® - XBR-000153
+Brocade® - XBR-000153
+Brocade® - XBR-000217, 57-1000115-01
+Brocade® (Formerly) - 10G-SFPP-LR
+Brocade® (Formerly) - 10G-SFPP-LR-8
+Brocade® (Formerly) - 10G-SFPP-LRM
+Brocade® (Formerly) - 57-0000076-01
+Brocade® (Formerly) - XBR-000182
+Brocade® (Formerly) - XBR-000183
+Brocade® (Formerly) - XG-LR
+Calix® - 100-01512CT
+Calix® - SFP-10GBASE-LR-CX-C
+Chelsio® - SM10G-LR
+Ciena® - 160-9102-900
+Ciena® - NTTP30CF
+Ciena® - NTTP30CFE6
+Ciena® - XCVR-S10V31-C
+Ciena® - XCVR-S20V31
+Cisco Meraki® - MA-SFP-10GB-LR
+Cisco Meraki® - MA-SFP-10GB-LRM
+Cisco Meraki® - SFP-10GB-LR
+Cisco® - DS-SFP-FC10G-LW
+Cisco® - DS-SFP-FC8G-LW
+Cisco® - ONS-SC+-10G-LR
+Cisco® - SFP-10GBASE-LR-2-C-C
+Cisco® - SFP-10G-LR, SFP-10G-LR=
+Cisco® - SFP-10G-LR, SFP-10G-LR=
+Cisco® - SFP-10G-LR, SFP-10G-LR=
+Cisco® - SFP-10G-LRM
+Cisco® - SFP-10G-LR-S
+Citrix® - EW3A0000711
+Citrix® - EW3P0000558
+Citrix® - EW3Z0000586
+CommScope® - PRD-00ASFPFLR-10G
+Cyan® - 280-0092-00
+Dell Force10® - GP-10GSFP-1L
+Dell Force10® - GP-10GSFP-1LRM
+Dell® - 330-2403
+Dell® - 330-2404
+Dell® - 330-4328
+Dell® - 331-5310
+Dell® - 407-10271
+Dell® - 407-BBEE
+Dell® - 407-BBON
+Dell® - 407-BBOP
+Dell® - 407-BCDT
+Dell® - 430-4146
+Dell® - 430-4909
+Dell® - 462-3622
+Dell® - 462-3625
+Dell® - P557D, 330-2409
+Dell® - SFP-10G-LR
+D-Link® - DEM-432XT
+D-Link® - DEM-432XT-DD
+D-Link® - DEM-432XT-DD
+D-Link® - DEM-435XT-DD
+ECI Telecom® - OTP10_LR
+ECI Telecom® - OTP10-LR-C
+Edge-corE® - ET5402-LR
+Enterasys® - 10GB-LRM-SFPP
+Enterasys® - 10GB-LR-SFPP
+Extreme Networks® - 10302
+Extreme Networks® - 10G-LR-SFP10KM-ET
+F5 Networks® - F5-UPG-SFP+-LR-R
+Finisar® - FTLF1328P2BNV
+Finisar® - FTLF1428P2BNV
+Finisar® - FTLF1428P3BNV
+Finisar® - FTLX1371D3BCL
+Finisar® - FTLX1471D3BCL
+Finisar® - FTLX1471D3BCL
+Finisar® - FTLX1471D3BCV
+Finisar® - FTLX1472M3BNL
+Finisar® - FTLX1475D3BCL-C
+Finisar® - FTLX1475D3BCV-C
+Fortinet® - FG-TRAN-SFP+LR
+Fortinet® - FG-TRAN-SFP+LRM
+Fortinet® - FN-TRAN-SFP+LR
+Fujitsu® - S26361-F3986-L4
+Gigamon Systems® - SFP-533
+Gigamon Systems® - SFP-535
+H3C® - SFP-XG-LX-SM1310
+H3C® - SFP-XG-LX-SM1310-E
+HP® - 0231A0A7
+HP® - 0231A0A8, JD094A
+HP® - AJ717A
+HP® - AJ907A
+HP® - AW584A
+HP® - E7Y65A
+HP® - JD093B
+HP® - JD094B
+HP® - JL439A
+HP® - JL749A
+HP® - QK727A
+HP® - QK929A
+HP® - S0G21A
+HP® - S2P31A
+Huawei® - 02310CRM
+Huawei® - 02310QDJ, SFP-10G-LR
+Huawei® - 02311BJA, SFP-FC8G-LW
+Huawei® - 02311BJJ, SFP-10G-iLR
+Huawei® - 02313URL
+Huawei® - 02318170
+Huawei® - 0231A0A8
+Huawei® - 34060495
+Huawei® - 34060599
+Huawei® - 34060610-C
+Huawei® - 34060742
+Huawei® - 34060986
+Huawei® - 34061630-C
+Huawei® - OSX001002
+Huawei® - OSX010N01
+Huawei® - OSXD22N00
+Huawei® - S4017483
+Huawei® and Juniper Networks® - SFP-10GBASE-LR-HJ-C
+IBM® - 00FM472
+IBM® - 00MJ105
+IBM® - 00MY764
+IBM® - 45W1216
+IBM® - 45W1218
+IBM® - 45W4264
+IBM® - 78P1718
+IBM® - 88Y6877
+IBM® - BN-CKM-SP-LR
+Infinera® - TRX100100
+Intel® - E10GSFPLR
+Intel® - E10GSFPSR-10
+JDSU® - JSH-01LWAA1
+JDSU® - WRT-SFPPS015SC1310
+Juniper Networks® - EX-SFP-10GE-LR
+Juniper Networks® - EX-SFP-10GE-LRM
+Juniper Networks® - QFX-SFP-10GE-LR
+Juniper Networks® - SFP-10G-LRM-C
+Juniper Networks® - SFPP-10GE-LR
+Juniper Networks® - SFPP-10GE-LRM
+Juniper Networks® - SFPP-10G-LRT2-C
+Juniper Networks® - SRX-SFP-10GE-LR
+Juniper Networks® - SRX-SFP-10GE-LRM
+Lenovo® - 00FE331-C
+LG-Ericsson® - RDH10265/25
+LG-Ericsson® and ZTE® - SFP-10GBASE-LR-EZ-C
+Linksys® - LACXGLR
+McAfee® - MT9107
+MikroTik® - S+31DLC10D
+Moxa® - SFP-10GLELC
+Moxa® - SFP-10GLRLC
+MRV® - SFP-10GD-LR
+MRV® - SFP-10GD-LRM
+MSA Compliant - LM-SFP-LR-C
+MSA Compliant - LR-SFP-10G-C
+MSA Compliant - SFP-1/10GBASE-LR-C
+MSA Compliant - SFP-10GBASE-LR-C
+MSA Compliant - SFP-10GBASE-LRM-C
+MSA Compliant - SFP-8GFC-LW-C
+Myricom® - 10G-SFP-LR
+Napatech® - SFPP-10G-LR
+Napatech® - SFPP-10G-LRM
+Net Insight® - NPA0077-LRD1
+NetAPP® - X6569-R6-LR
+Netgear® - AXM762
+Netgear® - AXM763
+Netgear® - AXM764
+Netgear® - AXM764-10000S
+NetOptics® - SFP+KT-LR
+NetScout® - 321-1487
+NetScout® - 321-2038
+NetScout® - 321-2184-C
+NVIDIA® - MFM1T02A-LR
+Opnext® - TRS5020EN-S002
+Optelian® - 1018-1900
+Optelian® - 1018-5900
+PacketLight® - SL110
+Palo Alto Networks® - PAN-SFP-PLUS-LR
+Palo Alto Networks® - PAN-SFP-PLUS-LRM
+Pica8® - SFP+ LR
+Planet® - MTB-LR-C
+Planet® - MTB-SR2-C
+QLogic® - SFP10-LR-SP
+QLogic® - SFP8-LW-1PK
+Rad® - SFP-P-1D
+RAISECOM® - USFP+10G-S1-D-R
+Redback® - RDH10250/3
+Ribbon Communications® - 161-01004
+Ruckus Wireless® - 10G-SFPP-LR-S
+Sonicwall® - 01-SSC-9786
+Sun® - X5562A-Z
+Tellabs® - 81.71T-SP10GLR-R6
+Tellabs® - 81.71T-SPMRSR1-R6
+Tellabs® - 81.86T-P010GLRS-R6
+Tellabs® - TOM-10G-SFPP-SR1
+TRENDnet® - TEG-10GBS10-C
+Ubiquiti® - UF-SM-10G-20
+Voltaire® - OPT-90004
+VSS Monitoring® - VX_00009
+WatchGuard® - WG8584
+Waystream® PacketFront - SFP-10GBASE-LR-WS
+ZTE® - 33030100154
+ZTE® - SFP-10GE-S10K
+ZyXEL® - SFP10G-LR
+ZyXEL® - SFP10G-LRM
+This Cisco® SFP-10G-LR compatible SFP+ transceiver provides 10GBase-LR throughput up to 10km over single-mode fiber (SMF) using a wavelength of 1310nm via an LC connector. It can operate at temperatures between 0 and 70C. Our transceiver is built to meet or exceed OEM specifications and is guaranteed to be 100% compatible with Cisco®. It has been programmed, uniquely serialized, and tested for data-traffic and application to ensure that it will initialize and perform identically. All of our transceivers comply with Multi-Source Agreement (MSA) standards to provide seamless network integration. Additional product features include Digital Optical Monitoring (DOM) support which allows access to real-time operating parameters. This transceiver is Trade Agreements Act (TAA) compliant. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+ Data Sheets 
+North America
+: 115143 In stock
+United Kingdom
+: Call for availability
+114839
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Compatible OEM:
+Cisco®
+Compatible With OEM Part Number(s):
+SFP-10G-LR, SFP-10G-LR=
+Form Type:
+SFP+
+Transceiver Type:
+LR
+Speed Description:
+10-Gigabit
+Wavelength:
+1310nm
+Media:
+SMF
+Country Of Origin:
+USA/UK
+ECCN:
+5A991
+Reach:
+10km
+Connector:
+LC
+DOM:
+DOM
+Related Products
+Allied Telesis® AT-XPLR Compatible TAA 10GBase-LR XFP Transceiver Low Power (SMF, 1310nm, 10km, LC, DOM)
+SKU: AT-XPLR-C
+75m SC to LC Yellow OS2 Duplex OFNP (Plenum-Rated) SMF Fiber Patch Cable
+SKU: C-SC-LC-75M9SMFP
+85m SC to LC Yellow OS2 Duplex LSZH SMF Fiber Patch Cable
+SKU: C-SC-LC-85M9SMFLZ
+1.5m SC to LC Yellow OS2 Duplex LSZH SMF Fiber Patch Cable
+SKU: C-SC-LC-1-5M9SMFLZ

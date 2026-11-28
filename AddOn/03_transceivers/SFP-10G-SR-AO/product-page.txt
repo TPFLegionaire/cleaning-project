@@ -1,0 +1,123 @@
+Source: https://www.addonnetworks.com/products/transceivers/cisco/sfpplus/10gbase/sfp-10g-sr-ao
+
+SFP-10G-SR-AO | Cisco® | Transceivers - AddOn Networks
+ Products
+ Solutions
+ Built for AI
+ Why AddOn
+ Support
+ About Us
+ Where to Buy
+Quote
+Quote List
+ Your cart is empty, why not try 
+searching for products
+?
+Search
+Products
+Content
+All
+System
+Part No.
+Select OEM
+Search 
+Network Upgrades
+Transceivers
+Cisco
+®
+SFP+
+10GBase
+SFP-10G-SR-AO
+Cisco® SFP-10G-SR Compatible TAA 10GBase-SR SFP+ Transceiver (MMF, 850nm, 300m, LC, DOM)
+SKU: SFP-10G-SR-AO
+ Add to quote 
+Share
+North America: 
+111367 in stock
+United Kingdom: 
+0 in stock
+Belgium: 
+833 in stock
+Available from the following dealers:
+Specifications
+This Cisco® SFP-10G-SR compatible SFP+ transceiver provides 10GBase-SR throughput up to 300m over multi-mode fiber (MMF) using a wavelength of 850nm via an LC connector. Our transceiver is built to meet or exceed OEM specifications and is guaranteed to be 100% compatible with Cisco®. It has been programmed, uniquely serialized, and tested for data-traffic and application to ensure that it will initialize and perform identically. All of our transceivers comply with Multi-Source Agreement (MSA) standards to provide seamless network integration. Additional product features include Digital Optical Monitoring (DOM) support which allows access to real-time operating parameters. This transceiver is Trade Agreements Act (TAA) compliant. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+Technical Specification
+Compatible OEM
+Cisco®
+Compatible With OEM Part Number(s)
+SFP-10G-SR
+Transceiver Type
+SR
+Reach
+300m
+Connector
+LC
+Form Type
+SFP+
+Wavelength
+850nm
+Media
+MMF
+Speed Description
+10-Gigabit
+Environment
+0 to 70°C
+Speed
+10GBase
+DOM
+DOM
+Laser Class
+1
+Physical Specification
+Product Shipping Dimension(HxWxD)
+1.2 in. x 2.75 in. x 4.75 in.
+Product Shipping Weight(LB)
+0.4
+Miscellaneous
+ECCN
+5A991
+HTS-Harmonized Code (UK)
+85176200
+HTS-Harmonized Code (US)
+8517.62.0090
+TAA Compliant
+Yes
+UNSPSC Code
+43201553
+UPC Code
+821455018583
+What's In The Box
+1x transceiver
+Part Numbers
+AddOn Part#
+SFP-10G-SR-AO
+Hypertec
+SFP-10G-SR-AO
+Ingram Micro®
+BG3287
+Ingram Micro® Canada
+9486DR
+Ingram Micro® Canada
+6730CR
+Ingram Micro® Canada
+EK2371
+Ingram Micro® UK
+CD94578
+Ingram Micro® UK
+4F30035
+Insight Electronics®
+SFP-10G-SR-AO
+TD Synnex CA
+5559207
+TD Synnex UK
+5250029
+TD Synnex US
+3794408
+Warranty
+Limited Lifetime
+Related Products
+Documents
+SFP-10G-SR-AO_Datasheets_EN.pdf
+© 2026 AddOn Networks. All rights reserved
+Privacy
+Contact us

@@ -1,0 +1,119 @@
+Source page (slug reconstructed): https://www.prolabs.com/cisco-qsfp-40g-lr4-c-40gbase-lr4-qsfp-plus-transceiver-smf-1270nm-1330nm-10km-dom
+
+QSFP-40G-LR4-C | Cisco® | Transceivers | Prolabs
+Exist
+Home
+Transceivers
+Cisco® QSFP-40G-LR4 Compatible TAA 40GBase-LR4 QSFP+ Transceiver (SMF, 1270nm to 1330nm, 10km, LC, DOM)
+Cisco® QSFP-40G-LR4 Compatible TAA 40GBase-LR4 QSFP+ Transceiver (SMF, 1270nm to 1330nm, 10km, LC, DOM)
+SKU:
+QSFP-40G-LR4-C
+Ships from United States
+Compatible:
+A10 Networks® - AXSK-QSFP-LR
+ADTRAN® - 1445500F2C
+ADVA® - 1061800770-01
+Alcatel-Lucent Nokia® - 1AB392040002
+Alcatel-Lucent Nokia® - QSFP-40G-LR
+Allied Telesis® - AT-QSFPLR4
+Arista Networks® - QSFP-40G-LR4
+Arista Networks® - QSFP-40G-LR4
+Arista Networks® - QSFP-LR4
+Avaya/Nortel® - AA1404001-E6
+Brocade® (Formerly) - 40G-QSFP-LR4
+Calix® - 100-04045
+Chelsio® - SM40G-LR
+Ciena® - 160-9501-900
+Cisco Meraki® - MA-QSFP-40G-LR4
+Cisco® - QSFP-40GE-LR4
+Cisco® - QSFP-40G-LR4
+Cisco® - QSFP-40G-LR4-S
+Dell Force10® - GP-QSFP-40GE-1LR
+Dell® - 407-BBGN
+Dell® - 430-4917
+Dell® - QSFP-40G-LR4
+Edge-corE® - ET6401-LR4
+Enterasys® - 40GB-LR4-QSFP
+Extreme Networks® - 10320
+F5 Networks® - F5-UPG-QSFP+LR4
+Finisar® - FTL4C1QE1C
+Finisar® - FTL4C1QE2C
+Finisar® - FTL4C1QM1C
+Finisar® - FTL4C1QM2C-C
+Finisar® - QSFP-40G-LR4
+Fortinet® - FG-TRAN-QSFP+LR
+Fortinet® - FN-TRAN-QSFP+LR
+Gigamon Systems® - QSF-503
+H3C® - QSFP-40G-LR4-WDM1300
+HP® - JG661A
+Huawei® - 02310MHS
+Huawei® - 02310WUT-C
+Huawei® - 02310YTF, CFP-40G-LR4
+Huawei® - 02313URY
+Huawei® - 34060336
+IBM® - 00D6222
+Infinera® - ZXS-QPL4ZZZZ-00
+Intel® - E40GQSFPLR
+Juniper Networks® - EX-QSFP-40GE-LR4
+Juniper Networks® - JNP-QSFP-40G-LR4
+Juniper Networks® - QFX-QSFP-40G-LR4
+Juniper Networks® - QSFPP-40GBASE-LR4
+Juniper Networks® - QSFPP-40GBASE-LR4
+Juniper Networks® - QSFPP-40G-LR4-C
+LG-Ericsson® - RDH10252/8
+MikroTik® - Q+31DLC10D
+MSA Compliant - QSFP-40GBASE-LR4-C
+Netgear® - AXLM762-10000S
+NetOptics® - QSFP+KT-LR
+NetScout® - 321-1837
+NVIDIA® - MC2210511-LR4
+Rad® - QSFPP-1D
+Raisecom® - UQSP-40G/S1/SW-C
+Ruckus Wireless® - E40G-QSFP-LR4-C
+VSS Monitoring® - VX_00017
+This Cisco® QSFP-40G-LR4 compatible QSFP+ transceiver provides 40GBase-LR4 throughput up to 10km over single-mode fiber (SMF) using a wavelength of 1270nm to 1330nm via an LC connector. Our transceiver is built to meet or exceed OEM specifications and is guaranteed to be 100% compatible with Cisco®. It has been programmed, uniquely serialized, and tested for data-traffic and application to ensure that it will initialize and perform identically. All of our transceivers comply with Multi-Source Agreement (MSA) standards to provide seamless network integration. Additional product features include Digital Optical Monitoring (DOM) support which allows access to real-time operating parameters. This transceiver is Trade Agreements Act (TAA) compliant. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+ Data Sheets 
+North America
+: 2030 In stock
+United Kingdom
+: Call for availability
+1349
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Compatible OEM:
+Cisco®
+Compatible With OEM Part Number(s):
+QSFP-40G-LR4
+Form Type:
+QSFP+
+Transceiver Type:
+LR4
+Speed Description:
+40-Gigabit
+Wavelength:
+1270nm to 1330nm
+Media:
+SMF
+Country Of Origin:
+USA/UK
+ECCN:
+5A991
+Reach:
+10km
+Connector:
+LC
+DOM:
+DOM
+Related Products
+8m LC to LC Yellow OS2 Duplex OFNP (Plenum-Rated) SMF Fiber Patch Cable
+SKU: C-LC-LC-8M9SMFP
+2.5m SC to LC Yellow OS2 Duplex Microboot, Snagless OFNR (Riser-Rated) SMF Fiber Patch Cable
+SKU: C-SC-LC-MB2-5M9SMF
+8m SC to LC Yellow OS2 Duplex Microboot, Snagless OFNR (Riser-Rated) SMF Fiber Patch Cable
+SKU: C-SC-LC-MB8M9SMF
+65m SC to LC Yellow OS2 Duplex LSZH SMF Fiber Patch Cable
+SKU: C-SC-LC-65M9SMFLZ

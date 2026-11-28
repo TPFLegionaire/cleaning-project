@@ -1,0 +1,88 @@
+Source page (slug reconstructed): https://www.prolabs.com/c-sc-lc-1m9smf-be-sc-male-lc-male-os2-blue-duplex-fiber-patch-cable
+
+C-SC-LC-1M9SMF-BE | Industry Standard | Patch Cables | Prolabs
+Exist
+Home
+Patch Cables
+1m SC to LC Blue OS2 Duplex OFNR (Riser-Rated) SMF Fiber Patch Cable
+1m SC to LC Blue OS2 Duplex OFNR (Riser-Rated) SMF Fiber Patch Cable
+SKU:
+C-SC-LC-1M9SMF-BE
+Ships from United States
+Compatible:
+Industry Standard - C-SC-LC-1M9SMF-BE
+This is a 1m SC to LC Blue OS2 Duplex OFNR (Riser-Rated) SMF Fiber Patch Cable. OS2 fiber optic cable is a high-performance single-mode fiber designed for long-distance data transmission, making it ideal for businesses requiring reliable and fast network connections over longer distances up to 200 kilometers. Engineered for low signal loss and high-density deployments, supporting transmission speeds from 1G up to 400G, 800G, and multi-Terabit (1.6T+) architectures across enterprise networks, data centers, and high-performance computing environments. OFNR riser fiber cable jackets are designed for vertical installations in building risers, providing fire-resistant protection to ensure safe data transmission between floors. These cables meet strict safety standards, making them ideal for businesses that need reliable, in-building network infrastructure without the risk of fire spreading through conduits. The Standard Boot option provides reliable and straightforward connections for fiber cables, making it an economical choice for various networking applications. Ideal for businesses that require dependable performance without the complexity, this option ensures consistent data transmission in everyday network setups. Our cables are TIA compliant, ensuring performance for all networking needs.
+North America
+: Call for availability
+United Kingdom
+: Call for availability
+0
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Compatible OEM:
+Industry Standard
+Application:
+Patch
+Cable Type:
+OS2
+Cable Mode:
+Duplex
+Connector:
+LC (Male) to SC (Male)
+Connector 1:
+SC
+Connector 1 Gender:
+Male
+Connector 2:
+LC
+Core/Cladding:
+9/125µm
+Connector 2 Gender:
+Male
+Environment:
+Indoor
+Jaket Type:
+Riser
+Armored:
+No
+Shielded:
+No
+Wire Termination:
+Crossover
+Fiber Termination:
+UPC - Ultra Physical Contact
+Fiber Type:
+SMF
+Standard:
+OS2
+Strand Count:
+2
+Media:
+Fiber
+Polarity:
+Type A-B
+Outer Diameter:
+2.0mm
+Cable Length:
+1m
+Length (ft):
+3.28
+Length (m):
+1
+Color:
+Blue
+TAA Compliant:
+No
+Country Of Origin:
+China
+ECCN:
+EAR99
+Related Products
+Dell® 407-BBGN Compatible TAA 40GBase-LR4 QSFP+ Transceiver (SMF, 1270nm to 1330nm, 10km, LC, DOM)
+SKU: 407-BBGN-C
+MSA Compliant 10GBase-CWDM SFP+ Transceiver (SMF, 1530nm, 10km, LC, DOM)
+SKU: SFP-10GB-CW-53-10-C

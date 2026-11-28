@@ -1,0 +1,71 @@
+Source page (slug reconstructed): https://www.prolabs.com/cisco-qdd-400g-fr4-s-c-400gbase-fr4-qsfp-dd-transceiver-smf-1310nm-2km-dom
+
+QDD-400G-FR4-S-C | Cisco® | Transceivers | Prolabs
+Exist
+Home
+Transceivers
+Cisco® QDD-400G-FR4-S Compatible TAA 400GBase-FR4 QSFP-DD Transceiver (SMF, 1310nm, 2km, LC, DOM, 0 to 70C)
+Cisco® QDD-400G-FR4-S Compatible TAA 400GBase-FR4 QSFP-DD Transceiver (SMF, 1310nm, 2km, LC, DOM, 0 to 70C)
+SKU:
+QDD-400G-FR4-S-C
+Ships from United States
+Compatible:
+Alcatel-Lucent Nokia® - 3HE15272AA-C
+Arista Networks® - QDD-400G-FR4
+Cisco® - QDD-400G-FR4-S
+Coriant® - QDD4-400GB-FR4-CT-C
+Dell® - Q56DD-400G-FR4-C
+F5 Networks® - QDD4-400GB-FR4-F5-C
+Fortinet® - FN-TRAN-QSFPDD-FR4
+Gigamon Systems® - QDD-514-C
+Huawei® - 02312NPJ-C
+Huawei® - 34160024-001
+Infinera® - ZXS-QDF4ZZZZ-00
+Juniper Networks® - QDD-400G-FR4
+MSA Compliant - QDD-400GB-4FR4-C
+MSA Compliant - QDD4-400GB-FR4-C
+NVIDIA® - MMS1V50-WM-C
+This Cisco® QDD-400G-FR4-S compatible QSFP-DD transceiver provides 400GBase-FR4 throughput up to 2km over single-mode fiber (SMF) using a wavelength of 1310nm via an LC connector. It can operate at temperatures between 0 and 70C. Our transceiver is built to meet or exceed OEM specifications and is guaranteed to be 100% compatible with Cisco®. It has been programmed, uniquely serialized, and tested for data-traffic and application to ensure that it will initialize and perform identically. All of our transceivers comply with Multi-Source Agreement (MSA) standards to provide seamless network integration. Additional product features include Digital Optical Monitoring (DOM) support which allows access to real-time operating parameters. This transceiver is Trade Agreements Act (TAA) compliant. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+ Data Sheets 
+North America
+: Call for availability
+United Kingdom
+: Call for availability
+-1417
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Compatible OEM:
+Cisco®
+Compatible With OEM Part Number(s):
+QDD-400G-FR4-S
+Form Type:
+QSFP-DD
+Transceiver Type:
+FR4
+Speed Description:
+400-Gigabit
+Wavelength:
+1310nm
+Media:
+SMF
+Country Of Origin:
+USA/UK
+ECCN:
+5A991
+Reach:
+2km
+Connector:
+LC
+DOM:
+DOM
+Related Products
+MSA Compliant 400GBase-FR4 QSFP-DD Transceiver (SMF, 1310nm, 2km, LC, DOM)
+SKU: QDD-400GB-FR4-C
+Juniper Networks® QDD-400G-FR4 Compatible TAA 400GBase-FR4 QSFP-DD Transceiver (SMF, 1310nm, 2km, LC, DOM, 0 to 70C)
+SKU: QDD-400G-FR4-C
+Arista Networks® QDD-400G-FR4-AR Compatible TAA 400GBase-FR4 QSFP-DD Transceiver (SMF, 1310nm, 2km, LC, DOM)
+SKU: QDD-400G-FR4-AR-C

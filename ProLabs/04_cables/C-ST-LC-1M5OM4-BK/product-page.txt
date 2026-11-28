@@ -1,0 +1,83 @@
+Source page (slug reconstructed): https://www.prolabs.com/c-st-lc-1m5om4-bk-st-male-lc-male-om4-black-duplex-fiber-patch-cable
+
+C-ST-LC-1M5OM4-BK | Industry Standard | Patch Cables | Prolabs
+Exist
+Home
+Patch Cables
+1m ST to LC Black OM4 Duplex OFNR (Riser-Rated) Fiber Patch Cable
+1m ST to LC Black OM4 Duplex OFNR (Riser-Rated) Fiber Patch Cable
+SKU:
+C-ST-LC-1M5OM4-BK
+Ships from United States
+Compatible:
+Industry Standard - C-ST-LC-1M5OM4-BK
+This is a 1m ST to LC Black OM4 Duplex OFNR (Riser-Rated) Fiber Patch Cable. OM4 fiber optic cable is a high-performance multimode fiber optimized for high-speed data transmission, supporting up to 100G over distances of up to 150 meters. Ideal for data centers and large-scale network infrastructures, it delivers superior bandwidth and reliability for demanding business applications. OFNR riser fiber cable jackets are designed for vertical installations in building risers, providing fire-resistant protection to ensure safe data transmission between floors. These cables meet strict safety standards, making them ideal for businesses that need reliable, in-building network infrastructure without the risk of fire spreading through conduits. The Standard Boot option provides reliable and straightforward connections for fiber cables, making it an economical choice for various networking applications. Ideal for businesses that require dependable performance without the complexity, this option ensures consistent data transmission in everyday network setups. Our cables are TIA compliant, ensuring performance for all networking needs.
+North America
+: Call for availability
+United Kingdom
+: Call for availability
+0
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Compatible OEM:
+Industry Standard
+Application:
+Patch
+Cable Type:
+OM4
+Cable Mode:
+Duplex
+Connector:
+LC (Male) to ST (Male)
+Connector 1:
+ST
+Connector 1 Gender:
+Male
+Connector 2:
+LC
+Core/Cladding:
+50/125µm
+Connector 2 Gender:
+Male
+Environment:
+Indoor
+Jaket Type:
+Riser
+Armored:
+No
+Shielded:
+No
+Wire Termination:
+Crossover
+Fiber Termination:
+UPC - Ultra Physical Contact
+Fiber Type:
+MMF
+Standard:
+OM4
+Strand Count:
+2
+Media:
+Fiber
+Polarity:
+Type A-B
+Outer Diameter:
+2.0mm
+Cable Length:
+1m
+Length (ft):
+3.28
+Length (m):
+1
+Color:
+Black
+TAA Compliant:
+No
+Country Of Origin:
+China
+ECCN:
+EAR99

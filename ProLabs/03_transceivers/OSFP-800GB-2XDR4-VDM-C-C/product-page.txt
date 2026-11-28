@@ -1,0 +1,55 @@
+Source page (slug reconstructed): https://www.prolabs.com/cisco-osfp-800gb-2xdr4-vdm-c-c-800gbase-2xdr4-osfp112-ihs-transceiver-smf-1310nm-500m
+
+OSFP-800GB-2XDR4-VDM-C-C | Cisco® | Transceivers | Prolabs
+Exist
+Home
+Transceivers
+Cisco® Compatible TAA 800GBase-2xDR4 PAM4 OSFP112-IHS Transceiver (SMF, 1310nm, 500m, 2xMPO-12, DOM, CMIS 5, VDM)
+Cisco® Compatible TAA 800GBase-2xDR4 PAM4 OSFP112-IHS Transceiver (SMF, 1310nm, 500m, 2xMPO-12, DOM, CMIS 5, VDM)
+SKU:
+OSFP-800GB-2XDR4-VDM-C-C
+Ships from United States
+This Cisco® compatible OSFP112-IHS transceiver provides 800GBase-2xDR4 throughput up to 500m over single-mode fiber (SMF) PAM4 using a wavelength of 1310nm via a 2xMPO-12 connector. It can operate at temperatures between 0 and 70C. All of our transceivers are built to comply with Multi-Source Agreement (MSA) standards and are uniquely serialized and tested for data-traffic and application to ensure seamless network integration. Additional product features include Digital Optical Monitoring (DOM) and Versatile Diagnostics Monitoring (VDM) support which allow access to real-time operating parameters. This transceiver is Trade Agreements Act (TAA) compliant. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+ Data Sheets 
+North America
+: Call for availability
+United Kingdom
+: Call for availability
+0
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Compatible OEM:
+Cisco®
+Form Type:
+OSFP112-IHS
+Transceiver Type:
+2xDR4
+Speed Description:
+800-Gigabit
+Wavelength:
+1310nm
+Media:
+SMF
+Country Of Origin:
+USA/UK
+ECCN:
+5A991
+Reach:
+500m
+Connector:
+2xMPO-12
+DOM:
+DOM
+Related Products
+Juniper Networks® OSFP-2X400G-DR4-P Compatible TAA 800GBase-2xDR4 PAM4 OSFP112-IHS Transceiver (SMF, 1310nm, 500m, 2xMPO-12, DOM, CMIS 5)
+SKU: OSFP-2X400G-DR4-P-C
+MSA 1.6T 2xDR4 PAM4 OSFP224-IHS Transceiver (SMF, 1310nm, 500m, 2xMPO-12, DOM, CMIS 5.2)
+SKU: OSFP224-1600GB-2XDR4-C
+Juniper Networks® QDD-2X400G-DR4-P Compatible TAA 800GBase-2xDR4 QSFP-DD Transceiver (SMF, 1310nm, 500m, 2xMPO-12, DOM, CMIS 5.0)
+SKU: QDD-2X400G-DR4-P-C
+Alcatel-Lucent Nokia® Compatible 800GBase-2xDR4 QSFP-DD Transceiver (SMF, 1310nm, 500m, 2xMPO-12, DOM, CMIS 5.0)
+SKU: QDD-800GB-2XDR4-N-C

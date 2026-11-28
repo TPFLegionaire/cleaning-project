@@ -1,0 +1,96 @@
+Source: https://www.addonnetworks.com/products/dacs-aocs/arista-networks/osfp-to-2xqsfp112/800gbase/c-o800-2q400-1m-ao
+
+C-O800-2Q400-1M-AO | Arista Networks® | DACs & AOCs - AddOn Networks
+ Products
+ Solutions
+ Built for AI
+ Why AddOn
+ Support
+ About Us
+ Where to Buy
+Quote
+Quote List
+ Your cart is empty, why not try 
+searching for products
+?
+Search
+Products
+Content
+All
+System
+Part No.
+Select OEM
+Search 
+Network Upgrades
+Network Cabling
+DACs & AOCs
+Arista Networks
+®
+OSFP to 2xQSFP112
+800GBase
+C-O800-2Q400-1M-AO
+Arista Networks® C-O800-2Q400-1M Compatible TAA 800GBase-CU OSFP to 2xQSFP112 Direct Attach Cable (Passive Twinax, 1m)
+SKU: C-O800-2Q400-1M-AO
+ Add to quote 
+Share
+North America: 
+31 in stock
+United Kingdom: 
+0 in stock
+Belgium: 
+0 in stock
+Available from the following dealers:
+Specifications
+This Arista Networks® C-O800-2Q400-1M compatible 800GBase-CU OSFP to 2xQSFP112 direct attach cable operates over passive copper with a maximum reach of 1.0m (3.3ft). It has been programmed, uniquely serialized, and data-traffic and application tested to ensure it is 100% compliant and functional. This direct attach cable is TAA (Trade Agreements Act) compliant, and is built to comply with MSA (Multi-Source Agreement) standards. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+Technical Specification
+Active or Passive
+Passive
+Compatible OEM
+Arista Networks®
+Form Type
+OSFP to 2xQSFP112
+Length (ft)
+3.3
+Length (m)
+1
+Media
+Copper
+Speed
+800GBase
+Speed Description
+800-Gigabit
+Transceiver Type
+CU
+Physical Specification
+Product Shipping Dimension(HxWxD)
+2 in. x 9 in. x 12 in.
+Product Shipping Weight(LB)
+0.4
+Miscellaneous
+ECCN
+5A991
+HTS-Harmonized Code (UK)
+85176200
+HTS-Harmonized Code (US)
+8517.62.0090
+TAA Compliant
+Yes
+UNSPSC Code
+26121609
+UPC Code
+199278039970
+What's In The Box
+1x direct attach cable
+Part Numbers
+Ingram Micro®
+SR3301
+TD Synnex US
+14717261
+Warranty
+Limited Lifetime
+Related Products
+Documents
+C-O800-2Q400-1M-AO_Datasheets_EN.pdf
+© 2026 AddOn Networks. All rights reserved
+Privacy
+Contact us

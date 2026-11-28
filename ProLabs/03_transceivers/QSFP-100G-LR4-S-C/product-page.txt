@@ -1,0 +1,137 @@
+Source page (slug reconstructed): https://www.prolabs.com/cisco-qsfp-100g-lr4-s-c-100gbase-lr4-qsfp28-transceiver-smf-1295nm-1309nm-10km-dom
+
+QSFP-100G-LR4-S-C | Cisco® | Transceivers | Prolabs
+Exist
+Home
+Transceivers
+Cisco® QSFP-100G-LR4-S Compatible TAA 100GBase-LR4 QSFP28 Transceiver (SMF, 1295nm to 1309nm, 10km, LC, DOM)
+Cisco® QSFP-100G-LR4-S Compatible TAA 100GBase-LR4 QSFP28 Transceiver (SMF, 1295nm to 1309nm, 10km, LC, DOM)
+SKU:
+QSFP-100G-LR4-S-C
+Ships from United States
+Compatible:
+A10 Networks® - THSK-QSFP28-LR4-C
+Accedian® - QSFP28-100GB-LR4-AC-C
+ADTRAN® - 1445510F2C
+ADTRAN® - 1445510F3C
+ADVA® - 1061480211-01
+ADVA® - 1061800740-01
+Alcatel-Lucent Nokia® - 1AB474800003
+Alcatel-Lucent Nokia® - 3AL82074AA
+Alcatel-Lucent Nokia® - 3FE73400AA
+Alcatel-Lucent Nokia® - 3HE10550AA
+Alcatel-Lucent Nokia® - AL-QSFP-100G-LR4
+Alcatel-Lucent Nokia® - QSFP28-100GB-LR4-N1-C
+Allied Telesis® - AT-QSFP28-LR4-C
+Arista Networks® - QSFP-100G-LR4
+Arista Networks® - QSFP-100G-LRL4
+Avaya/Nortel® - AA1405001-E6
+Brocade® (Formerly) - 100G-QSFP28-LR4-10KM
+Brocade® (Formerly) - 100G-QSFP28-LR4-LP-10KM
+Calix® - 100-04744
+Chelsio® - SM100G-LR
+Ciena® - 160-9401-900
+Ciena® - QSFP28-100GB-LR4-CN2-C
+Ciena® - XCVR-Q10V01-C
+Cisco® - QSFP-100G-4WDM10-S-C
+Cisco® - QSFP-100G-LR4-C
+Cisco® - QSFP-100G-LR4-S
+Dell® - 407-BBSL
+Dell® - 407-BCDH
+Dell® - Q28-100G-LR4
+Dell® - QSFP-100G-LR4
+ECI Telecom® - OTR100Q28_LR4
+ECI Telecom® - OTR100Q28_LR4DR
+Edge-corE® - ET7402-LR4-C
+F5 Networks® - F5-UPG-QSFP28
+Finisar® - FTLC1151RDPL
+Finisar® - FTLC1151SDPL
+Finisar® - FTLC1154RDPL
+Finisar® - FTLC1156RDPL
+Fortinet® - FN-TRAN-QSFP28-LR
+Fujitsu® - FIM37705/172-C
+Gigamon Systems® - Q28-503
+Gigamon Systems® - Q28-503T-C
+H3C® - QSFP-100G-LR4-WDM1300-C
+HP® - JL275A
+HP® - JL310A
+HP® - QSFP28-100GB-LR4-HPB-C
+Huawei® - 02311BSS
+Huawei® - 02311KNU
+Huawei® - 02311MNP, QSFP-100G-CLR4
+Huawei® - 02311NTX
+Huawei® - 02311SYT, QSFP28-100G-10KM
+Huawei® - 02311UPS, QSFP-100G-LR4-Lite
+Huawei® - 02312BSS
+Huawei® - 02312KDM, QSFP-100G-CLR4
+Huawei® - 34061277-C
+Huawei® - 34061472, QSFP28-100G-10KM
+Huawei® - OSN010N24
+Huawei® - QSFP-100G-LR4-HUW-C
+Infinera® - TOM-100G-Q-LR4
+Infinera® - ZXS-Q8L-4ZZZZ-00-C
+Intel® - QSFP28-100GB-LR4-IN-C
+Intel® - SPTSBP4LLCDF
+Juniper Networks® - JNP-QSFP-100G-LR4
+Juniper Networks® - QSFP-100GBASE-LR4
+Juniper Networks® - QSFP-100G-LR4-C
+Juniper Networks® - QSFP-100G-LR4-T2
+Juniper Networks® - QSFP-100G-LRL4
+MSA Compliant - QSFP28-100GB-LR4-C
+Net Insight® - NPA0144-LR40-C
+NetAPP® - QSFP28-100GB-LR4-NA-C
+NetOptics® - QSFP28-LR4-XCVR
+NetScout® - 321-2202-C
+NetScout® - ADD-QSFP100SLD1300CLC10K
+NVIDIA® - MMA1L10-CR
+Optelian® - 1029-3601
+Palo Alto Networks® - PAN-QSFP28-100GBASE-LR4
+Rad® - QSFP28-1D-DML
+Ruckus Wireless® - QSFP28-100GB-LR4-RW-C
+ZTE® - 33030600023
+This Cisco® QSFP-100G-LR4-S compatible QSFP28 transceiver provides 100GBase-LR4 throughput up to 10km over single-mode fiber (SMF) using a wavelength of 1295nm to 1309nm via an LC connector. Our transceiver is built to meet or exceed OEM specifications and is guaranteed to be 100% compatible with Cisco®. It has been programmed, uniquely serialized, and tested for data-traffic and application to ensure that it will initialize and perform identically. All of our transceivers comply with Multi-Source Agreement (MSA) standards to provide seamless network integration. Additional product features include Digital Optical Monitoring (DOM) support which allows access to real-time operating parameters. This transceiver is Trade Agreements Act (TAA) compliant. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+ Data Sheets 
+North America
+: 20376 In stock
+United Kingdom
+: Call for availability
+13345
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Compatible OEM:
+Cisco®
+Compatible With OEM Part Number(s):
+QSFP-100G-LR4-S
+Form Type:
+QSFP28
+Transceiver Type:
+LR4
+Speed Description:
+100-Gigabit
+Wavelength:
+1295nm to 1309nm
+Media:
+SMF
+Country Of Origin:
+USA/UK
+ECCN:
+5A991
+Reach:
+10km
+Connector:
+LC
+DOM:
+DOM
+Related Products
+10m LC to LC Yellow OS2 Duplex LSZH Armored SMF Fiber Patch Cable
+SKU: C-LC-LC-10M9SMFALZ
+Ciena® 160-9501-900 Compatible TAA 40GBase-LR4 QSFP+ Transceiver (SMF, 1270nm to 1330nm, 10km, LC, DOM)
+SKU: 160-9501-900-C
+20m LC to LC Yellow OS2 Duplex OFNP (Plenum-Rated) SMF Fiber Patch Cable
+SKU: C-LC-LC-20M9SMFP
+35m SC to LC Yellow OS2 Duplex LSZH SMF Fiber Patch Cable
+SKU: C-SC-LC-35M9SMFLZ

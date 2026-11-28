@@ -1,0 +1,115 @@
+Source: https://www.addonnetworks.com/products/transceivers/cisco/qsfp28/100gbase/qsfp-100g-sr4-s-ao
+
+QSFP-100G-SR4-S-AO | Cisco® | Transceivers - AddOn Networks
+ Products
+ Solutions
+ Built for AI
+ Why AddOn
+ Support
+ About Us
+ Where to Buy
+Quote
+Quote List
+ Your cart is empty, why not try 
+searching for products
+?
+Search
+Products
+Content
+All
+System
+Part No.
+Select OEM
+Search 
+Network Upgrades
+Transceivers
+Cisco
+®
+QSFP28
+100GBase
+QSFP-100G-SR4-S-AO
+Cisco® QSFP-100G-SR4-S Compatible TAA 100GBase-SR4 QSFP28 Transceiver (MMF, 850nm, 100m, MPO, DOM)
+SKU: QSFP-100G-SR4-S-AO
+ Add to quote 
+Share
+North America: 
+1299 in stock
+United Kingdom: 
+1494 in stock
+Belgium: 
+446 in stock
+Available from the following dealers:
+Specifications
+This Cisco® QSFP-100G-SR4-S compatible QSFP28 transceiver provides 100GBase-SR4 throughput up to 100m over OM4 multi-mode fiber (MMF) using a wavelength of 850nm via an MPO connector. Our transceiver is built to meet or exceed OEM specifications and is guaranteed to be 100% compatible with Cisco®. It has been programmed, uniquely serialized, and tested for data-traffic and application to ensure that it will initialize and perform identically. All of our transceivers comply with Multi-Source Agreement (MSA) standards to provide seamless network integration. Additional product features include Digital Optical Monitoring (DOM) support which allows access to real-time operating parameters. This transceiver is Trade Agreements Act (TAA) compliant. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+Technical Specification
+Compatible OEM
+Cisco®
+Connector
+MPO
+DOM
+DOM
+Form Type
+QSFP28
+Media
+MMF
+Reach
+100m
+Speed
+100GBase
+Speed Description
+100-Gigabit
+Transceiver Type
+SR4
+Wavelength
+850nm
+Compatible With OEM Part Number(s)
+QSFP-100G-SR4-S
+Environment
+0 to 70°C
+Laser Class
+1
+Physical Specification
+Product Shipping Dimension(HxWxD)
+1.2 in. x 2.75 in. x 4.75 in.
+Product Shipping Weight(LB)
+0.4
+Miscellaneous
+ECCN
+5A991
+HTS-Harmonized Code (UK)
+85176200
+HTS-Harmonized Code (US)
+8517.62.0090
+TAA Compliant
+Yes
+UNSPSC Code
+43201553
+UPC Code
+821455543627
+What's In The Box
+1x transceiver
+Part Numbers
+AddOn Part#
+QSFP-100G-SR4-S-AO
+Ingram Micro®
+6A5256
+Ingram Micro® Canada
+2629CZ
+Ingram Micro® UK
+4F30461
+Insight Electronics®
+QSFP-100G-SR4-S-AO
+TD Synnex CA
+5765095
+TD Synnex UK
+5550516
+TD Synnex US
+4406741
+Warranty
+Limited Lifetime - For details
+Related Products
+Documents
+QSFP-100G-SR4-S-AO_Datasheets_EN.pdf
+© 2026 AddOn Networks. All rights reserved
+Privacy
+Contact us

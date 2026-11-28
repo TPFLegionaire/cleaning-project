@@ -1,0 +1,69 @@
+Source: https://www.addonnetworks.com/solutions/insights/clean-fiber-transceiver-connectors-easily-with-our-new-must-have-kit
+Embedded video: https://www.youtube.com/watch?v=OMcY3bIOHJ8
+
+Last Updated:
+ August 24, 2022
+Eliminate debris based attenuation with the AddOn fiber cleaning kit
+SKU: 
+CLEANING-KIT-AO
+While network infrastructure upgrades are often top of mind when it comes to maximizing network performance, even the best spec’d optic can fail if dust, debris, or other obstructions in the connectors cause significant enough impairments. We've simplified fiber transceiver and high speed cable connector maintenance with our must-have, all-inclusive kit.
+This essential fiber cleaning & maintenance kit comes with:
+Optical Connector Click-Cleaners
+Optical Transceiver Cleaning Sticks (100 pcs)
+Optical Connector Cleaning Cassette (500 uses)
+Simplex Optical Fiber Microscope
+Durable Canvas Soft-case Bag
+Optical Connector Click-Cleaners
+SKU: FOCLNR-PP125-AO, FOCLNR-PP250-AO
+Dust- and debris-free connectors are no more than a click away. Clean away stubborn dirt, dust, or other attenuation-causing agents with the power of our convenient push-in design right at your fingertips.
+Cleans connectors effortlessly.
+ESD-safe soft tip agitator helps release stubborn debris.
+Push-and-click design ensures perfectly clean connectors each and every time.
+Available in two sizes (1.25mm for MU/LC, 2.5mm for SC/ST/FC) depending on your hardware needs.
+Optical Transceiver Cleaning Sticks (100 pcs)
+SKU: FOCLNR-STK50-AO
+Cleaning sticks are an innovative and safe solution for quick and simple cleaning of transceiver connectors. Non-conductive material ensures an ESD-safe cleaning for your sensitive optical transceivers. These are so effective we use them in our own production facility!
+ESD-free material safely cleans transceiver connectors.
+Adhesive soft tip plastic agitator extracts attenuation-causing dust, debris, or dirt particles.
+Compatible with all transceiver connectors (FC/SC/LC/ST/MY/DIN/D4/PC/APC).
+100 pcs included. Additional 50 sold separately for resupplying.
+Optical Connector Cleaning Cassette
+SKU: FOCLNR-CT500-AO
+When cleaning connector endfaces, it's more efficient to utilize a flat surface instead of a fine tip tool. Our cleaning cassette fits the bill with an anti-static microfiber cleaning belt. Simply drag the connector across the belt and any unwanted particles comes right off.
+Cleans connectors efficiently and completely in a single stroke using an ESD-free microfiber belt.
+Convenient form factor makes handling and transporting a breeze.
+Compatible with FC/SC/LC/ST/MU/DIN/DR/PC/APC connectors.
+500 uses per cassette. Additional sold separately for resupplying.
+Simplex Optical Fiber Microscope
+SKU: FOSCOPEBATT-24-AO
+A great first step in diagnosing any attenuation or connectivity challenge is checking for a dirty connection. Utilizing a battery powered fiber connector microscope permits quick and accurate isolation of an easy to remedy cause.
+Displays dust and debris using 200x/400x fixed magnification levels.
+Conveniently placed focus knob makes adjustments a breeze.
+Monocular design combines the portability of a single light path with the ease-of-use of a non-diopter design.
+Adapter ring is compatible with SC/FC/ST/LC/SC simplex cable connectors.
+303/357 battery-powered 100,000 LED light source.
+Durable Canvas Soft-case Bag
+SKU: CLEANINGKIT-SOFTCASE-AO
+Our durable canvas soft-case bag protects and transports the contents of your fiber optic cleaning and maintenance toolkit. Clean tools make for clean connectors, so it's critical to ensure your fiber cleaning and maintenance kit's contents are kept away from dust and debris during storage or transport.
+11"x7"x6" dimension ensures easy access to any component of the kit at any time.
+Convenient carrying handle for portability.
+Soft padded design protects your kit during travel.
+Extra pocket available for any additions or supplies as needed.
+Available Upon Request (Sold Separately):
+Fiber Optical Inspection Probe (400x Magnification)
+SKU: FOPROBETIP-600P-AO
+Take cleaning to the next level of magnification. Utilizing a 400x probe with a USB connection to a Windows PC, our probe enables digital imaging of your transceiver connectors. Easily take snapshots for before/after reporting purposes.
+Avoid eye strain from an optical microscope with digital imaging.
+Ideal for multiple simultaneous viewers.
+USB-A connection for universal use in Windows PCs.
+Plug-and-play design uses your device's native webcam software for ease of use and familiarity.
+Cassette Microfiber Cleaner Replacement Reel
+SKU: FOCLNR-CT500-SPARE-AO
+Ensure you network operators are always ready to go by equipping them with a few spare reels of our unique ESD-safe microfiber cleaning belt. With how critical clean connectors are to a high performance fiber network, it never hurts to stock and store as many as you need for your infrastructure size.
+Approximately 500 uses per reel.
+Easy to store and transport multiple in the case.
+Quick replacement keeps you cleaning more, assembling less.
+Maintaining clean connections between optical devices is crucial to keep your network’s links are
+performing at their best. Our must-have fiber cleaning toolkit ensures attenuation-free, high performance networks remain that way.
+Contact us today
+ to arm your network operators in the battle against debris.

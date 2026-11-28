@@ -1,0 +1,72 @@
+Source page (slug reconstructed): https://www.prolabs.com/cisco-qdd-400g-dr4-s-c-400gbase-dr4-qsfp-dd-transceiver-smf-1310nm-500m-dom
+
+QDD-400G-DR4-S-C | Cisco® | Transceivers | Prolabs
+Exist
+Home
+Transceivers
+Cisco® QDD-400G-DR4-S Compatible TAA 400GBase-DR4 QSFP-DD Transceiver (SMF, 1310nm, 500m, MPO, DOM)
+Cisco® QDD-400G-DR4-S Compatible TAA 400GBase-DR4 QSFP-DD Transceiver (SMF, 1310nm, 500m, MPO, DOM)
+SKU:
+QDD-400G-DR4-S-C
+Ships from United States
+Compatible:
+Alcatel-Lucent Nokia® - 3HE15271AA
+Arista Networks® - QDD-400G-DR4-AR
+Ciena® - QDD4-400GB-DR4-CN2-C
+Cisco® - QDD-400G-DR4-S
+Dell® - QDD4-400GB-DR4-DE-C
+Gigamon Systems® - QDD-511
+Huawei® - 02312NPH
+Infinera® - ZXS-QDD4ZZZZ-00-C
+Juniper Networks® - QDD-400G-DR4
+MSA Compliant - QDD-400GB-4DR4-C
+MSA Compliant - QDD-400GB-DR4-LR4-C
+MSA Compliant - QDD4-400GB-DR4-C
+NetScout® - QDD4-400GB-DR4-NS-C
+NVIDIA® - MMS1V00-WM
+This Cisco® QDD-400G-DR4-S compatible QSFP-DD transceiver provides 400GBase-DR4 throughput up to 500m over single-mode fiber (SMF) using a wavelength of 1310nm via an MPO connector. Our transceiver is built to meet or exceed OEM specifications and is guaranteed to be 100% compatible with Cisco®. It has been programmed, uniquely serialized, and tested for data-traffic and application to ensure that it will initialize and perform identically. All of our transceivers comply with Multi-Source Agreement (MSA) standards to provide seamless network integration. Additional product features include Digital Optical Monitoring (DOM) support which allows access to real-time operating parameters. This transceiver is Trade Agreements Act (TAA) compliant. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+ Data Sheets 
+North America
+: Call for availability
+United Kingdom
+: Call for availability
+-1383
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Compatible OEM:
+Cisco®
+Compatible With OEM Part Number(s):
+QDD-400G-DR4-S
+Form Type:
+QSFP-DD
+Transceiver Type:
+DR4
+Speed Description:
+400-Gigabit
+Wavelength:
+1310nm
+Media:
+SMF
+Country Of Origin:
+USA/UK
+ECCN:
+5A991
+Reach:
+500m
+Connector:
+MPO
+DOM:
+DOM
+Related Products
+MSA Compliant 400GBase-DR4 QSFP-DD Transceiver (SMF, 1310nm, 500m, MPO, DOM)
+SKU: QDD-400GB-DR4-C
+Juniper Networks® QDD-400G-DR4 Compatible TAA 400GBase-DR4 QSFP-DD Transceiver (SMF, 1310nm, 500m, MPO, DOM)
+SKU: QDD-400G-DR4-C
+Arista Networks® QDD-400G-DR4-AR Compatible TAA 400GBase-DR4 QSFP-DD Transceiver (SMF, 1310nm, 500m, MPO, DOM)
+SKU: QDD-400G-DR4-AR-C
+Arista Networks® QDD-400G-XDR4 Compatible TAA 400GBase-DR4+ QSFP-DD Transceiver (SMF, 1310nm, MPO, 2km, DOM)
+SKU: QDD-400G-XDR4-AR-C

@@ -1,0 +1,1348 @@
+{
+ "description": "Fiber/transceiver cleaning kit, transceiver and cabling reference assets from addonnetworks.com and prolabs.com. Paths are repo-relative. Origin URL of each file is in SOURCES.csv.",
+ "items": [
+  {
+   "brand": "AddOn",
+   "category": "cleaning-kit",
+   "id": "CLEANING-KIT-AO",
+   "path": "AddOn/01_cleaning-kit/CLEANING-KIT-AO",
+   "images": [
+    "AddOn/01_cleaning-kit/CLEANING-KIT-AO/CLEANING-KIT-AO_View1.jpg",
+    "AddOn/01_cleaning-kit/CLEANING-KIT-AO/CLEANING-KIT-AO_View2.jpg",
+    "AddOn/01_cleaning-kit/CLEANING-KIT-AO/CLEANING-KIT-AO_View3.jpg",
+    "AddOn/01_cleaning-kit/CLEANING-KIT-AO/CLEANING-KIT-AO_View4.jpg",
+    "AddOn/01_cleaning-kit/CLEANING-KIT-AO/CLEANING-KIT-AO_View5.jpg",
+    "AddOn/01_cleaning-kit/CLEANING-KIT-AO/CLEANING-KIT-AO_View6.jpg",
+    "AddOn/01_cleaning-kit/CLEANING-KIT-AO/CLEANING-KIT-AO_View7.jpg"
+   ],
+   "documents": [
+    "AddOn/01_cleaning-kit/CLEANING-KIT-AO/CLEANING-KIT-AO_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/01_cleaning-kit/CLEANING-KIT-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "cleaning-kit",
+   "id": "FOCLNR-CT500-AO",
+   "path": "AddOn/01_cleaning-kit/FOCLNR-CT500-AO",
+   "images": [
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-AO/FOCLNR-CT500-AO_View1.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-AO/FOCLNR-CT500-AO_View2.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-AO/FOCLNR-CT500-AO_View3.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-AO/FOCLNR-CT500-AO_View4.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-AO/FOCLNR-CT500-AO_View5.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-AO/FOCLNR-CT500-AO_View6.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-AO/FOCLNR-CT500-AO_View7.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-AO/FOCLNR-CT500-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-AO/FOCLNR-CT500-AO_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "cleaning-kit",
+   "id": "FOCLNR-CT500-SPARE-AO",
+   "path": "AddOn/01_cleaning-kit/FOCLNR-CT500-SPARE-AO",
+   "images": [
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-SPARE-AO/FOCLNR-CT500-SPARE-AO_View1.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-SPARE-AO/FOCLNR-CT500-SPARE-AO_View2.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-SPARE-AO/FOCLNR-CT500-SPARE-AO_View3.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-SPARE-AO/FOCLNR-CT500-SPARE-AO_View4.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-SPARE-AO/FOCLNR-CT500-SPARE-AO_View5.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-SPARE-AO/FOCLNR-CT500-SPARE-AO_View6.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-SPARE-AO/FOCLNR-CT500-SPARE-AO_View7.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-SPARE-AO/FOCLNR-CT500-SPARE-AO_View8.jpg"
+   ],
+   "documents": [],
+   "text": [
+    "AddOn/01_cleaning-kit/FOCLNR-CT500-SPARE-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "cleaning-kit",
+   "id": "FOCLNR-PP125-AO",
+   "path": "AddOn/01_cleaning-kit/FOCLNR-PP125-AO",
+   "images": [
+    "AddOn/01_cleaning-kit/FOCLNR-PP125-AO/FOCLNR-PP125-AO_View1.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-PP125-AO/FOCLNR-PP125-AO_View2.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-PP125-AO/FOCLNR-PP125-AO_View3.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-PP125-AO/FOCLNR-PP125-AO_View4.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-PP125-AO/FOCLNR-PP125-AO_View5.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-PP125-AO/FOCLNR-PP125-AO_View6.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-PP125-AO/FOCLNR-PP125-AO_View7.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-PP125-AO/FOCLNR-PP125-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/01_cleaning-kit/FOCLNR-PP125-AO/FOCLNR-PP125-AO_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/01_cleaning-kit/FOCLNR-PP125-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "cleaning-kit",
+   "id": "FOCLNR-PP250-AO",
+   "path": "AddOn/01_cleaning-kit/FOCLNR-PP250-AO",
+   "images": [
+    "AddOn/01_cleaning-kit/FOCLNR-PP250-AO/FOCLNR-PP250-AO_View1.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-PP250-AO/FOCLNR-PP250-AO_View2.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-PP250-AO/FOCLNR-PP250-AO_View3.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-PP250-AO/FOCLNR-PP250-AO_View4.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-PP250-AO/FOCLNR-PP250-AO_View5.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-PP250-AO/FOCLNR-PP250-AO_View6.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-PP250-AO/FOCLNR-PP250-AO_View7.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-PP250-AO/FOCLNR-PP250-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/01_cleaning-kit/FOCLNR-PP250-AO/FOCLNR-PP250-AO_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/01_cleaning-kit/FOCLNR-PP250-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "cleaning-kit",
+   "id": "FOCLNR-STK100-AO",
+   "path": "AddOn/01_cleaning-kit/FOCLNR-STK100-AO",
+   "images": [
+    "AddOn/01_cleaning-kit/FOCLNR-STK100-AO/SCK-PT-LC-01_View1.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-STK100-AO/SCK-PT-LC-01_View2.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-STK100-AO/SCK-PT-LC-01_View3.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-STK100-AO/SCK-PT-LC-01_View4.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-STK100-AO/SCK-PT-LC-01_View5.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-STK100-AO/SCK-PT-LC-01_View6.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-STK100-AO/SCK-PT-LC-01_View7.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-STK100-AO/SCK-PT-LC-01_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/01_cleaning-kit/FOCLNR-STK100-AO/FOCLNR-STK100-AO_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/01_cleaning-kit/FOCLNR-STK100-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "cleaning-kit",
+   "id": "FOCLNR-STK50-AO",
+   "path": "AddOn/01_cleaning-kit/FOCLNR-STK50-AO",
+   "images": [
+    "AddOn/01_cleaning-kit/FOCLNR-STK50-AO/SCK-PT-LC-01_View1.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-STK50-AO/SCK-PT-LC-01_View2.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-STK50-AO/SCK-PT-LC-01_View3.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-STK50-AO/SCK-PT-LC-01_View4.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-STK50-AO/SCK-PT-LC-01_View5.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-STK50-AO/SCK-PT-LC-01_View6.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-STK50-AO/SCK-PT-LC-01_View7.jpg",
+    "AddOn/01_cleaning-kit/FOCLNR-STK50-AO/SCK-PT-LC-01_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/01_cleaning-kit/FOCLNR-STK50-AO/FOCLNR-STK50-AO_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/01_cleaning-kit/FOCLNR-STK50-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "cleaning-kit",
+   "id": "FOPROBETIP-600P-AO",
+   "path": "AddOn/01_cleaning-kit/FOPROBETIP-600P-AO",
+   "images": [
+    "AddOn/01_cleaning-kit/FOPROBETIP-600P-AO/FOPROBETIP-600P-AO_View1.jpg",
+    "AddOn/01_cleaning-kit/FOPROBETIP-600P-AO/FOPROBETIP-600P-AO_View2.jpg",
+    "AddOn/01_cleaning-kit/FOPROBETIP-600P-AO/FOPROBETIP-600P-AO_View3.jpg",
+    "AddOn/01_cleaning-kit/FOPROBETIP-600P-AO/FOPROBETIP-600P-AO_View4.jpg",
+    "AddOn/01_cleaning-kit/FOPROBETIP-600P-AO/FOPROBETIP-600P-AO_View5.jpg",
+    "AddOn/01_cleaning-kit/FOPROBETIP-600P-AO/FOPROBETIP-600P-AO_View6.jpg",
+    "AddOn/01_cleaning-kit/FOPROBETIP-600P-AO/FOPROBETIP-600P-AO_View7.jpg",
+    "AddOn/01_cleaning-kit/FOPROBETIP-600P-AO/FOPROBETIP-600P-AO_View8.jpg"
+   ],
+   "documents": [],
+   "text": [
+    "AddOn/01_cleaning-kit/FOPROBETIP-600P-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "cleaning-kit",
+   "id": "FOSCOPEBATT-24-AO",
+   "path": "AddOn/01_cleaning-kit/FOSCOPEBATT-24-AO",
+   "images": [
+    "AddOn/01_cleaning-kit/FOSCOPEBATT-24-AO/FOSCOPEBATT-24-AO_View1.jpg",
+    "AddOn/01_cleaning-kit/FOSCOPEBATT-24-AO/FOSCOPEBATT-24-AO_View2.jpg",
+    "AddOn/01_cleaning-kit/FOSCOPEBATT-24-AO/FOSCOPEBATT-24-AO_View3.jpg",
+    "AddOn/01_cleaning-kit/FOSCOPEBATT-24-AO/FOSCOPEBATT-24-AO_View4.jpg",
+    "AddOn/01_cleaning-kit/FOSCOPEBATT-24-AO/FOSCOPEBATT-24-AO_View5.jpg",
+    "AddOn/01_cleaning-kit/FOSCOPEBATT-24-AO/FOSCOPEBATT-24-AO_View6.jpg",
+    "AddOn/01_cleaning-kit/FOSCOPEBATT-24-AO/FOSCOPEBATT-24-AO_View7.jpg",
+    "AddOn/01_cleaning-kit/FOSCOPEBATT-24-AO/FOSCOPEBATT-24-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/01_cleaning-kit/FOSCOPEBATT-24-AO/FOSCOPEBATT-24-AO_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/01_cleaning-kit/FOSCOPEBATT-24-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "cleaning-kit",
+   "id": "SCK-SS-MPO-AO",
+   "path": "AddOn/01_cleaning-kit/SCK-SS-MPO-AO",
+   "images": [
+    "AddOn/01_cleaning-kit/SCK-SS-MPO-AO/SCK-SS-MPO_View1.jpg",
+    "AddOn/01_cleaning-kit/SCK-SS-MPO-AO/SCK-SS-MPO_View2.jpg",
+    "AddOn/01_cleaning-kit/SCK-SS-MPO-AO/SCK-SS-MPO_View3.jpg",
+    "AddOn/01_cleaning-kit/SCK-SS-MPO-AO/SCK-SS-MPO_View4.jpg",
+    "AddOn/01_cleaning-kit/SCK-SS-MPO-AO/SCK-SS-MPO_View5.jpg",
+    "AddOn/01_cleaning-kit/SCK-SS-MPO-AO/SCK-SS-MPO_View6.jpg",
+    "AddOn/01_cleaning-kit/SCK-SS-MPO-AO/SCK-SS-MPO_View7.jpg",
+    "AddOn/01_cleaning-kit/SCK-SS-MPO-AO/SCK-SS-MPO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/01_cleaning-kit/SCK-SS-MPO-AO/SCK-SS-MPO-AO_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/01_cleaning-kit/SCK-SS-MPO-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "how-to-guides",
+   "id": "cleaning-kit-article",
+   "path": "AddOn/02_how-to-guides/cleaning-kit-article",
+   "images": [
+    "AddOn/02_how-to-guides/cleaning-kit-article/CLEANING-KIT-AO.jpg",
+    "AddOn/02_how-to-guides/cleaning-kit-article/FOCLNR-CT500-AO_View1.jpg",
+    "AddOn/02_how-to-guides/cleaning-kit-article/FOCLNR-CT500-SPARE.png",
+    "AddOn/02_how-to-guides/cleaning-kit-article/FOCLNR-PP250-AO_View1.jpg",
+    "AddOn/02_how-to-guides/cleaning-kit-article/FOCLNR-STK50_View8.png",
+    "AddOn/02_how-to-guides/cleaning-kit-article/FOPROBETIP-600P-AO_View7.jpg",
+    "AddOn/02_how-to-guides/cleaning-kit-article/FOSCOPEBATT-24-AO_View3.jpg",
+    "AddOn/02_how-to-guides/cleaning-kit-article/header-FiberOpticCleaningKit-AddOn.jpg",
+    "AddOn/02_how-to-guides/cleaning-kit-article/thumbnail-FiberOpticCleaningKit-AddOn.jpg"
+   ],
+   "documents": [
+    "AddOn/02_how-to-guides/cleaning-kit-article/page-printout.pdf"
+   ],
+   "text": [
+    "AddOn/02_how-to-guides/cleaning-kit-article/article.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "how-to-guides",
+   "id": "how-to-clean-fiber-optic-transceivers",
+   "path": "AddOn/02_how-to-guides/how-to-clean-fiber-optic-transceivers",
+   "images": [
+    "AddOn/02_how-to-guides/how-to-clean-fiber-optic-transceivers/C0108.00_01_36_10.Still003.png",
+    "AddOn/02_how-to-guides/how-to-clean-fiber-optic-transceivers/How-to-Clean-a-Transceiver-Thumbnail_2020-07-30-231807.jpg"
+   ],
+   "documents": [
+    "AddOn/02_how-to-guides/how-to-clean-fiber-optic-transceivers/page-printout.pdf"
+   ],
+   "text": [
+    "AddOn/02_how-to-guides/how-to-clean-fiber-optic-transceivers/article.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "transceivers",
+   "id": "GLC-LH-SMD-AO",
+   "path": "AddOn/03_transceivers/GLC-LH-SMD-AO",
+   "images": [
+    "AddOn/03_transceivers/GLC-LH-SMD-AO/GLC-LH-SMD-AO_View1.jpg",
+    "AddOn/03_transceivers/GLC-LH-SMD-AO/GLC-LH-SMD-AO_View2.jpg",
+    "AddOn/03_transceivers/GLC-LH-SMD-AO/GLC-LH-SMD-AO_View3.jpg",
+    "AddOn/03_transceivers/GLC-LH-SMD-AO/GLC-LH-SMD-AO_View4.jpg",
+    "AddOn/03_transceivers/GLC-LH-SMD-AO/GLC-LH-SMD-AO_View5.jpg",
+    "AddOn/03_transceivers/GLC-LH-SMD-AO/GLC-LH-SMD-AO_View6.jpg",
+    "AddOn/03_transceivers/GLC-LH-SMD-AO/GLC-LH-SMD-AO_View7.jpg",
+    "AddOn/03_transceivers/GLC-LH-SMD-AO/GLC-LH-SMD-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/03_transceivers/GLC-LH-SMD-AO/GLC-LH-SMD-AO_Datasheets_EN_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/03_transceivers/GLC-LH-SMD-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "transceivers",
+   "id": "GLC-SX-MMD-AO",
+   "path": "AddOn/03_transceivers/GLC-SX-MMD-AO",
+   "images": [
+    "AddOn/03_transceivers/GLC-SX-MMD-AO/GLC-SX-MMD-AO_View1.jpg",
+    "AddOn/03_transceivers/GLC-SX-MMD-AO/GLC-SX-MMD-AO_View2.jpg",
+    "AddOn/03_transceivers/GLC-SX-MMD-AO/GLC-SX-MMD-AO_View3.jpg",
+    "AddOn/03_transceivers/GLC-SX-MMD-AO/GLC-SX-MMD-AO_View4.jpg",
+    "AddOn/03_transceivers/GLC-SX-MMD-AO/GLC-SX-MMD-AO_View5.jpg",
+    "AddOn/03_transceivers/GLC-SX-MMD-AO/GLC-SX-MMD-AO_View6.jpg",
+    "AddOn/03_transceivers/GLC-SX-MMD-AO/GLC-SX-MMD-AO_View7.jpg",
+    "AddOn/03_transceivers/GLC-SX-MMD-AO/GLC-SX-MMD-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/03_transceivers/GLC-SX-MMD-AO/GLC-SX-MMD-AO_Datasheets_EN_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/03_transceivers/GLC-SX-MMD-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "transceivers",
+   "id": "OSFP-800GB-2XDR4-C-AO",
+   "path": "AddOn/03_transceivers/OSFP-800GB-2XDR4-C-AO",
+   "images": [
+    "AddOn/03_transceivers/OSFP-800GB-2XDR4-C-AO/OSFP-800GB-2XDR4-C-AO_View1.jpg",
+    "AddOn/03_transceivers/OSFP-800GB-2XDR4-C-AO/OSFP-800GB-2XDR4-C-AO_View2.jpg",
+    "AddOn/03_transceivers/OSFP-800GB-2XDR4-C-AO/OSFP-800GB-2XDR4-C-AO_View3.jpg",
+    "AddOn/03_transceivers/OSFP-800GB-2XDR4-C-AO/OSFP-800GB-2XDR4-C-AO_View4.jpg",
+    "AddOn/03_transceivers/OSFP-800GB-2XDR4-C-AO/OSFP-800GB-2XDR4-C-AO_View5.jpg",
+    "AddOn/03_transceivers/OSFP-800GB-2XDR4-C-AO/OSFP-800GB-2XDR4-C-AO_View6.jpg",
+    "AddOn/03_transceivers/OSFP-800GB-2XDR4-C-AO/OSFP-800GB-2XDR4-C-AO_View7.jpg",
+    "AddOn/03_transceivers/OSFP-800GB-2XDR4-C-AO/OSFP-800GB-2XDR4-C-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/03_transceivers/OSFP-800GB-2XDR4-C-AO/OSFP-800GB-2XDR4-C-AO_Datasheets_EN_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/03_transceivers/OSFP-800GB-2XDR4-C-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "transceivers",
+   "id": "QDD-400G-DR4-S-AO",
+   "path": "AddOn/03_transceivers/QDD-400G-DR4-S-AO",
+   "images": [
+    "AddOn/03_transceivers/QDD-400G-DR4-S-AO/QDD-400G-DR4-S-AO_View1.jpg",
+    "AddOn/03_transceivers/QDD-400G-DR4-S-AO/QDD-400G-DR4-S-AO_View2.jpg",
+    "AddOn/03_transceivers/QDD-400G-DR4-S-AO/QDD-400G-DR4-S-AO_View3.jpg",
+    "AddOn/03_transceivers/QDD-400G-DR4-S-AO/QDD-400G-DR4-S-AO_View4.jpg",
+    "AddOn/03_transceivers/QDD-400G-DR4-S-AO/QDD-400G-DR4-S-AO_View5.jpg",
+    "AddOn/03_transceivers/QDD-400G-DR4-S-AO/QDD-400G-DR4-S-AO_View6.jpg",
+    "AddOn/03_transceivers/QDD-400G-DR4-S-AO/QDD-400G-DR4-S-AO_View7.jpg",
+    "AddOn/03_transceivers/QDD-400G-DR4-S-AO/QDD-400G-DR4-S-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/03_transceivers/QDD-400G-DR4-S-AO/QDD-400G-DR4-S-AO_Datasheets_EN_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/03_transceivers/QDD-400G-DR4-S-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "transceivers",
+   "id": "QDD-400G-FR4-S-AO",
+   "path": "AddOn/03_transceivers/QDD-400G-FR4-S-AO",
+   "images": [
+    "AddOn/03_transceivers/QDD-400G-FR4-S-AO/QDD-400G-FR4-S-AO_View1.jpg",
+    "AddOn/03_transceivers/QDD-400G-FR4-S-AO/QDD-400G-FR4-S-AO_View2.jpg",
+    "AddOn/03_transceivers/QDD-400G-FR4-S-AO/QDD-400G-FR4-S-AO_View3.jpg",
+    "AddOn/03_transceivers/QDD-400G-FR4-S-AO/QDD-400G-FR4-S-AO_View4.jpg",
+    "AddOn/03_transceivers/QDD-400G-FR4-S-AO/QDD-400G-FR4-S-AO_View5.jpg",
+    "AddOn/03_transceivers/QDD-400G-FR4-S-AO/QDD-400G-FR4-S-AO_View6.jpg",
+    "AddOn/03_transceivers/QDD-400G-FR4-S-AO/QDD-400G-FR4-S-AO_View7.jpg",
+    "AddOn/03_transceivers/QDD-400G-FR4-S-AO/QDD-400G-FR4-S-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/03_transceivers/QDD-400G-FR4-S-AO/QDD-400G-FR4-S-AO_Datasheets_EN_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/03_transceivers/QDD-400G-FR4-S-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "transceivers",
+   "id": "QSFP-100G-LR4-S-AO",
+   "path": "AddOn/03_transceivers/QSFP-100G-LR4-S-AO",
+   "images": [
+    "AddOn/03_transceivers/QSFP-100G-LR4-S-AO/QSFP-100G-LR4-S-AO_View1.jpg",
+    "AddOn/03_transceivers/QSFP-100G-LR4-S-AO/QSFP-100G-LR4-S-AO_View2.jpg",
+    "AddOn/03_transceivers/QSFP-100G-LR4-S-AO/QSFP-100G-LR4-S-AO_View3.jpg",
+    "AddOn/03_transceivers/QSFP-100G-LR4-S-AO/QSFP-100G-LR4-S-AO_View4.jpg",
+    "AddOn/03_transceivers/QSFP-100G-LR4-S-AO/QSFP-100G-LR4-S-AO_View5.jpg",
+    "AddOn/03_transceivers/QSFP-100G-LR4-S-AO/QSFP-100G-LR4-S-AO_View6.jpg",
+    "AddOn/03_transceivers/QSFP-100G-LR4-S-AO/QSFP-100G-LR4-S-AO_View7.jpg",
+    "AddOn/03_transceivers/QSFP-100G-LR4-S-AO/QSFP-100G-LR4-S-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/03_transceivers/QSFP-100G-LR4-S-AO/QSFP-100G-LR4-S-AO_Datasheets_EN_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/03_transceivers/QSFP-100G-LR4-S-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "transceivers",
+   "id": "QSFP-100G-SR4-S-AO",
+   "path": "AddOn/03_transceivers/QSFP-100G-SR4-S-AO",
+   "images": [
+    "AddOn/03_transceivers/QSFP-100G-SR4-S-AO/QSFP-100G-SR4-S-AO_View1.jpg",
+    "AddOn/03_transceivers/QSFP-100G-SR4-S-AO/QSFP-100G-SR4-S-AO_View2.jpg",
+    "AddOn/03_transceivers/QSFP-100G-SR4-S-AO/QSFP-100G-SR4-S-AO_View3.jpg",
+    "AddOn/03_transceivers/QSFP-100G-SR4-S-AO/QSFP-100G-SR4-S-AO_View4.jpg",
+    "AddOn/03_transceivers/QSFP-100G-SR4-S-AO/QSFP-100G-SR4-S-AO_View5.jpg",
+    "AddOn/03_transceivers/QSFP-100G-SR4-S-AO/QSFP-100G-SR4-S-AO_View6.jpg",
+    "AddOn/03_transceivers/QSFP-100G-SR4-S-AO/QSFP-100G-SR4-S-AO_View7.jpg",
+    "AddOn/03_transceivers/QSFP-100G-SR4-S-AO/QSFP-100G-SR4-S-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/03_transceivers/QSFP-100G-SR4-S-AO/QSFP-100G-SR4-S-AO_Datasheets_EN_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/03_transceivers/QSFP-100G-SR4-S-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "transceivers",
+   "id": "QSFP-40G-LR4-AO",
+   "path": "AddOn/03_transceivers/QSFP-40G-LR4-AO",
+   "images": [
+    "AddOn/03_transceivers/QSFP-40G-LR4-AO/QSFP-40G-LR4-AO_View1.jpg",
+    "AddOn/03_transceivers/QSFP-40G-LR4-AO/QSFP-40G-LR4-AO_View2.jpg",
+    "AddOn/03_transceivers/QSFP-40G-LR4-AO/QSFP-40G-LR4-AO_View3.jpg",
+    "AddOn/03_transceivers/QSFP-40G-LR4-AO/QSFP-40G-LR4-AO_View4.jpg",
+    "AddOn/03_transceivers/QSFP-40G-LR4-AO/QSFP-40G-LR4-AO_View5.jpg",
+    "AddOn/03_transceivers/QSFP-40G-LR4-AO/QSFP-40G-LR4-AO_View6.jpg",
+    "AddOn/03_transceivers/QSFP-40G-LR4-AO/QSFP-40G-LR4-AO_View7.jpg",
+    "AddOn/03_transceivers/QSFP-40G-LR4-AO/QSFP-40G-LR4-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/03_transceivers/QSFP-40G-LR4-AO/QSFP-40G-LR4-AO_Datasheets_EN_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/03_transceivers/QSFP-40G-LR4-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "transceivers",
+   "id": "QSFP-40G-SR4-AO",
+   "path": "AddOn/03_transceivers/QSFP-40G-SR4-AO",
+   "images": [
+    "AddOn/03_transceivers/QSFP-40G-SR4-AO/QSFP-40G-SR4-AO_View1.jpg",
+    "AddOn/03_transceivers/QSFP-40G-SR4-AO/QSFP-40G-SR4-AO_View2.jpg",
+    "AddOn/03_transceivers/QSFP-40G-SR4-AO/QSFP-40G-SR4-AO_View3.jpg",
+    "AddOn/03_transceivers/QSFP-40G-SR4-AO/QSFP-40G-SR4-AO_View4.jpg",
+    "AddOn/03_transceivers/QSFP-40G-SR4-AO/QSFP-40G-SR4-AO_View5.jpg",
+    "AddOn/03_transceivers/QSFP-40G-SR4-AO/QSFP-40G-SR4-AO_View6.jpg",
+    "AddOn/03_transceivers/QSFP-40G-SR4-AO/QSFP-40G-SR4-AO_View7.jpg",
+    "AddOn/03_transceivers/QSFP-40G-SR4-AO/QSFP-40G-SR4-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/03_transceivers/QSFP-40G-SR4-AO/QSFP-40G-SR4-AO_Datasheets_EN_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/03_transceivers/QSFP-40G-SR4-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "transceivers",
+   "id": "SFP-10G-LR-AO",
+   "path": "AddOn/03_transceivers/SFP-10G-LR-AO",
+   "images": [
+    "AddOn/03_transceivers/SFP-10G-LR-AO/SFP-10G-LR-AO_View1.jpg",
+    "AddOn/03_transceivers/SFP-10G-LR-AO/SFP-10G-LR-AO_View2.jpg",
+    "AddOn/03_transceivers/SFP-10G-LR-AO/SFP-10G-LR-AO_View3.jpg",
+    "AddOn/03_transceivers/SFP-10G-LR-AO/SFP-10G-LR-AO_View4.jpg",
+    "AddOn/03_transceivers/SFP-10G-LR-AO/SFP-10G-LR-AO_View5.jpg",
+    "AddOn/03_transceivers/SFP-10G-LR-AO/SFP-10G-LR-AO_View6.jpg",
+    "AddOn/03_transceivers/SFP-10G-LR-AO/SFP-10G-LR-AO_View7.jpg",
+    "AddOn/03_transceivers/SFP-10G-LR-AO/SFP-10G-LR-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/03_transceivers/SFP-10G-LR-AO/SFP-10G-LR-AO_Datasheets_EN_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/03_transceivers/SFP-10G-LR-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "transceivers",
+   "id": "SFP-10G-SR-AO",
+   "path": "AddOn/03_transceivers/SFP-10G-SR-AO",
+   "images": [
+    "AddOn/03_transceivers/SFP-10G-SR-AO/SFP-10G-SR-AO_View1.jpg",
+    "AddOn/03_transceivers/SFP-10G-SR-AO/SFP-10G-SR-AO_View2.jpg",
+    "AddOn/03_transceivers/SFP-10G-SR-AO/SFP-10G-SR-AO_View3.jpg",
+    "AddOn/03_transceivers/SFP-10G-SR-AO/SFP-10G-SR-AO_View4.jpg",
+    "AddOn/03_transceivers/SFP-10G-SR-AO/SFP-10G-SR-AO_View5.jpg",
+    "AddOn/03_transceivers/SFP-10G-SR-AO/SFP-10G-SR-AO_View6.jpg",
+    "AddOn/03_transceivers/SFP-10G-SR-AO/SFP-10G-SR-AO_View7.jpg",
+    "AddOn/03_transceivers/SFP-10G-SR-AO/SFP-10G-SR-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/03_transceivers/SFP-10G-SR-AO/SFP-10G-SR-AO_Datasheets_EN_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/03_transceivers/SFP-10G-SR-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "transceivers",
+   "id": "SFP-25G-SR-S-AO",
+   "path": "AddOn/03_transceivers/SFP-25G-SR-S-AO",
+   "images": [
+    "AddOn/03_transceivers/SFP-25G-SR-S-AO/SFP-25G-SR-S-AO_View1.jpg",
+    "AddOn/03_transceivers/SFP-25G-SR-S-AO/SFP-25G-SR-S-AO_View2.jpg",
+    "AddOn/03_transceivers/SFP-25G-SR-S-AO/SFP-25G-SR-S-AO_View3.jpg",
+    "AddOn/03_transceivers/SFP-25G-SR-S-AO/SFP-25G-SR-S-AO_View4.jpg",
+    "AddOn/03_transceivers/SFP-25G-SR-S-AO/SFP-25G-SR-S-AO_View5.jpg",
+    "AddOn/03_transceivers/SFP-25G-SR-S-AO/SFP-25G-SR-S-AO_View6.jpg",
+    "AddOn/03_transceivers/SFP-25G-SR-S-AO/SFP-25G-SR-S-AO_View7.jpg",
+    "AddOn/03_transceivers/SFP-25G-SR-S-AO/SFP-25G-SR-S-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/03_transceivers/SFP-25G-SR-S-AO/SFP-25G-SR-S-AO_Datasheets_EN_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/03_transceivers/SFP-25G-SR-S-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "transceivers",
+   "id": "XFP-10G-MM-SR-AO",
+   "path": "AddOn/03_transceivers/XFP-10G-MM-SR-AO",
+   "images": [
+    "AddOn/03_transceivers/XFP-10G-MM-SR-AO/XFP-10G-MM-SR-AO_View1.jpg",
+    "AddOn/03_transceivers/XFP-10G-MM-SR-AO/XFP-10G-MM-SR-AO_View2.jpg",
+    "AddOn/03_transceivers/XFP-10G-MM-SR-AO/XFP-10G-MM-SR-AO_View3.jpg",
+    "AddOn/03_transceivers/XFP-10G-MM-SR-AO/XFP-10G-MM-SR-AO_View4.jpg",
+    "AddOn/03_transceivers/XFP-10G-MM-SR-AO/XFP-10G-MM-SR-AO_View5.jpg",
+    "AddOn/03_transceivers/XFP-10G-MM-SR-AO/XFP-10G-MM-SR-AO_View6.jpg",
+    "AddOn/03_transceivers/XFP-10G-MM-SR-AO/XFP-10G-MM-SR-AO_View7.jpg",
+    "AddOn/03_transceivers/XFP-10G-MM-SR-AO/XFP-10G-MM-SR-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/03_transceivers/XFP-10G-MM-SR-AO/XFP-10G-MM-SR-AO_Datasheets_EN_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/03_transceivers/XFP-10G-MM-SR-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "cables",
+   "id": "ADD-2LC-2LC-MB15M9SMFO",
+   "path": "AddOn/04_cables/ADD-2LC-2LC-MB15M9SMFO",
+   "images": [
+    "AddOn/04_cables/ADD-2LC-2LC-MB15M9SMFO/fbf165c6-5e91-49b9-865c-faf1bec99c66.jpg"
+   ],
+   "documents": [],
+   "text": [
+    "AddOn/04_cables/ADD-2LC-2LC-MB15M9SMFO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "cables",
+   "id": "ADD-ALC-ALC-1M9SMF",
+   "path": "AddOn/04_cables/ADD-ALC-ALC-1M9SMF",
+   "images": [
+    "AddOn/04_cables/ADD-ALC-ALC-1M9SMF/ALC-ALC-SM-YW_View1.jpg",
+    "AddOn/04_cables/ADD-ALC-ALC-1M9SMF/ALC-ALC-SM-YW_View2.jpg"
+   ],
+   "documents": [],
+   "text": [
+    "AddOn/04_cables/ADD-ALC-ALC-1M9SMF/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "cables",
+   "id": "ADD-LC-LC-1M5OM3",
+   "path": "AddOn/04_cables/ADD-LC-LC-1M5OM3",
+   "images": [
+    "AddOn/04_cables/ADD-LC-LC-1M5OM3/LC-LC-MM-AA_View1.jpg",
+    "AddOn/04_cables/ADD-LC-LC-1M5OM3/LC-LC-MM-AA_View2.jpg"
+   ],
+   "documents": [
+    "AddOn/04_cables/ADD-LC-LC-1M5OM3/ADD-LC-LC-1M5OM3_Datasheets_EN_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/04_cables/ADD-LC-LC-1M5OM3/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "cables",
+   "id": "ADD-LC-LC-1M5OM4",
+   "path": "AddOn/04_cables/ADD-LC-LC-1M5OM4",
+   "images": [
+    "AddOn/04_cables/ADD-LC-LC-1M5OM4/LC-LC-MM-AA_View1.jpg",
+    "AddOn/04_cables/ADD-LC-LC-1M5OM4/LC-LC-MM-AA_View2.jpg"
+   ],
+   "documents": [
+    "AddOn/04_cables/ADD-LC-LC-1M5OM4/ADD-LC-LC-1M5OM4_Datasheets_EN_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/04_cables/ADD-LC-LC-1M5OM4/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "cables",
+   "id": "ADD-LC-LC-1M9SMF",
+   "path": "AddOn/04_cables/ADD-LC-LC-1M9SMF",
+   "images": [
+    "AddOn/04_cables/ADD-LC-LC-1M9SMF/LC-LC-SM-YW_View1.jpg",
+    "AddOn/04_cables/ADD-LC-LC-1M9SMF/LC-LC-SM-YW_View2.jpg"
+   ],
+   "documents": [
+    "AddOn/04_cables/ADD-LC-LC-1M9SMF/ADD-LC-LC-1M9SMF_Datasheets_EN_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/04_cables/ADD-LC-LC-1M9SMF/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "cables",
+   "id": "ADD-SC-LC-1M9SMF",
+   "path": "AddOn/04_cables/ADD-SC-LC-1M9SMF",
+   "images": [
+    "AddOn/04_cables/ADD-SC-LC-1M9SMF/SC-LC-SM-YW_View1.jpg",
+    "AddOn/04_cables/ADD-SC-LC-1M9SMF/SC-LC-SM-YW_View2.jpg"
+   ],
+   "documents": [],
+   "text": [
+    "AddOn/04_cables/ADD-SC-LC-1M9SMF/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "cables",
+   "id": "ADD-ST-LC-1M5OM4",
+   "path": "AddOn/04_cables/ADD-ST-LC-1M5OM4",
+   "images": [
+    "AddOn/04_cables/ADD-ST-LC-1M5OM4/ST-LC-MM-AA_View1.jpg",
+    "AddOn/04_cables/ADD-ST-LC-1M5OM4/ST-LC-MM-AA_View2.jpg"
+   ],
+   "documents": [],
+   "text": [
+    "AddOn/04_cables/ADD-ST-LC-1M5OM4/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "cables",
+   "id": "C-O800-2Q400-1M-AO",
+   "path": "AddOn/04_cables/C-O800-2Q400-1M-AO",
+   "images": [
+    "AddOn/04_cables/C-O800-2Q400-1M-AO/C-O800-2Q400-1M-AO_View1.jpg",
+    "AddOn/04_cables/C-O800-2Q400-1M-AO/C-O800-2Q400-1M-AO_View2.jpg",
+    "AddOn/04_cables/C-O800-2Q400-1M-AO/C-O800-2Q400-1M-AO_View3.jpg",
+    "AddOn/04_cables/C-O800-2Q400-1M-AO/C-O800-2Q400-1M-AO_View4.jpg",
+    "AddOn/04_cables/C-O800-2Q400-1M-AO/C-O800-2Q400-1M-AO_View5.jpg",
+    "AddOn/04_cables/C-O800-2Q400-1M-AO/C-O800-2Q400-1M-AO_View6.jpg",
+    "AddOn/04_cables/C-O800-2Q400-1M-AO/C-O800-2Q400-1M-AO_View7.jpg",
+    "AddOn/04_cables/C-O800-2Q400-1M-AO/C-O800-2Q400-1M-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/04_cables/C-O800-2Q400-1M-AO/C-O800-2Q400-1M-AO_Datasheets_EN_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/04_cables/C-O800-2Q400-1M-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "AddOn",
+   "category": "cables",
+   "id": "OSFP-2Q112-800GB-AEC1M-AO",
+   "path": "AddOn/04_cables/OSFP-2Q112-800GB-AEC1M-AO",
+   "images": [
+    "AddOn/04_cables/OSFP-2Q112-800GB-AEC1M-AO/OSFP-2Q112-800GB-AEC1M-AO_View1.jpg",
+    "AddOn/04_cables/OSFP-2Q112-800GB-AEC1M-AO/OSFP-2Q112-800GB-AEC1M-AO_View2.jpg",
+    "AddOn/04_cables/OSFP-2Q112-800GB-AEC1M-AO/OSFP-2Q112-800GB-AEC1M-AO_View3.jpg",
+    "AddOn/04_cables/OSFP-2Q112-800GB-AEC1M-AO/OSFP-2Q112-800GB-AEC1M-AO_View4.jpg",
+    "AddOn/04_cables/OSFP-2Q112-800GB-AEC1M-AO/OSFP-2Q112-800GB-AEC1M-AO_View5.jpg",
+    "AddOn/04_cables/OSFP-2Q112-800GB-AEC1M-AO/OSFP-2Q112-800GB-AEC1M-AO_View6.jpg",
+    "AddOn/04_cables/OSFP-2Q112-800GB-AEC1M-AO/OSFP-2Q112-800GB-AEC1M-AO_View7.jpg",
+    "AddOn/04_cables/OSFP-2Q112-800GB-AEC1M-AO/OSFP-2Q112-800GB-AEC1M-AO_View8.jpg"
+   ],
+   "documents": [
+    "AddOn/04_cables/OSFP-2Q112-800GB-AEC1M-AO/OSFP-2Q112-800GB-AEC1M-AO_Datasheets_EN_datasheet.pdf"
+   ],
+   "text": [
+    "AddOn/04_cables/OSFP-2Q112-800GB-AEC1M-AO/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cleaning-kit",
+   "id": "CLEANING-KIT-C",
+   "path": "ProLabs/01_cleaning-kit/CLEANING-KIT-C",
+   "images": [
+    "ProLabs/01_cleaning-kit/CLEANING-KIT-C/CLEANING-KIT-C_View1.jpg"
+   ],
+   "documents": [
+    "ProLabs/01_cleaning-kit/CLEANING-KIT-C/CLEANING-KIT-C_datasheet.pdf"
+   ],
+   "text": []
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cleaning-kit",
+   "id": "FOCLNR-CT500-C",
+   "path": "ProLabs/01_cleaning-kit/FOCLNR-CT500-C",
+   "images": [
+    "ProLabs/01_cleaning-kit/FOCLNR-CT500-C/FOCLNR-CT500-C_View1.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-CT500-C/FOCLNR-CT500-C_View2.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-CT500-C/FOCLNR-CT500-C_View3.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-CT500-C/FOCLNR-CT500-C_View4.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-CT500-C/FOCLNR-CT500-C_View5.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-CT500-C/FOCLNR-CT500-C_View6.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-CT500-C/FOCLNR-CT500-C_View7.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-CT500-C/FOCLNR-CT500-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/01_cleaning-kit/FOCLNR-CT500-C/FOCLNR-CT500-C_datasheet.pdf"
+   ],
+   "text": []
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cleaning-kit",
+   "id": "FOCLNR-CT500-SPARE-C",
+   "path": "ProLabs/01_cleaning-kit/FOCLNR-CT500-SPARE-C",
+   "images": [
+    "ProLabs/01_cleaning-kit/FOCLNR-CT500-SPARE-C/FOCLNR-CT500-SPARE-C_View1.jpg"
+   ],
+   "documents": [],
+   "text": []
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cleaning-kit",
+   "id": "FOCLNR-PP125-C",
+   "path": "ProLabs/01_cleaning-kit/FOCLNR-PP125-C",
+   "images": [
+    "ProLabs/01_cleaning-kit/FOCLNR-PP125-C/FOCLNR-PP125-C_View1.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-PP125-C/FOCLNR-PP125-C_View2.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-PP125-C/FOCLNR-PP125-C_View3.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-PP125-C/FOCLNR-PP125-C_View4.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-PP125-C/FOCLNR-PP125-C_View5.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-PP125-C/FOCLNR-PP125-C_View6.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-PP125-C/FOCLNR-PP125-C_View7.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-PP125-C/FOCLNR-PP125-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/01_cleaning-kit/FOCLNR-PP125-C/FOCLNR-PP125-C_datasheet.pdf"
+   ],
+   "text": []
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cleaning-kit",
+   "id": "FOCLNR-PP250-C",
+   "path": "ProLabs/01_cleaning-kit/FOCLNR-PP250-C",
+   "images": [
+    "ProLabs/01_cleaning-kit/FOCLNR-PP250-C/FOCLNR-PP250-C_View1.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-PP250-C/FOCLNR-PP250-C_View2.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-PP250-C/FOCLNR-PP250-C_View3.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-PP250-C/FOCLNR-PP250-C_View4.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-PP250-C/FOCLNR-PP250-C_View5.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-PP250-C/FOCLNR-PP250-C_View6.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-PP250-C/FOCLNR-PP250-C_View7.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-PP250-C/FOCLNR-PP250-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/01_cleaning-kit/FOCLNR-PP250-C/FOCLNR-PP250-C_datasheet.pdf"
+   ],
+   "text": []
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cleaning-kit",
+   "id": "FOCLNR-STK100-C",
+   "path": "ProLabs/01_cleaning-kit/FOCLNR-STK100-C",
+   "images": [
+    "ProLabs/01_cleaning-kit/FOCLNR-STK100-C/FOCLNR-STK100-C_View1.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-STK100-C/FOCLNR-STK100-C_View2.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-STK100-C/FOCLNR-STK100-C_View3.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-STK100-C/FOCLNR-STK100-C_View4.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-STK100-C/FOCLNR-STK100-C_View5.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-STK100-C/FOCLNR-STK100-C_View6.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-STK100-C/FOCLNR-STK100-C_View7.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-STK100-C/FOCLNR-STK100-C_View8.jpg"
+   ],
+   "documents": [],
+   "text": []
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cleaning-kit",
+   "id": "FOCLNR-STK50-C",
+   "path": "ProLabs/01_cleaning-kit/FOCLNR-STK50-C",
+   "images": [
+    "ProLabs/01_cleaning-kit/FOCLNR-STK50-C/FOCLNR-STK50-C_View1.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-STK50-C/FOCLNR-STK50-C_View2.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-STK50-C/FOCLNR-STK50-C_View3.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-STK50-C/FOCLNR-STK50-C_View4.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-STK50-C/FOCLNR-STK50-C_View5.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-STK50-C/FOCLNR-STK50-C_View6.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-STK50-C/FOCLNR-STK50-C_View7.jpg",
+    "ProLabs/01_cleaning-kit/FOCLNR-STK50-C/FOCLNR-STK50-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/01_cleaning-kit/FOCLNR-STK50-C/FOCLNR-STK50-C_datasheet.pdf"
+   ],
+   "text": []
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cleaning-kit",
+   "id": "FOPROBETIP-600P-C",
+   "path": "ProLabs/01_cleaning-kit/FOPROBETIP-600P-C",
+   "images": [
+    "ProLabs/01_cleaning-kit/FOPROBETIP-600P-C/FOPROBETIP-600P-C_View1.jpg",
+    "ProLabs/01_cleaning-kit/FOPROBETIP-600P-C/FOPROBETIP-600P-C_View2.jpg",
+    "ProLabs/01_cleaning-kit/FOPROBETIP-600P-C/FOPROBETIP-600P-C_View3.jpg",
+    "ProLabs/01_cleaning-kit/FOPROBETIP-600P-C/FOPROBETIP-600P-C_View4.jpg",
+    "ProLabs/01_cleaning-kit/FOPROBETIP-600P-C/FOPROBETIP-600P-C_View5.jpg",
+    "ProLabs/01_cleaning-kit/FOPROBETIP-600P-C/FOPROBETIP-600P-C_View6.jpg",
+    "ProLabs/01_cleaning-kit/FOPROBETIP-600P-C/FOPROBETIP-600P-C_View7.jpg",
+    "ProLabs/01_cleaning-kit/FOPROBETIP-600P-C/FOPROBETIP-600P-C_View8.jpg"
+   ],
+   "documents": [],
+   "text": []
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cleaning-kit",
+   "id": "FOSCOPEBATT-24-C",
+   "path": "ProLabs/01_cleaning-kit/FOSCOPEBATT-24-C",
+   "images": [
+    "ProLabs/01_cleaning-kit/FOSCOPEBATT-24-C/FOSCOPEBATT-24-C_View1.jpg",
+    "ProLabs/01_cleaning-kit/FOSCOPEBATT-24-C/FOSCOPEBATT-24-C_View2.jpg",
+    "ProLabs/01_cleaning-kit/FOSCOPEBATT-24-C/FOSCOPEBATT-24-C_View3.jpg",
+    "ProLabs/01_cleaning-kit/FOSCOPEBATT-24-C/FOSCOPEBATT-24-C_View4.jpg",
+    "ProLabs/01_cleaning-kit/FOSCOPEBATT-24-C/FOSCOPEBATT-24-C_View5.jpg",
+    "ProLabs/01_cleaning-kit/FOSCOPEBATT-24-C/FOSCOPEBATT-24-C_View6.jpg",
+    "ProLabs/01_cleaning-kit/FOSCOPEBATT-24-C/FOSCOPEBATT-24-C_View7.jpg",
+    "ProLabs/01_cleaning-kit/FOSCOPEBATT-24-C/FOSCOPEBATT-24-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/01_cleaning-kit/FOSCOPEBATT-24-C/FOSCOPEBATT-24-C_datasheet.pdf"
+   ],
+   "text": []
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cleaning-kit",
+   "id": "SCK-SS-MPO-C",
+   "path": "ProLabs/01_cleaning-kit/SCK-SS-MPO-C",
+   "images": [
+    "ProLabs/01_cleaning-kit/SCK-SS-MPO-C/SCK-SS-MPO-C_View1.jpg",
+    "ProLabs/01_cleaning-kit/SCK-SS-MPO-C/SCK-SS-MPO-C_View2.jpg",
+    "ProLabs/01_cleaning-kit/SCK-SS-MPO-C/SCK-SS-MPO-C_View3.jpg",
+    "ProLabs/01_cleaning-kit/SCK-SS-MPO-C/SCK-SS-MPO-C_View4.jpg",
+    "ProLabs/01_cleaning-kit/SCK-SS-MPO-C/SCK-SS-MPO-C_View5.jpg",
+    "ProLabs/01_cleaning-kit/SCK-SS-MPO-C/SCK-SS-MPO-C_View6.jpg",
+    "ProLabs/01_cleaning-kit/SCK-SS-MPO-C/SCK-SS-MPO-C_View7.jpg",
+    "ProLabs/01_cleaning-kit/SCK-SS-MPO-C/SCK-SS-MPO-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/01_cleaning-kit/SCK-SS-MPO-C/SCK-SS-MPO-C_datasheet.pdf"
+   ],
+   "text": []
+  },
+  {
+   "brand": "ProLabs",
+   "category": "how-to-guides",
+   "id": "cleaning-step-by-step-guide",
+   "path": "ProLabs/02_how-to-guides/cleaning-step-by-step-guide",
+   "images": [],
+   "documents": [
+    "ProLabs/02_how-to-guides/cleaning-step-by-step-guide/page-printout.pdf"
+   ],
+   "text": [
+    "ProLabs/02_how-to-guides/cleaning-step-by-step-guide/article.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "how-to-guides",
+   "id": "cleaning-toolkit-article",
+   "path": "ProLabs/02_how-to-guides/cleaning-toolkit-article",
+   "images": [
+    "ProLabs/02_how-to-guides/cleaning-toolkit-article/CLEANING-KIT-C.jpg",
+    "ProLabs/02_how-to-guides/cleaning-toolkit-article/FOCLNR-PP125-C_View1.jpg",
+    "ProLabs/02_how-to-guides/cleaning-toolkit-article/FOCLNR-STK50_View8.png"
+   ],
+   "documents": [
+    "ProLabs/02_how-to-guides/cleaning-toolkit-article/page-printout.pdf"
+   ],
+   "text": [
+    "ProLabs/02_how-to-guides/cleaning-toolkit-article/article.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "transceivers",
+   "id": "GLC-LH-SMD-C",
+   "path": "ProLabs/03_transceivers/GLC-LH-SMD-C",
+   "images": [
+    "ProLabs/03_transceivers/GLC-LH-SMD-C/GLC-LH-SMD-C_View1.jpg",
+    "ProLabs/03_transceivers/GLC-LH-SMD-C/GLC-LH-SMD-C_View2.jpg",
+    "ProLabs/03_transceivers/GLC-LH-SMD-C/GLC-LH-SMD-C_View3.jpg",
+    "ProLabs/03_transceivers/GLC-LH-SMD-C/GLC-LH-SMD-C_View4.jpg",
+    "ProLabs/03_transceivers/GLC-LH-SMD-C/GLC-LH-SMD-C_View5.jpg",
+    "ProLabs/03_transceivers/GLC-LH-SMD-C/GLC-LH-SMD-C_View6.jpg",
+    "ProLabs/03_transceivers/GLC-LH-SMD-C/GLC-LH-SMD-C_View7.jpg",
+    "ProLabs/03_transceivers/GLC-LH-SMD-C/GLC-LH-SMD-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/03_transceivers/GLC-LH-SMD-C/GLC-LH-SMD-C_datasheets_EN.pdf"
+   ],
+   "text": [
+    "ProLabs/03_transceivers/GLC-LH-SMD-C/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "transceivers",
+   "id": "GLC-SX-MMD-C",
+   "path": "ProLabs/03_transceivers/GLC-SX-MMD-C",
+   "images": [
+    "ProLabs/03_transceivers/GLC-SX-MMD-C/GLC-SX-MMD-C_View1.jpg",
+    "ProLabs/03_transceivers/GLC-SX-MMD-C/GLC-SX-MMD-C_View2.jpg",
+    "ProLabs/03_transceivers/GLC-SX-MMD-C/GLC-SX-MMD-C_View3.jpg",
+    "ProLabs/03_transceivers/GLC-SX-MMD-C/GLC-SX-MMD-C_View4.jpg",
+    "ProLabs/03_transceivers/GLC-SX-MMD-C/GLC-SX-MMD-C_View5.jpg",
+    "ProLabs/03_transceivers/GLC-SX-MMD-C/GLC-SX-MMD-C_View6.jpg",
+    "ProLabs/03_transceivers/GLC-SX-MMD-C/GLC-SX-MMD-C_View7.jpg",
+    "ProLabs/03_transceivers/GLC-SX-MMD-C/GLC-SX-MMD-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/03_transceivers/GLC-SX-MMD-C/GLC-SX-MMD-C_datasheets_EN.pdf"
+   ],
+   "text": [
+    "ProLabs/03_transceivers/GLC-SX-MMD-C/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "transceivers",
+   "id": "OSFP-800GB-2XDR4-VDM-C-C",
+   "path": "ProLabs/03_transceivers/OSFP-800GB-2XDR4-VDM-C-C",
+   "images": [
+    "ProLabs/03_transceivers/OSFP-800GB-2XDR4-VDM-C-C/OSFP-800GB-2XDR4-VDM-C-C_View1.jpg",
+    "ProLabs/03_transceivers/OSFP-800GB-2XDR4-VDM-C-C/OSFP-800GB-2XDR4-VDM-C-C_View2.jpg",
+    "ProLabs/03_transceivers/OSFP-800GB-2XDR4-VDM-C-C/OSFP-800GB-2XDR4-VDM-C-C_View3.jpg",
+    "ProLabs/03_transceivers/OSFP-800GB-2XDR4-VDM-C-C/OSFP-800GB-2XDR4-VDM-C-C_View4.jpg",
+    "ProLabs/03_transceivers/OSFP-800GB-2XDR4-VDM-C-C/OSFP-800GB-2XDR4-VDM-C-C_View5.jpg",
+    "ProLabs/03_transceivers/OSFP-800GB-2XDR4-VDM-C-C/OSFP-800GB-2XDR4-VDM-C-C_View6.jpg",
+    "ProLabs/03_transceivers/OSFP-800GB-2XDR4-VDM-C-C/OSFP-800GB-2XDR4-VDM-C-C_View7.jpg",
+    "ProLabs/03_transceivers/OSFP-800GB-2XDR4-VDM-C-C/OSFP-800GB-2XDR4-VDM-C-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/03_transceivers/OSFP-800GB-2XDR4-VDM-C-C/OSFP-800GB-2XDR4-VDM-C-C_datasheets_EN.pdf"
+   ],
+   "text": [
+    "ProLabs/03_transceivers/OSFP-800GB-2XDR4-VDM-C-C/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "transceivers",
+   "id": "QDD-400G-DR4-S-C",
+   "path": "ProLabs/03_transceivers/QDD-400G-DR4-S-C",
+   "images": [
+    "ProLabs/03_transceivers/QDD-400G-DR4-S-C/QDD-400G-DR4-S-C_View1.jpg",
+    "ProLabs/03_transceivers/QDD-400G-DR4-S-C/QDD-400G-DR4-S-C_View2.jpg",
+    "ProLabs/03_transceivers/QDD-400G-DR4-S-C/QDD-400G-DR4-S-C_View3.jpg",
+    "ProLabs/03_transceivers/QDD-400G-DR4-S-C/QDD-400G-DR4-S-C_View4.jpg",
+    "ProLabs/03_transceivers/QDD-400G-DR4-S-C/QDD-400G-DR4-S-C_View5.jpg",
+    "ProLabs/03_transceivers/QDD-400G-DR4-S-C/QDD-400G-DR4-S-C_View6.jpg",
+    "ProLabs/03_transceivers/QDD-400G-DR4-S-C/QDD-400G-DR4-S-C_View7.jpg",
+    "ProLabs/03_transceivers/QDD-400G-DR4-S-C/QDD-400G-DR4-S-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/03_transceivers/QDD-400G-DR4-S-C/QDD-400G-DR4-S-C_datasheets_EN.pdf"
+   ],
+   "text": [
+    "ProLabs/03_transceivers/QDD-400G-DR4-S-C/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "transceivers",
+   "id": "QDD-400G-FR4-S-C",
+   "path": "ProLabs/03_transceivers/QDD-400G-FR4-S-C",
+   "images": [
+    "ProLabs/03_transceivers/QDD-400G-FR4-S-C/QDD-400G-FR4-S-C_View1.jpg",
+    "ProLabs/03_transceivers/QDD-400G-FR4-S-C/QDD-400G-FR4-S-C_View2.jpg",
+    "ProLabs/03_transceivers/QDD-400G-FR4-S-C/QDD-400G-FR4-S-C_View3.jpg",
+    "ProLabs/03_transceivers/QDD-400G-FR4-S-C/QDD-400G-FR4-S-C_View4.jpg",
+    "ProLabs/03_transceivers/QDD-400G-FR4-S-C/QDD-400G-FR4-S-C_View5.jpg",
+    "ProLabs/03_transceivers/QDD-400G-FR4-S-C/QDD-400G-FR4-S-C_View6.jpg",
+    "ProLabs/03_transceivers/QDD-400G-FR4-S-C/QDD-400G-FR4-S-C_View7.jpg",
+    "ProLabs/03_transceivers/QDD-400G-FR4-S-C/QDD-400G-FR4-S-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/03_transceivers/QDD-400G-FR4-S-C/QDD-400G-FR4-S-C_datasheets_EN.pdf"
+   ],
+   "text": [
+    "ProLabs/03_transceivers/QDD-400G-FR4-S-C/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "transceivers",
+   "id": "QSFP-100G-LR4-S-C",
+   "path": "ProLabs/03_transceivers/QSFP-100G-LR4-S-C",
+   "images": [
+    "ProLabs/03_transceivers/QSFP-100G-LR4-S-C/QSFP-100G-LR4-S-C_View1.jpg",
+    "ProLabs/03_transceivers/QSFP-100G-LR4-S-C/QSFP-100G-LR4-S-C_View2.jpg",
+    "ProLabs/03_transceivers/QSFP-100G-LR4-S-C/QSFP-100G-LR4-S-C_View3.jpg",
+    "ProLabs/03_transceivers/QSFP-100G-LR4-S-C/QSFP-100G-LR4-S-C_View4.jpg",
+    "ProLabs/03_transceivers/QSFP-100G-LR4-S-C/QSFP-100G-LR4-S-C_View5.jpg",
+    "ProLabs/03_transceivers/QSFP-100G-LR4-S-C/QSFP-100G-LR4-S-C_View6.jpg",
+    "ProLabs/03_transceivers/QSFP-100G-LR4-S-C/QSFP-100G-LR4-S-C_View7.jpg",
+    "ProLabs/03_transceivers/QSFP-100G-LR4-S-C/QSFP-100G-LR4-S-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/03_transceivers/QSFP-100G-LR4-S-C/QSFP-100G-LR4-S-C_datasheets_EN.pdf"
+   ],
+   "text": [
+    "ProLabs/03_transceivers/QSFP-100G-LR4-S-C/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "transceivers",
+   "id": "QSFP-100G-SR4-S-C",
+   "path": "ProLabs/03_transceivers/QSFP-100G-SR4-S-C",
+   "images": [
+    "ProLabs/03_transceivers/QSFP-100G-SR4-S-C/QSFP-100G-SR4-S-C_View1.jpg",
+    "ProLabs/03_transceivers/QSFP-100G-SR4-S-C/QSFP-100G-SR4-S-C_View2.jpg",
+    "ProLabs/03_transceivers/QSFP-100G-SR4-S-C/QSFP-100G-SR4-S-C_View3.jpg",
+    "ProLabs/03_transceivers/QSFP-100G-SR4-S-C/QSFP-100G-SR4-S-C_View4.jpg",
+    "ProLabs/03_transceivers/QSFP-100G-SR4-S-C/QSFP-100G-SR4-S-C_View5.jpg",
+    "ProLabs/03_transceivers/QSFP-100G-SR4-S-C/QSFP-100G-SR4-S-C_View6.jpg",
+    "ProLabs/03_transceivers/QSFP-100G-SR4-S-C/QSFP-100G-SR4-S-C_View7.jpg",
+    "ProLabs/03_transceivers/QSFP-100G-SR4-S-C/QSFP-100G-SR4-S-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/03_transceivers/QSFP-100G-SR4-S-C/QSFP-100G-SR4-S-C_datasheets_EN.pdf"
+   ],
+   "text": [
+    "ProLabs/03_transceivers/QSFP-100G-SR4-S-C/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "transceivers",
+   "id": "QSFP-40G-LR4-C",
+   "path": "ProLabs/03_transceivers/QSFP-40G-LR4-C",
+   "images": [
+    "ProLabs/03_transceivers/QSFP-40G-LR4-C/QSFP-40G-LR4-C_View1.jpg",
+    "ProLabs/03_transceivers/QSFP-40G-LR4-C/QSFP-40G-LR4-C_View2.jpg",
+    "ProLabs/03_transceivers/QSFP-40G-LR4-C/QSFP-40G-LR4-C_View3.jpg",
+    "ProLabs/03_transceivers/QSFP-40G-LR4-C/QSFP-40G-LR4-C_View4.jpg",
+    "ProLabs/03_transceivers/QSFP-40G-LR4-C/QSFP-40G-LR4-C_View5.jpg",
+    "ProLabs/03_transceivers/QSFP-40G-LR4-C/QSFP-40G-LR4-C_View6.jpg",
+    "ProLabs/03_transceivers/QSFP-40G-LR4-C/QSFP-40G-LR4-C_View7.jpg",
+    "ProLabs/03_transceivers/QSFP-40G-LR4-C/QSFP-40G-LR4-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/03_transceivers/QSFP-40G-LR4-C/QSFP-40G-LR4-C_datasheets_EN.pdf"
+   ],
+   "text": [
+    "ProLabs/03_transceivers/QSFP-40G-LR4-C/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "transceivers",
+   "id": "QSFP-40G-SR4-C",
+   "path": "ProLabs/03_transceivers/QSFP-40G-SR4-C",
+   "images": [
+    "ProLabs/03_transceivers/QSFP-40G-SR4-C/QSFP-40G-SR4-C_View1.jpg",
+    "ProLabs/03_transceivers/QSFP-40G-SR4-C/QSFP-40G-SR4-C_View2.jpg",
+    "ProLabs/03_transceivers/QSFP-40G-SR4-C/QSFP-40G-SR4-C_View3.jpg",
+    "ProLabs/03_transceivers/QSFP-40G-SR4-C/QSFP-40G-SR4-C_View4.jpg",
+    "ProLabs/03_transceivers/QSFP-40G-SR4-C/QSFP-40G-SR4-C_View5.jpg",
+    "ProLabs/03_transceivers/QSFP-40G-SR4-C/QSFP-40G-SR4-C_View6.jpg",
+    "ProLabs/03_transceivers/QSFP-40G-SR4-C/QSFP-40G-SR4-C_View7.jpg",
+    "ProLabs/03_transceivers/QSFP-40G-SR4-C/QSFP-40G-SR4-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/03_transceivers/QSFP-40G-SR4-C/QSFP-40G-SR4-C_datasheets_EN.pdf"
+   ],
+   "text": [
+    "ProLabs/03_transceivers/QSFP-40G-SR4-C/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "transceivers",
+   "id": "SFP-10G-LR-C",
+   "path": "ProLabs/03_transceivers/SFP-10G-LR-C",
+   "images": [
+    "ProLabs/03_transceivers/SFP-10G-LR-C/SFP-10G-LR-C_View1.jpg",
+    "ProLabs/03_transceivers/SFP-10G-LR-C/SFP-10G-LR-C_View2.jpg",
+    "ProLabs/03_transceivers/SFP-10G-LR-C/SFP-10G-LR-C_View3.jpg",
+    "ProLabs/03_transceivers/SFP-10G-LR-C/SFP-10G-LR-C_View4.jpg",
+    "ProLabs/03_transceivers/SFP-10G-LR-C/SFP-10G-LR-C_View5.jpg",
+    "ProLabs/03_transceivers/SFP-10G-LR-C/SFP-10G-LR-C_View6.jpg",
+    "ProLabs/03_transceivers/SFP-10G-LR-C/SFP-10G-LR-C_View7.jpg",
+    "ProLabs/03_transceivers/SFP-10G-LR-C/SFP-10G-LR-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/03_transceivers/SFP-10G-LR-C/SFP-10G-LR-C_datasheets_EN.pdf"
+   ],
+   "text": [
+    "ProLabs/03_transceivers/SFP-10G-LR-C/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "transceivers",
+   "id": "SFP-10G-SR-C",
+   "path": "ProLabs/03_transceivers/SFP-10G-SR-C",
+   "images": [
+    "ProLabs/03_transceivers/SFP-10G-SR-C/SFP-10G-SR-C_View1.jpg",
+    "ProLabs/03_transceivers/SFP-10G-SR-C/SFP-10G-SR-C_View2.jpg",
+    "ProLabs/03_transceivers/SFP-10G-SR-C/SFP-10G-SR-C_View3.jpg",
+    "ProLabs/03_transceivers/SFP-10G-SR-C/SFP-10G-SR-C_View4.jpg",
+    "ProLabs/03_transceivers/SFP-10G-SR-C/SFP-10G-SR-C_View5.jpg",
+    "ProLabs/03_transceivers/SFP-10G-SR-C/SFP-10G-SR-C_View6.jpg",
+    "ProLabs/03_transceivers/SFP-10G-SR-C/SFP-10G-SR-C_View7.jpg",
+    "ProLabs/03_transceivers/SFP-10G-SR-C/SFP-10G-SR-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/03_transceivers/SFP-10G-SR-C/SFP-10G-SR-C_datasheets_EN.pdf"
+   ],
+   "text": [
+    "ProLabs/03_transceivers/SFP-10G-SR-C/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "transceivers",
+   "id": "SFP-25G-SR-S-C",
+   "path": "ProLabs/03_transceivers/SFP-25G-SR-S-C",
+   "images": [
+    "ProLabs/03_transceivers/SFP-25G-SR-S-C/SFP-25G-SR-S-C_View1.jpg",
+    "ProLabs/03_transceivers/SFP-25G-SR-S-C/SFP-25G-SR-S-C_View2.jpg",
+    "ProLabs/03_transceivers/SFP-25G-SR-S-C/SFP-25G-SR-S-C_View3.jpg",
+    "ProLabs/03_transceivers/SFP-25G-SR-S-C/SFP-25G-SR-S-C_View4.jpg",
+    "ProLabs/03_transceivers/SFP-25G-SR-S-C/SFP-25G-SR-S-C_View5.jpg",
+    "ProLabs/03_transceivers/SFP-25G-SR-S-C/SFP-25G-SR-S-C_View6.jpg",
+    "ProLabs/03_transceivers/SFP-25G-SR-S-C/SFP-25G-SR-S-C_View7.jpg",
+    "ProLabs/03_transceivers/SFP-25G-SR-S-C/SFP-25G-SR-S-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/03_transceivers/SFP-25G-SR-S-C/SFP-25G-SR-S-C_datasheets_EN.pdf"
+   ],
+   "text": [
+    "ProLabs/03_transceivers/SFP-25G-SR-S-C/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "transceivers",
+   "id": "XFP-10G-MM-SR-C",
+   "path": "ProLabs/03_transceivers/XFP-10G-MM-SR-C",
+   "images": [
+    "ProLabs/03_transceivers/XFP-10G-MM-SR-C/XFP-10G-MM-SR-C_View1.jpg",
+    "ProLabs/03_transceivers/XFP-10G-MM-SR-C/XFP-10G-MM-SR-C_View2.jpg",
+    "ProLabs/03_transceivers/XFP-10G-MM-SR-C/XFP-10G-MM-SR-C_View3.jpg",
+    "ProLabs/03_transceivers/XFP-10G-MM-SR-C/XFP-10G-MM-SR-C_View4.jpg",
+    "ProLabs/03_transceivers/XFP-10G-MM-SR-C/XFP-10G-MM-SR-C_View5.jpg",
+    "ProLabs/03_transceivers/XFP-10G-MM-SR-C/XFP-10G-MM-SR-C_View6.jpg",
+    "ProLabs/03_transceivers/XFP-10G-MM-SR-C/XFP-10G-MM-SR-C_View7.jpg",
+    "ProLabs/03_transceivers/XFP-10G-MM-SR-C/XFP-10G-MM-SR-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/03_transceivers/XFP-10G-MM-SR-C/XFP-10G-MM-SR-C_datasheets_EN.pdf"
+   ],
+   "text": [
+    "ProLabs/03_transceivers/XFP-10G-MM-SR-C/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cables",
+   "id": "C-ALC-ALC-1M9SMF",
+   "path": "ProLabs/04_cables/C-ALC-ALC-1M9SMF",
+   "images": [
+    "ProLabs/04_cables/C-ALC-ALC-1M9SMF/C-ALC-ALC-1M9SMF_View1.jpg",
+    "ProLabs/04_cables/C-ALC-ALC-1M9SMF/C-ALC-ALC-1M9SMF_View2.jpg"
+   ],
+   "documents": [],
+   "text": [
+    "ProLabs/04_cables/C-ALC-ALC-1M9SMF/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cables",
+   "id": "C-LC-LC-1M5OM4-GN",
+   "path": "ProLabs/04_cables/C-LC-LC-1M5OM4-GN",
+   "images": [],
+   "documents": [],
+   "text": [
+    "ProLabs/04_cables/C-LC-LC-1M5OM4-GN/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cables",
+   "id": "C-LC-LC-1M9SMF-OE",
+   "path": "ProLabs/04_cables/C-LC-LC-1M9SMF-OE",
+   "images": [],
+   "documents": [],
+   "text": [
+    "ProLabs/04_cables/C-LC-LC-1M9SMF-OE/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cables",
+   "id": "C-MPO-4LC10M5OM4-1MBO-GN",
+   "path": "ProLabs/04_cables/C-MPO-4LC10M5OM4-1MBO-GN",
+   "images": [],
+   "documents": [],
+   "text": [
+    "ProLabs/04_cables/C-MPO-4LC10M5OM4-1MBO-GN/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cables",
+   "id": "C-SC-LC-1M9SMF-BE",
+   "path": "ProLabs/04_cables/C-SC-LC-1M9SMF-BE",
+   "images": [],
+   "documents": [],
+   "text": [
+    "ProLabs/04_cables/C-SC-LC-1M9SMF-BE/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cables",
+   "id": "C-ST-LC-1M5OM4-BK",
+   "path": "ProLabs/04_cables/C-ST-LC-1M5OM4-BK",
+   "images": [
+    "ProLabs/04_cables/C-ST-LC-1M5OM4-BK/C-ST-LC-1M5OM4-BK_View1.jpg",
+    "ProLabs/04_cables/C-ST-LC-1M5OM4-BK/C-ST-LC-1M5OM4-BK_View2.jpg"
+   ],
+   "documents": [],
+   "text": [
+    "ProLabs/04_cables/C-ST-LC-1M5OM4-BK/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cables",
+   "id": "QSFP-100G-AOC3M-C",
+   "path": "ProLabs/04_cables/QSFP-100G-AOC3M-C",
+   "images": [
+    "ProLabs/04_cables/QSFP-100G-AOC3M-C/QSFP-100G-AOC3M-C_View1.jpg",
+    "ProLabs/04_cables/QSFP-100G-AOC3M-C/QSFP-100G-AOC3M-C_View2.jpg",
+    "ProLabs/04_cables/QSFP-100G-AOC3M-C/QSFP-100G-AOC3M-C_View3.jpg",
+    "ProLabs/04_cables/QSFP-100G-AOC3M-C/QSFP-100G-AOC3M-C_View4.jpg",
+    "ProLabs/04_cables/QSFP-100G-AOC3M-C/QSFP-100G-AOC3M-C_View5.jpg",
+    "ProLabs/04_cables/QSFP-100G-AOC3M-C/QSFP-100G-AOC3M-C_View6.jpg",
+    "ProLabs/04_cables/QSFP-100G-AOC3M-C/QSFP-100G-AOC3M-C_View7.jpg",
+    "ProLabs/04_cables/QSFP-100G-AOC3M-C/QSFP-100G-AOC3M-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/04_cables/QSFP-100G-AOC3M-C/QSFP-100G-AOC3M-C_datasheets_EN.pdf"
+   ],
+   "text": [
+    "ProLabs/04_cables/QSFP-100G-AOC3M-C/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cables",
+   "id": "QSFP-100G-CU1M-C",
+   "path": "ProLabs/04_cables/QSFP-100G-CU1M-C",
+   "images": [
+    "ProLabs/04_cables/QSFP-100G-CU1M-C/QSFP-100G-CU1M-C_View1.jpg",
+    "ProLabs/04_cables/QSFP-100G-CU1M-C/QSFP-100G-CU1M-C_View2.jpg",
+    "ProLabs/04_cables/QSFP-100G-CU1M-C/QSFP-100G-CU1M-C_View3.jpg",
+    "ProLabs/04_cables/QSFP-100G-CU1M-C/QSFP-100G-CU1M-C_View4.jpg",
+    "ProLabs/04_cables/QSFP-100G-CU1M-C/QSFP-100G-CU1M-C_View5.jpg",
+    "ProLabs/04_cables/QSFP-100G-CU1M-C/QSFP-100G-CU1M-C_View6.jpg",
+    "ProLabs/04_cables/QSFP-100G-CU1M-C/QSFP-100G-CU1M-C_View7.jpg",
+    "ProLabs/04_cables/QSFP-100G-CU1M-C/QSFP-100G-CU1M-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/04_cables/QSFP-100G-CU1M-C/QSFP-100G-CU1M-C_datasheets_EN.pdf"
+   ],
+   "text": [
+    "ProLabs/04_cables/QSFP-100G-CU1M-C/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cables",
+   "id": "SFP-10G-AOC1M-C",
+   "path": "ProLabs/04_cables/SFP-10G-AOC1M-C",
+   "images": [
+    "ProLabs/04_cables/SFP-10G-AOC1M-C/SFP-10G-AOC1M-C_View1.jpg",
+    "ProLabs/04_cables/SFP-10G-AOC1M-C/SFP-10G-AOC1M-C_View2.jpg",
+    "ProLabs/04_cables/SFP-10G-AOC1M-C/SFP-10G-AOC1M-C_View3.jpg",
+    "ProLabs/04_cables/SFP-10G-AOC1M-C/SFP-10G-AOC1M-C_View4.jpg",
+    "ProLabs/04_cables/SFP-10G-AOC1M-C/SFP-10G-AOC1M-C_View5.jpg",
+    "ProLabs/04_cables/SFP-10G-AOC1M-C/SFP-10G-AOC1M-C_View6.jpg",
+    "ProLabs/04_cables/SFP-10G-AOC1M-C/SFP-10G-AOC1M-C_View7.jpg",
+    "ProLabs/04_cables/SFP-10G-AOC1M-C/SFP-10G-AOC1M-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/04_cables/SFP-10G-AOC1M-C/SFP-10G-AOC1M-C_datasheets_EN.pdf"
+   ],
+   "text": [
+    "ProLabs/04_cables/SFP-10G-AOC1M-C/product-page.txt"
+   ]
+  },
+  {
+   "brand": "ProLabs",
+   "category": "cables",
+   "id": "SFP-H10GB-CU1M-C",
+   "path": "ProLabs/04_cables/SFP-H10GB-CU1M-C",
+   "images": [
+    "ProLabs/04_cables/SFP-H10GB-CU1M-C/SFP-H10GB-CU1M-C_View1.jpg",
+    "ProLabs/04_cables/SFP-H10GB-CU1M-C/SFP-H10GB-CU1M-C_View2.jpg",
+    "ProLabs/04_cables/SFP-H10GB-CU1M-C/SFP-H10GB-CU1M-C_View3.jpg",
+    "ProLabs/04_cables/SFP-H10GB-CU1M-C/SFP-H10GB-CU1M-C_View4.jpg",
+    "ProLabs/04_cables/SFP-H10GB-CU1M-C/SFP-H10GB-CU1M-C_View5.jpg",
+    "ProLabs/04_cables/SFP-H10GB-CU1M-C/SFP-H10GB-CU1M-C_View6.jpg",
+    "ProLabs/04_cables/SFP-H10GB-CU1M-C/SFP-H10GB-CU1M-C_View7.jpg",
+    "ProLabs/04_cables/SFP-H10GB-CU1M-C/SFP-H10GB-CU1M-C_View8.jpg"
+   ],
+   "documents": [
+    "ProLabs/04_cables/SFP-H10GB-CU1M-C/SFP-H10GB-CU1M-C_datasheets_EN.pdf"
+   ],
+   "text": [
+    "ProLabs/04_cables/SFP-H10GB-CU1M-C/product-page.txt"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+Source: https://www.addonnetworks.com/products/patch-cables/industry-standard/add-lc-lc-1m5om4
+
+ADD-LC-LC-1M5OM4 | Industry Standard | Patch Cables - AddOn Networks
+ Products
+ Solutions
+ Built for AI
+ Why AddOn
+ Support
+ About Us
+ Where to Buy
+Quote
+Quote List
+ Your cart is empty, why not try 
+searching for products
+?
+Search
+Products
+Content
+All
+System
+Part No.
+Select OEM
+Search 
+Network Upgrades
+Network Cabling
+Patch Cables
+Industry Standard
+ADD-LC-LC-1M5OM4
+1m LC to LC Aqua OM4 Duplex OFNR (Riser-Rated) Fiber Patch Cable
+SKU: ADD-LC-LC-1M5OM4
+ Add to quote 
+Share
+North America: 
+1205 in stock
+United Kingdom: 
+0 in stock
+Belgium: 
+0 in stock
+Available from the following dealers:
+Specifications
+This is a 1m LC to LC Aqua OM4 Duplex OFNR (Riser-Rated) Fiber Patch Cable. OM4 fiber optic cable is a high-performance multimode fiber optimized for high-speed data transmission, supporting up to 100G over distances of up to 150 meters. Ideal for data centers and large-scale network infrastructures, it delivers superior bandwidth and reliability for demanding business applications. OFNR riser fiber cable jackets are designed for vertical installations in building risers, providing fire-resistant protection to ensure safe data transmission between floors. These cables meet strict safety standards, making them ideal for businesses that need reliable, in-building network infrastructure without the risk of fire spreading through conduits. The Standard Boot option provides reliable and straightforward connections for fiber cables, making it an economical choice for various networking applications. Ideal for businesses that require dependable performance without the complexity, this option ensures consistent data transmission in everyday network setups. Our cables are TIA compliant, ensuring performance for all networking needs.
+Technical Specification
+Compatible OEM
+Industry Standard
+Compatible With OEM Part Number(s)
+33045
+Environment
+Indoor
+Fiber Type
+MMF
+Connector
+LC (Male) to LC (Male)
+Color
+Aqua
+Shielded
+No
+Strand Count
+2
+Cable Mode
+Duplex
+Jacket Type
+Riser
+Termination Type
+Crossover
+Core/Cladding
+50/125µm
+Fiber Termination
+UPC - Ultra Physical Contact
+Length (m)
+1
+Length (ft)
+3.28
+Polarity
+Type A-B
+Cable Type
+OM4
+Cable Length
+1m
+Armored
+No
+Bend Insensitivity (ITU)
+ITU-T G.651.1
+Connector 1 Ferrule Polish Type
+UPC (Ultra Physical Contact)
+Connector 2 Ferrule Polish Type
+UPC (Ultra Physical Contact)
+Insertion Loss Grade
+Grade C
+Fire Rating
+Riser (OFNR)
+Jacket Material
+PVC (Polyvinyl Chloride)
+Outer Diameter
+2.0mm
+Connector 1 Boot Style
+Standard Boot
+Connector 2 Boot Style
+Standard Boot
+Connector 1 Color
+Beige
+Connector 2 Color
+Beige
+Bend Insensitivity (IEC)
+IEC 60793-2-10 A1-OM4
+Bend Insensitivity (TIA)
+TIA-492AAAD
+Physical Specification
+Product Shipping Dimension(HxWxD)
+5 in. x 2.75 in. x 4.75 in.
+Product Shipping Weight(LB)
+0.2
+Kit
+No Kit - 1 Piece
+Miscellaneous
+ECCN
+EAR99
+HTS-Harmonized Code (UK)
+85447000
+HTS-Harmonized Code (US)
+8544.70.0000
+TAA Compliant
+No
+UNSPSC Code
+26121609
+UPC Code
+821455044810
+What's In The Box
+1x patch cable
+Part Numbers
+AddOn Part#
+ADD-LC-LC-1M5OM4
+Charter Spectrum®
+1029430
+Ingram Micro®
+PW2916
+Ingram Micro® Canada
+307B1H
+Ingram Micro® Canada
+EK2015
+Ingram Micro® UK
+4F31464
+Ingram Micro® UK
+CM02890
+Insight Electronics®
+ADD-LC-LC-1M5OM4
+TD Synnex CA
+5556147
+TD Synnex US
+4070817
+Warranty
+Limited Lifetime
+Related Products
+Documents
+ADD-LC-LC-1M5OM4_Datasheets_EN.pdf
+© 2026 AddOn Networks. All rights reserved
+Privacy
+Contact us

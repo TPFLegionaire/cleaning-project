@@ -1,0 +1,117 @@
+Source: https://www.addonnetworks.com/products/transceivers/cisco/xfp/10gbase/xfp-10g-mm-sr-ao
+
+XFP-10G-MM-SR-AO | Cisco® | Transceivers - AddOn Networks
+ Products
+ Solutions
+ Built for AI
+ Why AddOn
+ Support
+ About Us
+ Where to Buy
+Quote
+Quote List
+ Your cart is empty, why not try 
+searching for products
+?
+Search
+Products
+Content
+All
+System
+Part No.
+Select OEM
+Search 
+Network Upgrades
+Transceivers
+Cisco
+®
+XFP
+10GBase
+XFP-10G-MM-SR-AO
+Cisco® XFP-10G-MM-SR Compatible TAA 10GBase-SR XFP Transceiver (MMF, 850nm, 300m, LC, DOM)
+SKU: XFP-10G-MM-SR-AO
+ Add to quote 
+Share
+North America: 
+39 in stock
+United Kingdom: 
+0 in stock
+Belgium: 
+0 in stock
+Available from the following dealers:
+Specifications
+This Cisco® XFP-10G-MM-SR compatible XFP transceiver provides 10GBase-SR throughput up to 300m over multi-mode fiber (MMF) using a wavelength of 850nm via an LC connector. It can operate at temperatures between 0 and 70C. Our transceiver is built to meet or exceed OEM specifications and is guaranteed to be 100% compatible with Cisco®. It has been programmed, uniquely serialized, and tested for data-traffic and application to ensure that it will initialize and perform identically. All of our transceivers comply with Multi-Source Agreement (MSA) standards to provide seamless network integration. Additional product features include Digital Optical Monitoring (DOM) support which allows access to real-time operating parameters. This transceiver is Trade Agreements Act (TAA) compliant. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+Technical Specification
+Compatible OEM
+Cisco®
+Compatible With OEM Part Number(s)
+XFP-10G-MM-SR
+Connector
+LC
+DOM
+DOM
+Form Type
+XFP
+Media
+MMF
+Reach
+300m
+Speed
+10GBase
+Speed Description
+10-Gigabit
+Transceiver Type
+SR
+Wavelength
+850nm
+Environment
+0 to 70°C
+Laser Class
+1
+Physical Specification
+Product Shipping Dimension(HxWxD)
+1.2 in. x 2.75 in. x 4.75 in.
+Product Shipping Weight(LB)
+0.4
+Miscellaneous
+ECCN
+5A991
+HTS-Harmonized Code (UK)
+85176200
+HTS-Harmonized Code (US)
+8517.62.0090
+TAA Compliant
+Yes
+UNSPSC Code
+43201553
+UPC Code
+821455024201
+What's In The Box
+1x transceiver
+Part Numbers
+AddOn Part#
+XFP-10G-MM-SR-AO
+Ingram Micro®
+GB2127
+Ingram Micro® Canada
+8189CY
+Ingram Micro® UK
+CD94579
+Ingram Micro® UK
+4F30651
+Insight Electronics®
+XFP-10G-MM-SR-AO
+TD Synnex CA
+5556711
+TD Synnex UK
+5550491
+TD Synnex US
+3794519
+Warranty
+Limited Lifetime
+Related Products
+Documents
+XFP-10G-MM-SR-AO_Datasheets_EN.pdf
+© 2026 AddOn Networks. All rights reserved
+Privacy
+Contact us

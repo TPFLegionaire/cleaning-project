@@ -1,0 +1,129 @@
+Source: https://www.addonnetworks.com/products/patch-cables/industry-standard/add-2lc-2lc-mb15m9smfo
+
+ADD-2LC-2LC-MB15M9SMFO | Industry Standard | Patch… - AddOn Networks
+ Products
+ Solutions
+ Built for AI
+ Why AddOn
+ Support
+ About Us
+ Where to Buy
+Quote
+Quote List
+ Your cart is empty, why not try 
+searching for products
+?
+Search
+Products
+Content
+All
+System
+Part No.
+Select OEM
+Search 
+Network Upgrades
+Network Cabling
+Patch Cables
+Industry Standard
+ADD-2LC-2LC-MB15M9SMFO
+15m 2xLC to 2xLC Black OS2 Quadplex Microboot, Snagless OFNR(Riser-Rate)SMF Outdoor Fiber Cable
+SKU: ADD-2LC-2LC-MB15M9SMFO
+ Add to quote 
+Share
+North America: 
+0 in stock
+United Kingdom: 
+0 in stock
+Belgium: 
+0 in stock
+Specifications
+This is a 15m 2xLC to 2xLC Black OS2 Quadplex Microboot OFNR (Riser-Rated) SMF Outdoor Fiber Patch Cable. OS2 fiber optic cable is a high-performance single-mode fiber designed for long-distance data transmission, making it ideal for businesses requiring reliable and fast network connections over longer distances up to 200 kilometers. Engineered for low signal loss and high-density deployments, supporting transmission speeds from 1G up to 400G, 800G, and multi-Terabit (1.6T+) architectures across enterprise networks, data centers, and high-performance computing environments. OFNR riser fiber cable jackets are designed for vertical installations in building risers, providing fire-resistant protection to ensure safe data transmission between floors. These cables meet strict safety standards, making them ideal for businesses that need reliable, in-building network infrastructure without the risk of fire spreading through conduits. The Micro boot connector option features an ultra-compact design, reducing the overall footprint of the connector for easier handling in tight spaces or high-density installations. Ideal for businesses that require dependable performance without the complexity, this option ensures consistent data transmission in everyday network setups. Our cables are TIA compliant, ensuring performance for all networking needs.
+Technical Specification
+Armored
+No
+Bend Insensitivity (ITU)
+G.657.A1
+Boot Style
+Microboot, Snagless
+Cable Length
+15m
+Cable Mode
+Quadplex
+Cable Type
+OS2
+Color
+Black
+Compatible OEM
+Industry Standard
+Connector
+2xLC (Male) to 2xLC (Male)
+Connector 1 Boot Style
+Micro Boot
+Connector 1 Color
+Blue
+Connector 1 Ferrule Polish Type
+UPC (Ultra Physical Contact)
+Connector 2 Boot Style
+Micro Boot
+Connector 2 Color
+Blue
+Connector 2 Ferrule Polish Type
+UPC (Ultra Physical Contact)
+Core/Cladding
+9/125µm
+Environment
+Outdoor
+Fiber Termination
+UPC - Ultra Physical Contact
+Fiber Type
+SMF
+Fire Rating
+Riser (OFNR)
+Insertion Loss Grade
+Grade C
+Jacket Material
+PVC (Polyvinyl Chloride)
+Jacket Type
+Riser
+Length (ft)
+49.22
+Length (m)
+15
+Outer Diameter
+2.0mm
+Polarity
+Type A-B
+Shielded
+No
+Strand Count
+4
+Termination Type
+Crossover
+Physical Specification
+Kit
+No Kit - 1 Piece
+Product Shipping Dimension(HxWxD)
+5 in. x 2.75 in. x 4.75 in.
+Product Shipping Weight(LB)
+1
+Miscellaneous
+ECCN
+EAR99
+HTS-Harmonized Code (UK)
+85447000
+HTS-Harmonized Code (US)
+8544.70.0000
+TAA Compliant
+No
+UNSPSC Code
+26121609
+UPC Code
+199278220767
+What's In The Box
+1x patch cable
+Warranty
+Limited Lifetime
+Related Products
+© 2026 AddOn Networks. All rights reserved
+Privacy
+Contact us

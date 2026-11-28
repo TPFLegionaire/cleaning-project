@@ -1,0 +1,205 @@
+Source page (slug reconstructed): https://www.prolabs.com/cisco-sfp-h10gb-cu1m-c-10gbase-cu-sfp-plus-sfp-plus-dac-passive-twinax-1m
+
+SFP-H10GB-CU1M-C | Cisco® | DACs & AOCs | Prolabs
+Exist
+Home
+DACs & AOCs
+Cisco® SFP-H10GB-CU1M Compatible TAA Compliant 10GBase-CU SFP+ to SFP+ Direct Attach Cable (Passive Twinax, 1m)
+Cisco® SFP-H10GB-CU1M Compatible TAA Compliant 10GBase-CU SFP+ to SFP+ Direct Attach Cable (Passive Twinax, 1m)
+SKU:
+SFP-H10GB-CU1M-C
+Ships from United States
+Compatible:
+ADTRAN® - 1200484G1
+ADTRAN® - 1710484F1
+Aerohive® - AH-ACC-SFP-10G-DAC-1M
+Alcatel-Lucent Nokia® - SFP-10G-C-1M
+Alcatel-Lucent Nokia® & Fortinet® - 3HE00027CA, FG-TRAN-SX
+Alcatel-Lucent® and Multiple - SFP-10G-C-1M, SFP-10G-PDAC1M
+Allied Telesis® - AT-SP10TW1
+Allied Telesis® and Cisco® - SFP-H10GB-CU1M, AT-SP10TW1
+Amer Networks® - SPPC100
+Arista Networks® - CAB-SFP-SFP-1M
+Arista Networks® & Dell® - CAB-SFP-SFP-1M, 330-3965
+Arista Networks® & Fortinet® - CAB-SFP-SFP-1M, FN-CABLE-SFP+1
+Arista Networks® & Intel® - CAB-SFP-SFP-1M, XDACBL1M
+Arista Networks® and Cisco® - SFP-H10GB-CU1M, CAB-SFP-SFP-1M
+Arista Networks® and Dell Force10® - CAB-SFP-SFP-1M, CBL-10GSFP-DAC-1M
+Arista Networks® and Extreme Networks® - CAB-SFP-SFP-1M, 10304
+Arista Networks® and HP® - 487652-B21, CAB-SFP-SFP-1M
+Arista Networks® and HP® - JD096B, CAB-SFP-SFP-1M
+Arista Networks® and IBM® - CAB-SFP-SFP-1M, 90Y9427
+Arista Networks® and Multiple - CAB-SFP-SFP-1M, SFP-10G-PDAC1M
+Arista Networks® and NVIDIA® - CAB-SFP-SFP-1M, MC3309130-001
+Aruba Networks® - DAC-SFP-10GE-1M
+Aruba Networks® - R9D19A 
+Aruba Networks® & HP® - R9D16A, J4858C
+Aruba Networks® and Cisco® - SFP-H10GB-CU1M, DAC-SFP-10GE-1M
+Avaya/Nortel® and Intel® - AA1403019-E6-1M, XDACBL1M
+Brocade® (Formerly) - 10G-SFPP-TWX-P-0101
+Brocade® (Formerly) - 10G-SFPP-TWX-P-0108
+Brocade® (Formerly) - SFP-1G-PDAC1M-BR-C
+Brocade® (Formerly) and Cisco® - C-SBRSCI-PDAC1M
+Brocade® (Formerly) and Cisco® - SFP-H10GB-CU1M, 10G-SFPP-TWX-P-0101
+Brocade® (Formerly) and Fortinet® - CAB-SFP-SFP-1M, 1710484F1
+Brocade® (Formerly) and Fortinet® - C-SBRSFT-PDAC1M
+Calix® - 100-01793
+Calix® and Cisco® - C-SCISCX-PDAC1M
+Ciena® - SFP-10GB-PDAC1M-CN2-C
+Cisco Meraki® - CBL-TA-1M
+Cisco Meraki® - MA-CBL-1G-1M
+Cisco Meraki® - MA-CBL-TA-1M
+Cisco Meraki® & Fortinet® - SP-CABLE-FS-SFP+1, MA-CBL-TA-1M
+Cisco Meraki® and HP® - J9281B-1G, MA-CBL-1G-1M
+Cisco Meraki® and Multiple - MA-CBL-TA-1M, SFP-10G-PDAC1M
+Cisco® - CAB-SFP-1M
+Cisco® - ONS-SC+-10G-CU1
+Cisco® - SFP-1G-PDAC1M-C-C
+Cisco® - SFP-H10GB-CU1M
+Cisco® - SFP-H1GB-CU1M-C
+Cisco® & Intel® - SFP-H1GB-CU1M, EX-SFP-1GE-DAC-1M
+Cisco® & Palo Alto Networks® - SFP-H10GB-CU1M, PAN-SFP-PLUS-CU-1M
+Cisco® and Cisco Meraki® - SFP-H10GB-CU1M, CBL-TA-1M
+Cisco® and Dell Force10® - SFP-H10GB-CU1M, CBL-10GSFP-DAC-1M
+Cisco® and Dell® - SFP-H10GB-CU1M, 330-3965
+Cisco® and Enterasys® - SFP-H10GB-CU1M, 10GB-C01-SFPP
+Cisco® and Extreme Networks® - SFP-H10GB-CU1M, 10304
+Cisco® and Fortinet® - SFP-H10GB-CU1M, SP-CABLE-FS-SFP+1
+Cisco® and HP® - SFP-H10GB-CU1M, 487652-B21
+Cisco® and Huawei® - C-SHW2SCI-PDAC1M
+Cisco® and IBM® - SFP-H10GB-CU1M, 90Y9427
+Cisco® and Intel® - SFP-H10GB-CU1M, XDACBL1M
+Cisco® and Juniper Networks® - SFP-H10GB-CU1M, EX-SFP-10GE-DAC-1M
+Cisco® and Juniper Networks® - SFP-H1GB-CU1M, EX-SFP-1GE-DAC-1M
+Cisco® and Multiple - SFP-H10GB-CU1M, SFP-10G-PDAC1M
+Cisco® and Netgear® - SFP-H10GB-CU1M, AXC761
+Cisco® and NVIDIA® - SFP-H10GB-CU1M, MC3309130-001
+Cisco® and Supermicro® - SFP-H10GB-CU1M, CBL-0347L
+Cisco® and Voltaire® - SFP-H10GB-CU1M, CBL-00239
+Citrix® - 3007776
+Dell Force10® - CBL-10GSFP-DAC-1M
+Dell Force10® and HP® - 487652-B21, CBL-10GSFP-DAC-1M
+Dell Force10® and HP® - JD096B, CBL-10GSFP-DAC-1M
+Dell Force10® and IBM® - CBL-10GSFP-DAC-1M, 90Y9427
+Dell Force10® and Multiple - CBL-10GSFP-DAC-1M, SFP-10G-PDAC1M
+Dell® - 330-3965
+Dell® - 330-5966
+Dell® - 332-1665
+Dell® - 470-11429
+Dell® - 470-AAVH
+Dell® - DAC-SFP-10G-1M
+Dell® - SFP-1G-PDAC1M-DE-C
+Dell® & Intel® - 330-3965, XDACBL1M
+Dell® and Dell Force10® - 330-3965, CBL-10GSFP-DAC-1M
+Dell® and Fortinet® - C-SDESFT-PDAC1M
+Dell® and HP® - 487652-B21, 330-3965
+Dell® and HP® - JD096B, 330-3965
+Dell® and IBM® - 330-3965, 90Y9427
+Dell® and Juniper Networks® - EX-SFP-10GE-DAC-1M, 330-3965
+Dell® and Multiple - 470-AAVH, SFP-10G-PDAC1M
+Dell® and Netgear® - 332-1665, AXC761
+Enterasys® - 10GB-C01-SFPP
+Extreme Networks® - 10304
+Extreme Networks® and HP® - 487652-B21, 10304
+Extreme Networks® and Intel® - XDACBL1M, 10304
+Extreme Networks® and Multiple - 10304, SFP-10G-PDAC1M
+Fortinet® - FN-CABLE-SFP+1-C
+Fortinet® - SFP-10GB-PDAC1M-FT-C
+Fortinet® - SFP-1G-PDAC1M-FT-C
+Fortinet® - SP-CABLE-FS-SFP+1
+Fortinet® and HP® - J4858C, FG-TRAN-SX
+Fortinet® and Juniper Networks® - EX-SFP-10GE-DAC-1M, SP-CABLE-FS-SFP+1
+Fortinet® and NVIDIA® - SP-CABLE-FS-SFP+1M, MC3309130-001
+Fujitsu® - SFPP-CBL-01
+Fujitsu® and Multiple - SFPP-CBL-01, SFP-10G-PDAC1M
+H3C® - 0231A0AL-C
+H3C® - LSWM2STK-C
+Hirschmann® - 942 280-002-C
+HP® - 487652-B21
+HP® - 487652-B21, JD096B
+HP® - 487654-001
+HP® - J9281B-1G
+HP® - JD096B
+HP® - JD096C
+HP® - JH694A
+HP® and IBM® - 487652-B21, 90Y9427
+HP® and IBM® - JD096B, 90Y9427
+HP® and Intel® - 487652-B21, XDACBL1M
+HP® and Juniper Networks® - 487652-B21, EX-SFP-10GE-DAC-1M
+HP® and Juniper Networks® - JD096B, EX-SFP-10GE-DAC-1M
+HP® and NVIDIA® - C-SHPCSMX-PDAC1M
+IBM® - 68Y6927
+IBM® and Intel® - 90Y9427, XDACBL1M
+IBM® and Juniper Networks® - EX-SFP-10GE-DAC-1M, 90Y9427
+IBM® and Multiple - 46K6182, SFP-10G-PDAC1M
+Intel® - SFP-1G-PDAC1M-IN-C
+Intel® - XDACBL1M
+Intel® and Multiple - XDACBL1M, SFP-10G-PDAC1M
+Juniper Networks® - EX-SFP-10GE-DAC-1M
+Juniper Networks® - EX-SFP-1GE-DAC-1M-C
+Juniper Networks® - QFX-SFP-DAC-1M
+Juniper Networks® - SFP-10GE-DAC-1M
+Juniper Networks® - SRX-SFP-10GE-DAC1M
+Juniper Networks® - SRX-SFP-10GE-DAC-1M
+Juniper Networks® and Multiple - EX-SFP-10GE-DAC-1M, SFP-10G-PDAC1M
+Juniper Networks® and NVIDIA® - EX-SFP-10GE-DAC-1M, MC3309130-001
+Juniper Networks® and Palo Alto Networks® - EX-SFP-10GE-DAC-1M
+KEMP® - LM-SFP-DAC-1M-C
+Molex® - 747521101
+Molex® - 74752-2101
+Moxa® - SFP-1G-PDAC1M-MO-C
+MSA Compliant - SFP-10G-PDAC1M-C
+MSA Compliant - SFP-1G-PDAC1M-C
+Multiple and Palo Alto Networks® - PAN-SFP-PLUS-CU-1M, SFP-10G-PDAC1M
+NetAPP® - 983-1-R6
+NetAPP® - X1983-1-R6
+Netgear® - AGC761
+Netgear® - AXC761
+Netgear® - AXC761-10000S
+Nutanix® - C-CBL-1M-SFP+-SFP+
+NVIDIA® - MC3309130-001
+NVIDIA® - MCP2104-X001B
+Palo Alto Networks® - PAN-SFP-PLUS-CU-1M
+Ruijie® - XG-SFP-CU1M-C
+Sonicwall® - 01-SSC-9787
+Supermicro® - CBL-0347L
+Tyco® - 1979753-2
+Tyco® - 2127931-2
+Ubiquiti® - UACC-DAC-SFP10-1M
+Voltaire® - CBL-00239
+ZyXEL® - DAC10G-1M
+This is a Cisco® SFP-H10GB-CU1M compatible 10GBase-CU SFP+ to SFP+ direct attach cable that operates over passive copper with a maximum reach of 1.0m (3.3ft). It has been programmed, uniquely serialized, and data-traffic and application tested to ensure it is 100% compliant and functional. This direct attach cable is TAA (Trade Agreements Act) compliant, and is built to comply with MSA (Multi-Source Agreement) standards. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+ Data Sheets 
+North America
+: 380 In stock
+United Kingdom
+: Call for availability
+-589
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Active/Passive:
+Passive
+Compatible OEM:
+Cisco®
+Compatible With OEM Part Number(s):
+SFP-H10GB-CU1M
+Form Type:
+SFP+ to SFP+
+Length (m):
+1
+Speed:
+10GBase
+Speed Description:
+10-Gigabit
+Transceiver Type:
+CU
+Media:
+Copper
+ECCN:
+5A991
+Country Of Origin:
+USA/UK

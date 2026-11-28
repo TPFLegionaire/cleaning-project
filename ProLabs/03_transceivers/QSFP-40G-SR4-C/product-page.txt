@@ -1,0 +1,59 @@
+Source page (slug reconstructed): https://www.prolabs.com/cisco-qsfp-40g-sr4-c-40gbase-sr4-qsfp-plus-transceiver-mmf-850nm-150m-dom-mpo
+
+QSFP-40G-SR4-C | Cisco® | Transceivers | Prolabs
+Exist
+Home
+Transceivers
+Cisco® QSFP-40G-SR4 Compatible TAA 40GBase-SR4 QSFP+ Transceiver (MMF, 850nm, 150m, MPO, DOM)
+Cisco® QSFP-40G-SR4 Compatible TAA 40GBase-SR4 QSFP+ Transceiver (MMF, 850nm, 150m, MPO, DOM)
+SKU:
+QSFP-40G-SR4-C
+Ships from United States
+Compatible:
+Cisco® - QSFP-40G-SR4, QSFP-40G-SR4=
+This Cisco® QSFP-40G-SR4 compatible QSFP+ transceiver provides 40GBase-SR4 throughput up to 150m over multi-mode fiber (MMF) using a wavelength of 850nm via an MPO connector. Our transceiver is built to meet or exceed OEM specifications and is guaranteed to be 100% compatible with Cisco®. It has been programmed, uniquely serialized, and tested for data-traffic and application to ensure that it will initialize and perform identically. All of our transceivers comply with Multi-Source Agreement (MSA) standards to provide seamless network integration. Additional product features include Digital Optical Monitoring (DOM) support which allows access to real-time operating parameters. This transceiver is Trade Agreements Act (TAA) compliant. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+ Data Sheets 
+North America
+: 694 In stock
+United Kingdom
+: Call for availability
+694
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Compatible OEM:
+Cisco®
+Compatible With OEM Part Number(s):
+QSFP-40G-SR4, QSFP-40G-SR4=
+Form Type:
+QSFP+
+Transceiver Type:
+SR4
+Speed Description:
+40-Gigabit
+Wavelength:
+850nm
+Media:
+MMF
+Country Of Origin:
+USA/UK
+ECCN:
+5A991
+Reach:
+150m
+Connector:
+MPO
+DOM:
+DOM
+Related Products
+Finisar® FTL410QE2C Compatible TAA 40GBase-SR4 QSFP+ Transceiver (MMF, 850nm, 150m, MPO, DOM)
+SKU: FTL410QE2C-C
+NVIDIA® MMA1B00-C100D Compatible TAA 100GBase-SR4 QSFP28 Transceiver (MMF, 850nm, 100m, MPO, DOM)
+SKU: MMA1B00-C100D-C
+Extreme Networks® 100G-QSFP-ESR4 Compatible TAA 100GBase-SR4 QSFP28 Transceiver (MMF, 850nm, 300m, MPO, DOM)
+SKU: 100G-QSFP-ESR4-C
+Optelian® 1029-3600 Compatible TAA 100GBase-SR QSFP28 Transceiver (MMF, 850nm, 100m, MPO, DOM)
+SKU: 1029-3600-C

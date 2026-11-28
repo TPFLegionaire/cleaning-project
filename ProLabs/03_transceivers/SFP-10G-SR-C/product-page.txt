@@ -1,0 +1,324 @@
+Source page (slug reconstructed): https://www.prolabs.com/cisco-sfp-10g-sr-c-10gbase-sr-sfp-plus-transceiver-mmf-850nm-300m-dom-lc
+
+SFP-10G-SR-C | Cisco® | Transceivers | Prolabs
+Exist
+Home
+Transceivers
+Cisco® SFP-10G-SR Compatible TAA 10GBase-SR SFP+ Transceiver (MMF, 850nm, 300m, LC, DOM)
+Cisco® SFP-10G-SR Compatible TAA 10GBase-SR SFP+ Transceiver (MMF, 850nm, 300m, LC, DOM)
+SKU:
+SFP-10G-SR-C
+Ships from United States
+Compatible:
+Accedian® - 7SM-400
+Accedian® - 7SM-500
+ADTRAN® - 1700485F1
+ADTRAN® - SFP-10GBASE-SR-AT-C
+ADVA® - 1061701854-01
+ADVA® - 1061701854-02
+ADVA® - 1061701854-03
+ADVA® - 1061701855-01
+ADVA® - 1061701857-01
+ADVA® - 1061701865-01
+Aerohive® - AH-ACC-SFP-10G-SR
+Alcatel-Lucent Nokia® - 1AB410040001
+Alcatel-Lucent Nokia® - 1AB474800008
+Alcatel-Lucent Nokia® - 3FE63264CA
+Alcatel-Lucent Nokia® - 3HE04824AA
+Alcatel-Lucent Nokia® - 3HE09326AA
+Alcatel-Lucent Nokia® - 3HE11023AA
+Alcatel-Lucent Nokia® - 473842A
+Alcatel-Lucent Nokia® - SFP-10G-GIG-SR
+Alcatel-Lucent Nokia® - SFP-10G-SR
+Alcatel-Lucent Nokia® - SFP-FC-SR
+Allen-Bradley® - 1783-SFP10GSRE
+Allied Telesis® - AT-SP10SR
+Amer Networks® - SPPM-10GSR
+Anue® - MM850-PLUS
+Anue® - XMM850-E
+Anue® - XSM1310
+Arista Networks® - SFP-10G-SR
+Arista Networks® - SFP-10G-SR
+Arista Networks® - SFP-10G-SRL
+Aruba Networks® - JW091A
+Aruba Networks® - SFP-10GE-SR-AU
+Avago® - AFBR-700SDZ
+Avago® - AFBR-703ASDZ
+Avago® - AFBR-703SDDZ
+Avago® - AFBR-703SDZ
+Avago® - AFBR-703SDZ-ELZ
+Avago® - AFBR-703SDZ-IN2
+Avago® - AFBR-703SMZ
+Avago® - AFBR-703SNZ
+Avago® - AFBR-709SMZ
+Avaya/Nortel® - AA1403015-E6
+Brocade® - 44X1962
+Brocade® - BRSFP-8GSW
+Brocade® - BRSFP-8GSW8P
+Brocade® - XBR-000147
+Brocade® - XBR-000148
+Brocade® - XBR-000163, 57-1000012-01
+Brocade® - XBR-000164
+Brocade® - XBR-000218, 57-1000114-01
+Brocade® (Formerly) - 10G-SFPP-SR
+Brocade® (Formerly) - 10G-SFPP-SR-8
+Brocade® (Formerly) - 10G-SFPP-USR
+Brocade® (Formerly) - 44W4408
+Brocade® (Formerly) - 57-0000075-01
+Brocade® (Formerly) - XBR-000180
+Brocade® (Formerly) - XG-SR
+Calix® - 100-01515
+Chelsio® - SM10G-SR
+Ciena® - 160-9111-900
+Ciena® - 160-9112-900
+Ciena® - 160-9116-900
+Ciena® - XCVR-S00Z85-C
+Cisco Meraki® - MA-SFP-10GB-SR
+Cisco Meraki® - SFP-10GB-SR
+Cisco® - DS-SFP-FC10G-SW
+Cisco® - DS-SFP-FC8G-SW
+Cisco® - DS-SFP-FC8G-SW
+Cisco® - ONS-SC+-10G-SR
+Cisco® - SFP-10G-SR
+Cisco® - SFP-10G-SR, SFP-10G-SR=
+Cisco® - SFP-10G-SR, SFP-10G-SR=
+Cisco® - SFP-10G-SR-S
+Cisco® - SFP10G-USR
+Citrix® - EW3A0000710
+Citrix® - EW3P0000557
+Citrix® - EW3Z0000585
+CommScope® - PRD-00ASFPFSR-10G
+Coriant® - V50017-U620-K500
+Cyan® - 280-0329-00
+Cyan® - 280-0330-00
+Dell Force10® - GP-10GSFP-1S
+Dell Force10® - GP-SFP-10G-USR
+Dell® - 317-2699
+Dell® - 320-0841
+Dell® - 330-2410
+Dell® - 330-5819
+Dell® - 330-7605
+Dell® - 330-8721
+Dell® - 330-8723-C
+Dell® - 331-5274
+Dell® - 331-5311
+Dell® - 407-BBGM
+Dell® - 407-BBOJ
+Dell® - 407-BBOK
+Dell® - 407-BBOU
+Dell® - 407-BBQD
+Dell® - 407-BBRM
+Dell® - 407-BBVJ
+Dell® - 407-BCBN
+Dell® - 407-BCDU
+Dell® - 407-BCSR
+Dell® - 462-3623
+Dell® - M644D, 330-2405
+Dell® - SFP-10G-SR
+Dell® - SFP-8GFC-SW
+D-Link® - DEM-431XT-DD
+ECI Telecom® - OTP10_SR
+Edge-corE® - ET5402-SR
+EMC® - 019-078-041
+EMC® - 019-078-042
+EMC® - 851-0099
+Emulex® - LPe12100-OPT
+Enterasys® - 10GB-SR-SFPP
+Enterasys® - 10GB-USR-SFPP
+Extreme Networks® - 10301
+Extreme Networks® - 10G-SR-SFP300M-ET
+F5 Networks® - F5-UPG-SFP+-R
+Finisar® - FTLF8526P3BNL
+Finisar® - FTLF8528P2BCV
+Finisar® - FTLF8528P2BNV
+Finisar® - FTLF8528P3BCV
+Finisar® - FTLF8528P3BNV
+Finisar® - FTLX8570D3BCL
+Finisar® - FTLX8571D3BCL
+Finisar® - FTLX8571D3BCV
+Finisar® - FTLX8571D3BNL
+Finisar® - FTLX8574D3BCL
+Finisar® - FTLX8574D3BCLPAN
+Finisar® - FTLX8574D3BCV
+Finisar® - FTLX8574D3BNL-C
+Fortinet® - FG-TRAN-SFP+SR
+Fortinet® - FN-TRAN-SFP+SR
+Fortinet® - FS-TRAN-SFP+SR
+Fujitsu® - FC9572A131
+Fujitsu® - FC9582A131
+Fujitsu® - S26361-F3986-L3
+Gigamon Systems® - SFP-532
+H3C® - SFP-XG-SX-MM850-A
+H3C® - SFP-XG-SX-MM850-A-H3C
+H3C® - SFP-XG-SX-MM850-D
+HP® - 0231A0A6
+HP® - 0231A0A6, JD092A
+HP® - 455884-B21
+HP® - 720998-001
+HP® - 721000-001 (C8R25A-1, C8R25A)
+HP® - 721000-002 (C8R25B-1, C8R25B)
+HP® - AJ716A
+HP® - AJ716B
+HP® - AJ718A
+HP® - AJ906A
+HP® - AP783A
+HP® - C8R23A
+HP® - C8R23B
+HP® - C8R25A
+HP® - C8R25B
+HP® - JC859A
+HP® - JD092B
+HP® - QK726A
+HP® - QW928A
+HP® - R9D18A
+HP® - S2P30A-C
+Huawei® - 021318169
+Huawei® - 02313URC
+Huawei® - 02313URN
+Huawei® - 02318169
+Huawei® - 34060494
+Huawei® - 3406G000
+Huawei® - OSX040N03
+Huawei® - S4017482
+Huawei® and Juniper Networks® - SFP-10GBASE-SR-HJ-C
+IBM® - 00W1242
+IBM® - 44W2411
+IBM® - 44X1964
+IBM® - 45W0500
+IBM® - 45W0501
+IBM® - 45W4262
+IBM® - 49Y8578
+IBM® - 69Y2876
+IBM® - 77P9336
+IBM® - 88Y6054
+IBM® - 88Y6416
+IBM® - 90Y9403
+IBM® - 98Y2182
+IBM® - 98Y2183
+Intel® - E10GSFPSR
+JDSU® - PLRXPLSCS4342B
+JDSU® - PLRXPL-SX-S43-22-N
+JDSU® - WRT-SFPPM015SC0850
+Juniper Networks® - EX-SFP-10GE-SR
+Juniper Networks® - EX-SFP-10GE-USR
+Juniper Networks® - JNP-10G-SR-8PACK
+Juniper Networks® - QFX-SFP-10GE-SR
+Juniper Networks® - QFX-SFP-10GE-USR
+Juniper Networks® - QFX-SFP-8GFC-SW
+Juniper Networks® - SFP-10GE-SR
+Juniper Networks® - SFP-10GE-USR
+Juniper Networks® - SFPP-10GE-SR
+Juniper Networks® - SFPP-10G-SR-C
+Juniper Networks® - SRX-SFP-10GE-SR
+Juniper Networks® - SRX-SFPP-10G-SR-ET
+KEMP® - LM-SFP-SR-C
+Lenovo® - 46C3449-C
+LG-Ericsson® - RDH10250/1
+Linksys® - LACXGSR
+McAfee® - MT9108
+Moxa® - SFP-10GSRLC
+MRV® - SFP-10GD-SR
+MRV® - SFP-10GD-SX
+MRV® - SFP-8GD-SX
+MSA Compliant - 1G/10GBASE-SR
+MSA Compliant - S+85DLC03D-C
+MSA Compliant - SFP-10GBASE-SR-C
+MSA Compliant - SFP-8GFC-SW-C
+Myricom® - 10G-SFP-SR
+Napatech® - SFPP-10G-SR
+NetAPP® - X1982-R6
+NetAPP® - X6563-R6
+NetAPP® - X6589-R6
+NetAPP® - X6599A-R6
+NetAPP® - X6600A-R6
+Netgear® - AGX761
+Netgear® - AXM761
+NetOptics® - SFP+KT-50SR
+NetOptics® - SFP+KT-SR
+NetScout® - 321-1486
+NetScout® - 321-2039
+NetScout® - 321-2185-C
+NetScout® - SFP-1/10GB-SR-NS-C
+Nutanix® - C-XCVR-SR-SFP+
+Nutanix® - X-XCVR-SR-SFP+
+Nvidia® - 980-9O000-0000-409
+NVIDIA® - MFM1T02A-SR
+Opnext® - TRS2001EN-0065
+Optelian® - 1021-4300
+PacketLight® - SL111
+Palo Alto Networks® - PAN-SFP-PLUS-SR
+QLogic® - SFP10E-FN-CK
+QLogic® - SFP8-SW-1PK
+Rad® - SFP-P-4D
+Ribbon Communications® - 161-01005
+Riverbed® - SFP-CSK-SR-C
+Riverbed® - SFP-CSK-SR-X
+Rubrik® - RBK-SFP-TSR-01-C
+Ruckus Wireless® - 10G-SFPP-SR-S
+Samsung® - SFG-AFE000DAVZ
+Solarflare® - SFM10G-SR
+Sonicwall® - 01-SSC-9785
+Sun® - X2129A
+Sun® - X2129A-N
+Supermicro® - AOC-E10GSFPSR
+Tellabs® - 81.71T-SP10GSR-R6
+Transition Networks® - TN-10GSFP-SR
+TRENDnet® - TEG-10GBSR-C
+Ubiquiti® - UF-MM-10G
+Ubiquiti® - UF-MM-10G
+Ubiquiti® - UF-MM-10G-20
+Viptela® - VIP-SFP+-10GE-SR-C
+Voltaire® - OPT-90003
+VSS Monitoring® - VX_00010
+VSS Monitoring® - VX-00022
+WatchGuard® - WG8583
+Zhone® - MXK-10GE-SFP+-SR
+ZTE® - 033030100145
+ZTE® - SFP-10GE-M
+ZyXEL® - SFP10G-SR
+This Cisco® SFP-10G-SR compatible SFP+ transceiver provides 10GBase-SR throughput up to 300m over multi-mode fiber (MMF) using a wavelength of 850nm via an LC connector. Our transceiver is built to meet or exceed OEM specifications and is guaranteed to be 100% compatible with Cisco®. It has been programmed, uniquely serialized, and tested for data-traffic and application to ensure that it will initialize and perform identically. All of our transceivers comply with Multi-Source Agreement (MSA) standards to provide seamless network integration. Additional product features include Digital Optical Monitoring (DOM) support which allows access to real-time operating parameters. This transceiver is Trade Agreements Act (TAA) compliant. We stand behind the quality of our products and proudly offer a limited lifetime warranty.
+ Data Sheets 
+North America
+: 112071 In stock
+United Kingdom
+: Call for availability
+105345
+In Stock
+Dates represent our best estimate for availability.
+Call for Assistance
+ +1 (855) 933-3223 
+Share
+Technical Specifications
+Compatible OEM:
+Cisco®
+Compatible With OEM Part Number(s):
+SFP-10G-SR
+Form Type:
+SFP+
+Transceiver Type:
+SR
+Speed Description:
+10-Gigabit
+Wavelength:
+850nm
+Media:
+MMF
+Country Of Origin:
+USA/UK
+ECCN:
+5A991
+Reach:
+300m
+Connector:
+LC
+DOM:
+DOM
+Related Products
+ZTE® XFP-10GE-M Compatible TAA 10GBase-SR XFP Transceiver (MMF, 850nm, 300m, LC, DOM)
+SKU: XFP-10GE-M-C
+Finisar® FTLX8541E2 Compatible TAA 10GBase-SR X2 Transceiver (MMF, 850nm, 300m, SC, DOM)
+SKU: FTLX8541E2-C
+Huawei® 02311KNR Compatible TAA 25GBase-SR SFP28 Transceiver (MMF, 850nm, 100m, LC, DOM)
+SKU: 02311KNR-C
+Alcatel-Lucent Nokia® 3HE09326AA-I Compatible TAA 10GBase-SR SFP+ Transceiver (MMF, 850nm, 300m, LC, DOM, -40 to 85C)
+SKU: 3HE09326AA-I-C
