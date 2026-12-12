@@ -1,7 +1,7 @@
 # Fiber / transceiver cleaning — reference asset pack
 
 Downloaded 2026-11-28 from addonnetworks.com and prolabs.com (and the CDNs those pages load from).
-Every file's origin URL is listed in `SOURCES.csv`. Agents: start with `index.json` (one entry per SKU/article with image, PDF and text paths).
+Another AI picking this up: read `HANDOVER.md` first. Every file's origin URL is listed in `SOURCES.csv`. Agents: start with `index.json` (one entry per SKU/article with image, PDF and text paths).
 
 ## Layout (same under `AddOn/` and `ProLabs/`)
 - `01_cleaning-kit/<SKU>/`   product photos (AddOn 2000x2000, ProLabs 1000x1000), datasheet PDF, page text
